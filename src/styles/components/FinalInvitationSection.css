@@ -1,0 +1,326 @@
+
+/* ==========================================
+   FINAL INVITATION SECTION
+========================================== */
+
+.final-invitation-section {
+  position: relative;
+  overflow: hidden;
+  padding: 48px 0;
+  background:
+    radial-gradient(
+      circle at 0% 15%,
+      rgba(244, 115, 42, 0.07),
+      transparent 240px
+    ),
+    var(--light-background);
+  color: var(--text-color);
+}
+
+.final-invitation-container {
+  position: relative;
+  width: min(var(--container-width), 92%);
+  margin: 0 auto;
+  padding: 30px;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.final-invitation-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    var(--primary-color),
+    var(--navy-color),
+    var(--primary-color)
+  );
+}
+
+/* ==========================================
+   HEADING
+========================================== */
+
+.final-invitation-heading {
+  position: relative;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.final-invitation-heading > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 9px;
+  color: var(--primary-dark);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.final-invitation-heading h2 {
+  margin: 0;
+  color: var(--navy-color);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(24px, 3vw, 33px);
+  line-height: 1.3;
+}
+
+.final-invitation-heading::after {
+  content: "";
+  display: block;
+  width: 55px;
+  height: 3px;
+  margin: 13px auto 0;
+  border-radius: 5px;
+  background: var(--primary-color);
+}
+
+/* ==========================================
+   TWO COLUMN LAYOUT
+========================================== */
+
+.final-invitation-layout {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+
+/* ==========================================
+   PASTOR PROFILE
+========================================== */
+
+.final-pastor-profile {
+  position: relative;
+  padding: 13px;
+  background: var(--orange-background);
+  border: 1px solid rgba(244, 115, 42, 0.25);
+  border-radius: 12px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.final-pastor-profile::before {
+  content: "";
+  position: absolute;
+  top: -35px;
+  right: -35px;
+  width: 85px;
+  height: 85px;
+  border: 1px solid rgba(244, 115, 42, 0.3);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.final-pastor-image {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 9px;
+  background: var(--primary-light);
+}
+
+.final-pastor-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.final-pastor-details {
+  position: relative;
+  padding: 17px 5px 7px;
+}
+
+.pastor-profile-label {
+  display: inline-block;
+  color: var(--primary-dark);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.final-pastor-details h3 {
+  margin: 8px 0 4px;
+  color: var(--navy-color);
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+}
+
+.final-pastor-details p {
+  margin: 0 0 10px;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.final-pastor-details strong {
+  display: block;
+  color: var(--text-color);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   MESSAGE CONTENT
+========================================== */
+
+.final-invitation-content {
+  padding: 3px 0;
+}
+
+.final-invitation-content > p {
+  margin: 0 0 13px;
+  color: var(--text-secondary);
+  font-size: 13.5px;
+  line-height: 1.85;
+}
+
+.final-invitation-content > h3 {
+  margin: 17px 0 11px;
+  color: var(--navy-color);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+/* ==========================================
+   REMINDERS
+========================================== */
+
+.final-invitation-reminders {
+  position: relative;
+  display: grid;
+  gap: 8px;
+  margin-bottom: 17px;
+  padding: 15px 17px;
+  border-left: 3px solid var(--primary-color);
+  border-radius: 5px 9px 9px 5px;
+  background: var(--orange-background);
+}
+
+.final-invitation-reminders p {
+  position: relative;
+  margin: 0;
+  padding-left: 17px;
+  color: var(--navy-color);
+  font-size: 12.5px;
+  font-weight: 650;
+  line-height: 1.7;
+}
+
+.final-invitation-reminders p::before {
+  content: "✦";
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--primary-color);
+  font-size: 11px;
+}
+
+/* ==========================================
+   FINAL BLESSING
+========================================== */
+
+.final-invitation-blessing {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+  padding: 21px 24px;
+  overflow: hidden;
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 10px;
+  background: linear-gradient(
+    110deg,
+    var(--orange-background),
+    var(--primary-light)
+  );
+  color: var(--primary-dark);
+  text-align: center;
+}
+
+.final-invitation-blessing::before,
+.final-invitation-blessing::after {
+  content: "✦";
+  position: absolute;
+  color: var(--primary-color);
+  opacity: 0.55;
+  font-size: 20px;
+}
+
+.final-invitation-blessing::before {
+  top: 10px;
+  left: 16px;
+}
+
+.final-invitation-blessing::after {
+  right: 16px;
+  bottom: 10px;
+}
+
+.final-invitation-blessing h3 {
+  max-width: 950px;
+  margin: 0;
+  color: var(--navy-color);
+  font-family: "Playfair Display", serif;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 760px) {
+  .final-invitation-layout {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+
+  .final-pastor-profile {
+    width: min(100%, 340px);
+    margin: 0 auto;
+  }
+
+  .final-pastor-image {
+    height: 320px;
+  }
+}
+
+@media (max-width: 600px) {
+  .final-invitation-section {
+    padding: 30px 0;
+  }
+
+  .final-invitation-container {
+    padding: 22px 15px;
+  }
+
+  .final-invitation-heading {
+    margin-bottom: 20px;
+  }
+
+  .final-invitation-content > p {
+    font-size: 12.5px;
+    line-height: 1.8;
+  }
+
+  .final-invitation-blessing {
+    padding: 18px 17px;
+  }
+
+  .final-invitation-blessing h3 {
+    font-size: 13px;
+  }
+}

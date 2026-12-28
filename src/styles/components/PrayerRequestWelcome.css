@@ -1,0 +1,626 @@
+
+/* ==========================================
+   PRAYER REQUEST WELCOME SECTION
+========================================== */
+
+.prayer-welcome-section {
+  padding: 42px 0 48px;
+  background: var(--white);
+  color: var(--dark-navy);
+}
+
+.prayer-welcome-container {
+  width: min(var(--container-width), calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* HEADER */
+
+.prayer-welcome-header {
+  margin-bottom: 27px;
+  text-align: center;
+}
+
+.prayer-welcome-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: var(--primary-color);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.prayer-welcome-header > h2 {
+  margin: 0 0 15px;
+  color: var(--dark-navy);
+  font-size: clamp(27px, 3.5vw, 39px);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.prayer-welcome-header > h2 span {
+  display: block;
+  color: var(--primary-color);
+}
+
+.prayer-welcome-highlight {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  padding: 10px 18px;
+  background: var(--orange-background);
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 8px;
+  color: var(--primary-color);
+}
+
+.prayer-welcome-highlight h3 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* MAIN CONTENT */
+
+.prayer-welcome-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(260px, 0.85fr);
+  gap: 17px;
+  align-items: stretch;
+  margin-bottom: 27px;
+}
+
+/* WELCOME MESSAGE */
+
+.prayer-welcome-message {
+  padding: 23px 25px;
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--primary-color);
+  border-radius: 12px;
+}
+
+.prayer-message-label {
+  display: inline-block;
+  margin-bottom: 15px;
+  color: var(--primary-color);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.prayer-welcome-questions {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.prayer-welcome-questions p {
+  position: relative;
+  margin: 0;
+  padding-left: 19px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.prayer-welcome-questions p::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  background: var(--primary-color);
+  border-radius: 50%;
+}
+
+.prayer-welcome-hope {
+  margin: 0 0 12px;
+  color: var(--primary-color);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.prayer-welcome-invitation {
+  margin: 0 0 10px;
+  color: var(--dark-navy);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.prayer-welcome-invitation strong {
+  color: var(--primary-color);
+  font-weight: 800;
+}
+
+.prayer-welcome-description {
+  margin: 0 0 9px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.prayer-welcome-description:last-child {
+  margin-bottom: 0;
+}
+
+/* SIDE WHATSAPP CARD */
+
+.prayer-welcome-side {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  overflow: hidden;
+  padding: 25px 23px;
+  background: var(--navy-color);
+  border-radius: 12px;
+  color: var(--white);
+}
+
+.prayer-welcome-side::before {
+  content: "";
+  position: absolute;
+  top: -75px;
+  right: -65px;
+  width: 190px;
+  height: 190px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+}
+
+.prayer-welcome-side::after {
+  content: "";
+  position: absolute;
+  right: -35px;
+  bottom: -80px;
+  width: 150px;
+  height: 150px;
+  border: 1px solid rgba(244, 115, 42, 0.25);
+  border-radius: 50%;
+}
+
+.prayer-side-icon {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 53px;
+  height: 53px;
+  margin-bottom: 17px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 13px;
+}
+
+.prayer-welcome-side > span {
+  position: relative;
+  z-index: 1;
+  margin-bottom: 10px;
+  color: #FFB88F;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.prayer-welcome-side h3 {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 13px;
+  color: var(--white);
+  font-size: 23px;
+  line-height: 1.35;
+  font-weight: 800;
+}
+
+.prayer-welcome-side h3 span {
+  display: block;
+  color: #FF9A60;
+}
+
+.prayer-welcome-side > p {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 20px;
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.prayer-welcome-whatsapp {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px 13px;
+  background: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  border-radius: 7px;
+  color: var(--white);
+  font-size: 11px;
+  font-weight: 750;
+  text-align: center;
+  transition: 0.25s ease;
+}
+
+.prayer-welcome-whatsapp:hover {
+  background: var(--white);
+  border-color: var(--white);
+  color: var(--navy-color);
+  transform: translateY(-2px);
+}
+
+/* SUPPORT HEADING */
+
+.prayer-support-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 17px;
+  margin: 0 auto 19px;
+}
+
+.prayer-support-heading span {
+  flex: 1;
+  max-width: 100px;
+  height: 1px;
+  background: rgba(3, 1, 100, 0.2);
+}
+
+.prayer-support-heading h3 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: 17px;
+  font-weight: 800;
+  text-align: center;
+}
+
+/* SUPPORT GRID */
+
+.prayer-support-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 23px;
+}
+
+.prayer-support-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 95px;
+  padding: 15px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.prayer-support-item:hover {
+  transform: translateY(-3px);
+  border-color: rgba(244, 115, 42, 0.5);
+  box-shadow: var(--shadow-hover);
+}
+
+.prayer-support-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 41px;
+  height: 41px;
+  color: var(--primary-color);
+  background: var(--primary-light);
+  border-radius: 10px;
+}
+
+.prayer-support-item h4 {
+  margin: 1px 0 5px;
+  color: var(--dark-navy);
+  font-size: 13px;
+  line-height: 1.4;
+  font-weight: 800;
+}
+
+.prayer-support-item p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+/* IMPORTANT NOTE */
+
+.prayer-important-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-bottom: 23px;
+  padding: 16px 19px;
+  background: var(--orange-background);
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-left: 4px solid var(--primary-color);
+  border-radius: 9px;
+}
+
+.prayer-note-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 39px;
+  height: 39px;
+  color: var(--primary-color);
+  background: var(--white);
+  border-radius: 9px;
+}
+
+.prayer-important-note h3 {
+  margin: 0 0 5px;
+  color: var(--dark-navy);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.prayer-important-note p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* HELPLINE */
+
+.prayer-helpline {
+  position: relative;
+  overflow: hidden;
+  padding: 23px;
+  background: var(--navy-color);
+  border-radius: 13px;
+  color: var(--white);
+}
+
+.prayer-helpline::after {
+  content: "";
+  position: absolute;
+  top: -90px;
+  right: -45px;
+  width: 200px;
+  height: 200px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.prayer-helpline-heading {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 19px;
+}
+
+.prayer-helpline-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 49px;
+  height: 49px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 11px;
+}
+
+.prayer-helpline-heading span {
+  display: block;
+  margin-bottom: 4px;
+  color: #FFB88F;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.prayer-helpline-heading h3 {
+  margin: 0 0 4px;
+  color: var(--white);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.prayer-helpline-heading p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+/* PHONE NUMBERS */
+
+.prayer-helpline-numbers {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.prayer-helpline-number {
+  padding: 13px 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.prayer-helpline-number > strong {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.prayer-number-actions {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+}
+
+.prayer-number-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 9px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.prayer-number-actions a:hover {
+  color: var(--navy-color);
+  background: var(--white);
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+  .prayer-welcome-content {
+    grid-template-columns: minmax(0, 1.3fr) minmax(230px, 0.8fr);
+  }
+
+  .prayer-support-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .prayer-helpline-numbers {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .prayer-welcome-section {
+    padding: 32px 0 38px;
+  }
+
+  .prayer-welcome-container {
+    width: calc(100% - 28px);
+  }
+
+  .prayer-welcome-content {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .prayer-welcome-message {
+    padding: 19px;
+  }
+
+  .prayer-welcome-side {
+    padding: 21px;
+  }
+
+  .prayer-welcome-side h3 {
+    font-size: 21px;
+  }
+
+  .prayer-support-heading {
+    gap: 9px;
+  }
+
+  .prayer-support-heading h3 {
+    font-size: 14px;
+  }
+
+  .prayer-support-heading span {
+    max-width: 35px;
+  }
+}
+
+@media (max-width: 480px) {
+  .prayer-welcome-header {
+    margin-bottom: 22px;
+  }
+
+  .prayer-welcome-header > h2 {
+    font-size: 27px;
+  }
+
+  .prayer-welcome-highlight {
+    gap: 7px;
+    padding: 9px 11px;
+  }
+
+  .prayer-welcome-highlight h3 {
+    font-size: 11px;
+  }
+
+  .prayer-support-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .prayer-support-item {
+    min-height: auto;
+    padding: 13px;
+  }
+
+  .prayer-helpline {
+    padding: 18px 13px;
+  }
+
+  .prayer-helpline-heading {
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .prayer-helpline-heading h3 {
+    font-size: 16px;
+  }
+
+  .prayer-helpline-numbers {
+    grid-template-columns: 1fr;
+  }
+
+  .prayer-helpline-number {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 11px;
+  }
+
+  .prayer-helpline-number > strong {
+    margin: 0;
+    font-size: 12px;
+  }
+
+  .prayer-number-actions {
+    gap: 5px;
+  }
+
+  .prayer-number-actions a {
+    padding: 7px;
+  }
+}

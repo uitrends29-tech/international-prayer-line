@@ -1,0 +1,380 @@
+
+/* ==========================================
+   CONTACT DETAILS SECTION
+========================================== */
+
+.prayer-contact-details {
+  padding: 58px 0;
+  background: var(--light-background);
+  color: var(--text-color);
+}
+
+.prayer-contact-details-container {
+  width: min(var(--container-width), 92%);
+  margin: 0 auto;
+}
+
+/* ==========================================
+   SECTION HEADER
+========================================== */
+
+.contact-section-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.contact-section-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: var(--primary-color);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.contact-section-header h2 {
+  margin: 0 0 9px;
+  color: var(--heading-color);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(27px, 3vw, 36px);
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.contact-section-header p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   MAIN CONTACT PANEL
+========================================== */
+
+.contact-information-panel {
+  display: grid;
+  grid-template-columns: 1.15fr 1.1fr 1.2fr 1fr;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 13px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.contact-information-column {
+  min-width: 0;
+  padding: 25px 19px;
+  position: relative;
+}
+
+.contact-information-column + .contact-information-column {
+  border-left: 1px solid var(--border-color);
+}
+
+/* ==========================================
+   COLUMN HEADINGS
+========================================== */
+
+.contact-column-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  min-height: 63px;
+  margin-bottom: 17px;
+}
+
+.contact-heading-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  color: var(--primary-color);
+  background: var(--primary-light);
+  border-radius: 9px;
+}
+
+.contact-column-heading > div:last-child {
+  min-width: 0;
+}
+
+.contact-column-heading span {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--primary-dark);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.contact-column-heading h3 {
+  margin: 0;
+  color: var(--heading-color);
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 800;
+}
+
+/* ==========================================
+   COLUMN CONTENT
+========================================== */
+
+.contact-information-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* PHONE */
+
+.contact-phone-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+
+.contact-detail-link {
+  color: var(--text-color);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.contact-detail-link:hover {
+  color: var(--primary-dark);
+}
+
+.contact-action-link {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 27px;
+  height: 27px;
+  color: var(--success-color);
+  background: #EAF5EC;
+  border-radius: 7px;
+  transition: 0.2s ease;
+}
+
+.contact-action-link:hover {
+  color: var(--white);
+  background: var(--success-color);
+}
+
+/* EMAIL */
+
+.contact-email-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  color: var(--text-color);
+  font-size: 11px;
+  font-weight: 650;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.2s ease;
+}
+
+.contact-email-row span {
+  min-width: 0;
+}
+
+.contact-email-row svg {
+  flex-shrink: 0;
+  color: var(--primary-color);
+}
+
+.contact-email-row:hover {
+  color: var(--primary-dark);
+}
+
+/* ADDRESS */
+
+.contact-address-content {
+  gap: 8px;
+}
+
+.contact-address-content h4 {
+  margin: 0;
+  color: var(--navy-color);
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 800;
+}
+
+.contact-address-content p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 11.5px;
+  line-height: 1.85;
+}
+
+/* FOUNDER */
+
+.contact-founder-content {
+  gap: 10px;
+}
+
+.contact-founder-content h4 {
+  margin: 0;
+  color: var(--navy-color);
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 700;
+}
+
+.contact-founder-divider {
+  display: block;
+  width: 34px;
+  height: 2px;
+  background: var(--primary-color);
+  border-radius: 3px;
+}
+
+.contact-founder-content p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 10px;
+  line-height: 1.7;
+  font-weight: 750;
+}
+
+/* ==========================================
+   AVAILABILITY NOTE
+========================================== */
+
+.contact-availability-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 17px;
+  padding: 13px 17px;
+  background: var(--orange-background);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 5px 8px 8px 5px;
+}
+
+.contact-availability-note svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--primary-color);
+}
+
+.contact-availability-note p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 11.5px;
+  line-height: 1.75;
+}
+
+.contact-availability-note strong {
+  color: var(--heading-color);
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1000px) {
+  .contact-information-panel {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-information-column {
+    padding: 23px;
+  }
+
+  .contact-information-column + .contact-information-column {
+    border-left: none;
+  }
+
+  .contact-information-column:nth-child(even) {
+    border-left: 1px solid var(--border-color);
+  }
+
+  .contact-information-column:nth-child(n + 3) {
+    border-top: 1px solid var(--border-color);
+  }
+
+  .contact-column-heading {
+    min-height: auto;
+    margin-bottom: 18px;
+  }
+
+  .contact-information-content {
+    gap: 13px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+  .prayer-contact-details {
+    padding: 43px 0;
+  }
+
+  .contact-section-header {
+    margin-bottom: 22px;
+  }
+
+  .contact-information-panel {
+    grid-template-columns: 1fr;
+    border-radius: 11px;
+  }
+
+  .contact-information-column {
+    padding: 19px;
+  }
+
+  .contact-information-column:nth-child(even) {
+    border-left: none;
+  }
+
+  .contact-information-column:nth-child(n + 2) {
+    border-top: 1px solid var(--border-color);
+  }
+
+  .contact-column-heading {
+    min-height: auto;
+    margin-bottom: 14px;
+  }
+
+  .contact-information-content {
+    gap: 11px;
+  }
+
+  .contact-detail-link {
+    font-size: 13px;
+  }
+
+  .contact-email-row {
+    font-size: 12px;
+  }
+
+  .contact-address-content p {
+    font-size: 12px;
+  }
+
+  .contact-founder-content h4 {
+    font-size: 19px;
+  }
+
+  .contact-availability-note {
+    padding: 12px;
+  }
+
+  .contact-availability-note p {
+    font-size: 11px;
+  }
+}

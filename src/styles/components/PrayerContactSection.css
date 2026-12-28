@@ -1,0 +1,198 @@
+
+/* ==========================================
+   PRAYER CONTACT SECTION
+========================================== */
+
+.prayer-contact-section {
+  padding: 36px 22px;
+  background: var(--light-background);
+}
+
+.prayer-contact-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+/* Heading */
+
+.prayer-contact-heading {
+  max-width: 650px;
+  margin: 0 auto 22px;
+  text-align: center;
+}
+
+.prayer-contact-heading .section-eyebrow {
+  display: inline-block;
+  margin-bottom: 6px;
+  color: var(--primary-color);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.prayer-contact-heading h2 {
+  color: var(--dark-navy);
+  font-size: clamp(23px, 3vw, 30px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.prayer-contact-heading p {
+  margin-top: 7px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Contact Grid */
+
+.prayer-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.prayer-contact-card {
+  min-width: 0;
+  padding: 17px 13px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.prayer-contact-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+.contact-number-label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--primary-color);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.prayer-contact-number h3 {
+  color: var(--dark-navy);
+  font-size: clamp(14px, 1.5vw, 17px);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+/* Contact Actions */
+
+.prayer-contact-actions {
+  display: flex;
+  gap: 7px;
+  margin-top: 14px;
+}
+
+.contact-call-button,
+.contact-whatsapp-button {
+  flex: 1;
+  min-width: 0;
+  min-height: 35px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 6px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  transition: 0.25s ease;
+}
+
+.contact-call-button {
+  background: var(--primary-color);
+  color: var(--white);
+  border: 1px solid var(--primary-color);
+}
+
+.contact-call-button:hover {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+.contact-whatsapp-button {
+  background: #EAF6EE;
+  color: #18783B;
+  border: 1px solid #D5EEDC;
+}
+
+.contact-whatsapp-button:hover {
+  background: #D5EEDC;
+}
+
+/* Bottom Note */
+
+.prayer-contact-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 18px;
+  color: var(--dark-navy);
+  font-size: 12px;
+  text-align: center;
+}
+
+.prayer-contact-note svg {
+  color: var(--primary-color);
+  flex-shrink: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .prayer-contact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .prayer-contact-section {
+    padding: 26px 13px;
+  }
+
+  .prayer-contact-heading {
+    margin-bottom: 16px;
+  }
+
+  .prayer-contact-grid {
+    gap: 9px;
+  }
+
+  .prayer-contact-card {
+    padding: 12px 9px;
+  }
+
+  .prayer-contact-number h3 {
+    font-size: 13px;
+  }
+
+  .prayer-contact-actions {
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 10px;
+  }
+
+  .contact-call-button,
+  .contact-whatsapp-button {
+    min-height: 32px;
+  }
+}
+
+@media (max-width: 350px) {
+  .prayer-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prayer-contact-actions {
+    flex-direction: row;
+  }
+}

@@ -1,0 +1,324 @@
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.site-footer {
+  position: relative;
+  overflow: hidden;
+  color: var(--white);
+  background: var(--dark-navy);
+}
+
+.footer-main {
+  position: relative;
+  padding: 52px 0 42px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 5% 5%,
+      rgba(244, 115, 42, 0.14),
+      transparent 280px
+    ),
+    radial-gradient(
+      circle at 95% 95%,
+      rgba(244, 115, 42, 0.08),
+      transparent 250px
+    ),
+    var(--dark-navy);
+}
+
+.footer-main::before {
+  content: "";
+  position: absolute;
+  top: -85px;
+  right: 8%;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(244, 115, 42, 0.14);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.footer-main::after {
+  content: "";
+  position: absolute;
+  top: -55px;
+  right: calc(8% + 30px);
+  width: 120px;
+  height: 120px;
+  border: 1px solid rgba(244, 115, 42, 0.1);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.footer-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.35fr 0.8fr 0.95fr 1.25fr;
+  gap: 34px;
+  align-items: start;
+}
+
+/* ==========================================
+   ABOUT / BRAND
+========================================== */
+
+.footer-brand-icon {
+  display: grid;
+  place-items: center;
+  width: 51px;
+  height: 51px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 13px 13px 13px 4px;
+  box-shadow: 0 6px 18px rgba(244, 115, 42, 0.2);
+}
+
+.footer-about h2 {
+  margin: 16px 0 5px;
+  color: var(--white);
+  font-family: "Playfair Display", serif;
+  font-size: 21px;
+  line-height: 1.35;
+}
+
+.footer-about h4 {
+  margin: 0 0 15px;
+  color: #FFB17E;
+  font-size: 10px;
+  letter-spacing: 1.3px;
+  line-height: 1.7;
+}
+
+.footer-about > p {
+  margin: 0 0 17px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 12.5px;
+  line-height: 1.85;
+}
+
+.footer-motto {
+  position: relative;
+  padding: 12px 13px;
+  border-left: 3px solid var(--primary-color);
+  border-radius: 0 6px 6px 0;
+  background: rgba(255, 255, 255, 0.07);
+  color: #FFD0B1;
+  font-size: 10.5px;
+  font-weight: 800;
+  line-height: 1.8;
+  letter-spacing: 0.4px;
+}
+
+.footer-worldwide {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  color: #FFB17E;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.footer-worldwide svg {
+  color: var(--primary-color);
+}
+
+/* ==========================================
+   COLUMN HEADINGS
+========================================== */
+
+.footer-grid h3 {
+  margin: 5px 0 10px;
+  color: var(--white);
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.footer-heading-line {
+  display: block;
+  position: relative;
+  width: 43px;
+  height: 3px;
+  margin-bottom: 21px;
+  border-radius: 5px;
+  background: var(--primary-color);
+}
+
+.footer-heading-line::after {
+  content: "";
+  position: absolute;
+  left: 49px;
+  top: 1px;
+  width: 15px;
+  height: 1px;
+  background: rgba(244, 115, 42, 0.45);
+}
+
+/* ==========================================
+   QUICK LINKS AND MINISTRIES
+========================================== */
+
+.footer-links ul {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-links li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+  font-size: 12px;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.footer-links li a svg {
+  color: var(--primary-color);
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.footer-links li a:hover {
+  color: var(--white);
+  transform: translateX(4px);
+}
+
+.footer-links li a:hover svg {
+  transform: translate(2px, -2px);
+}
+
+/* ==========================================
+   CONTACT
+========================================== */
+
+.footer-contact-list {
+  display: grid;
+  gap: 14px;
+}
+
+.footer-contact-list > a,
+.footer-address {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 11.5px;
+  line-height: 1.8;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+  transition: color 0.2s ease;
+}
+
+.footer-contact-list > a:hover {
+  color: var(--white);
+}
+
+.footer-contact-list svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--primary-color);
+}
+
+/* ==========================================
+   BOTTOM BAR
+========================================== */
+
+.footer-bottom {
+  position: relative;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  background: #030529;
+}
+
+.footer-bottom::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 50%;
+  width: 100px;
+  height: 2px;
+  background: var(--primary-color);
+  transform: translateX(-50%);
+}
+
+.footer-bottom-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+}
+
+.footer-bottom-content p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 10.5px;
+  line-height: 1.7;
+}
+
+.footer-made-with {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.footer-made-with svg {
+  color: var(--primary-color);
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1000px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 38px 30px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 560px) {
+  .footer-main {
+    padding: 39px 0 31px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 29px;
+  }
+
+  .footer-about h2 {
+    font-size: 19px;
+  }
+
+  .footer-heading-line {
+    margin-bottom: 15px;
+  }
+
+  .footer-bottom-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .footer-main::before {
+    right: -80px;
+  }
+
+  .footer-main::after {
+    right: -45px;
+  }
+}
