@@ -31,15 +31,15 @@ export default function Header() {
           <div className="header-actions">
 
             <Link
-              to="/prayer-tower/online-prayer-tower"
+              to="/prayer-request"
               className="header-prayer-link"
             >
               <HeartHandshake size={17} />
-              <span>Prayer Support</span>
+              <span>Submit Prayer Request</span>
             </Link>
 
             <Link
-              to="/donation/online-donation"
+              to="/donation/donation-form"
               className="header-donate-link"
             >
               Donate Now

@@ -13,7 +13,6 @@ import MissionVisionPage from "../pages/about/MissionVisionPage";
 import MissionStatementPage from "../pages/about/MissionStatementPage";
 import MissionFaithBeliefPage from "../pages/about/MissionFaithBeliefPage";
 import OurGoalPage from "../pages/about/OurGoalPage";
-import ContactUsPage from "../pages/about/ContactUsPage";
 import FounderPage from "../pages/Founder/FounderPage";
 import FoundersTestimonyPage from "../pages/Founder/FoundersTestimonyPage";
 import FoundersNewLifePage from "../pages/Founder/FoundersNewLifePage";
@@ -41,6 +40,34 @@ import DeliveranceFromSinsPage from "../pages/Deliverance/DeliveranceFromSinsPag
 import DeliveranceFromWitchcraftPage from "../pages/Deliverance/DeliveranceFromWitchcraftPage";
 import DeliveranceFromBondagesPage from "../pages/Deliverance/DeliveranceFromBondagesPage";
 import DeliveranceFromLonelinessPage from "../pages/Deliverance/DeliveranceFromLonelinessPage";
+import AnointingPage from "../pages/Anointing/AnointingPage";
+import ReceiveAnointingPage from "../pages/Anointing/ReceiveAnointingPage";
+import BaptismHolySpiritPage from "../pages/Anointing/BaptismHolySpiritPage";
+import GiftsOfHolySpiritPage from "../pages/Anointing/GiftsOfHolySpiritPage";
+import GuidanceHolySpiritPage from "../pages/Anointing/GuidanceHolySpiritPage";
+import DivinePeacePage from "../pages/DivinePeace/DivinePeacePage";
+import DivinePeaceSubmenu1Page from "../pages/DivinePeace/DivinePeaceSubmenu1Page";
+import PeaceOfMindPage from "../pages/DivinePeace/PeaceOfMindPage";
+import DivineComfortPage from "../pages/DivinePeace/DivineComfortPage";
+import PeaceInFamilyPage from "../pages/DivinePeace/PeaceInFamilyPage";
+import FamilyBlessingsPage from "../pages/FamilyBlessings/FamilyBlessingsPage";
+import HusbandAndWifePage from "../pages/FamilyBlessings/HusbandAndWifePage";
+import ParentsBlessingsPage from "../pages/FamilyBlessings/ParentsBlessingsPage";
+import BrothersAndSistersPage from "../pages/FamilyBlessings/BrothersAndSistersPage";
+import JobAndBusinessPage from "../pages/FamilyBlessings/JobAndBusinessPage";
+import BrightFutureAndLifePartnerPage from "../pages/FamilyBlessings/BrightFutureAndLifePartnerPage";
+import MiracleOfGodPage from "../pages/FamilyBlessings/MiracleOfGodPage";
+import DivineProtectionPage from "../pages/DivineProtection/DivineProtectionPage";
+import FromPowerOfDarknessPage from "../pages/DivineProtection/FromPowerOfDarknessPage";
+import FromHarmsAndDangersPage from "../pages/DivineProtection/FromHarmsAndDangersPage";
+import FromEnemiesPage from "../pages/DivineProtection/FromEnemiesPage";
+import Donations from "../pages/Donation/Donations";
+import GeneralDonation from "../pages/Donation/GeneralDonation";
+import DonationForm from "../pages/Donations/DonationForm";
+import Membership from "../pages/Membership/Membership";
+import Contact from "../pages/Contact/Contact";
+import PrayerRequest from "../pages/PrayerRequest/PrayerRequest";
+import OnlineDonation from "../pages/Donations/OnlineDonation";
 
 function AppRoutes() {
   const implementedRoutes = {
@@ -52,7 +79,7 @@ function AppRoutes() {
     "/about/mission-statement": <MissionStatementPage />,
     "/about/mission-faith-and-belief": <MissionFaithBeliefPage />,
     "/about/our-goal": <OurGoalPage />,
-    "/about/contact-us": <ContactUsPage />,
+    "/about/contact-us": <Contact />,
     "/founder": <FounderPage />,
     "/founder/founders-testimony": <FoundersTestimonyPage />,
     "/founder/founders-new-life": <FoundersNewLifePage />,
@@ -81,7 +108,37 @@ function AppRoutes() {
     "/deliverance/deliverance-from-sins": <DeliveranceFromSinsPage />,
     "/deliverance/from-witchcraft": <DeliveranceFromWitchcraftPage />,
     "/deliverance/from-bondages-of-devil": <DeliveranceFromBondagesPage />,
-    "/deliverance/from-loneliness-and-suicidal-spirit": <DeliveranceFromLonelinessPage />
+    "/deliverance/from-loneliness-and-suicidal-spirit": (
+      <DeliveranceFromLonelinessPage />
+    ),
+    "/anointing": <AnointingPage />,
+    "/anointing/baptism-of-the-holy-spirit": <BaptismHolySpiritPage />,
+    "/anointing/receive-anointing": <ReceiveAnointingPage />,
+    "/anointing/gifts-of-the-holy-spirit": <GiftsOfHolySpiritPage />,
+    "/anointing/guidance-of-the-holy-spirit": <GuidanceHolySpiritPage />,
+    "/divine-peace": <DivinePeacePage />,
+    "/divine-peace/divine-peace": <DivinePeaceSubmenu1Page />,
+    "/divine-peace/peace-of-mind": <PeaceOfMindPage />,
+    "/divine-peace/divine-comfort": <DivineComfortPage />,
+    "/divine-peace/peace-in-family": <PeaceInFamilyPage />,
+    "/family-blessings": <FamilyBlessingsPage />,
+    "/family-blessings/husband-and-wife": <HusbandAndWifePage />,
+    "/family-blessings/blessings-parents": <ParentsBlessingsPage />,
+    "/family-blessings/brothers-and-sisters": <BrothersAndSistersPage />,
+    "/family-blessings/job-and-business": <JobAndBusinessPage />,
+    "/family-blessings/bright-future-and-life-partner": (
+      <BrightFutureAndLifePartnerPage />
+    ),
+    "/family-blessings/miracle-of-god": <MiracleOfGodPage />,
+    "/divine-protection": <DivineProtectionPage />,
+    "/divine-protection/from-power-of-darkness": <FromPowerOfDarknessPage />,
+    "/divine-protection/from-harms-and-dangers": <FromHarmsAndDangersPage />,
+    "/divine-protection/from-enemies": <FromEnemiesPage />,
+    "/donation": <Donations />,
+    "/donation/general-donation": <GeneralDonation />,
+    "/donation/online-donation": <OnlineDonation />,
+    "/donation/donation-form": <DonationForm />,
+    "/donation/membership-form": <Membership />,
   };
 
   return (
@@ -95,6 +152,8 @@ function AppRoutes() {
           path="/about/evangelism-and-soul-winning"
           element={<EvangelismSoulWinningPage />}
         />
+
+        <Route path="/prayer-request" element={<PrayerRequest />} />
 
         {/* MAIN MENU AND SUBMENU ROUTES */}
         {navigationData.flatMap((menu) => [

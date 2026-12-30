@@ -1,0 +1,1689 @@
+
+/* =========================================
+   ONLINE DONATION PAGE
+   INTERNATIONAL PRAYER LINE – GOD'S FAMILY
+========================================= */
+
+.od-page {
+  width: 100%;
+  overflow: hidden;
+  color: var(--text-color);
+  background: var(--white);
+}
+
+.od-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.od-section-space {
+  padding: 55px 0;
+}
+
+/* =========================================
+   COMMON SECTION HEADING
+========================================= */
+
+.od-section-heading {
+  max-width: 790px;
+  margin: 0 auto 34px;
+  text-align: center;
+}
+
+.od-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--primary-dark);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.od-section-heading h2 {
+  margin: 0;
+  color: var(--navy-color);
+  font-size: clamp(25px, 3vw, 33px);
+  line-height: 1.3;
+  font-weight: 800;
+}
+
+.od-section-heading p {
+  margin: 13px auto 0;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.od-heading-line {
+  display: block;
+  width: 55px;
+  height: 3px;
+  margin: 19px auto 0;
+  background: var(--primary-color);
+  border-radius: 5px;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.od-hero {
+  position: relative;
+  background: var(--navy-color);
+  color: var(--white);
+}
+
+.od-hero-inner {
+  min-height: 330px;
+  display: grid;
+  grid-template-columns: 1.5fr 0.7fr;
+  align-items: center;
+  gap: 40px;
+  padding-top: 45px;
+  padding-bottom: 45px;
+}
+
+.od-hero-content {
+  max-width: 750px;
+}
+
+.od-hero-kicker {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: #FFD1B5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.od-hero h1 {
+  margin: 0;
+  color: var(--white);
+  font-size: clamp(34px, 5vw, 53px);
+  font-weight: 850;
+  line-height: 1.12;
+}
+
+.od-hero h1 span {
+  color: #FF9B63;
+}
+
+.od-hero-content h2 {
+  margin: 15px 0 10px;
+  color: var(--white);
+  font-size: 20px;
+  font-weight: 650;
+}
+
+.od-hero-content > p {
+  max-width: 650px;
+  margin: 0;
+  color: #E2E4F2;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.od-primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 23px;
+  padding: 13px 20px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.od-primary-button:hover {
+  color: var(--white);
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.od-hero-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 225px;
+  padding: 20px;
+  border: 1px solid rgba(255,255,255,0.17);
+  background: rgba(255,255,255,0.06);
+  border-radius: 12px;
+}
+
+.od-hero-visual-circle {
+  width: 112px;
+  height: 112px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  color: #FFAD7E;
+  background: rgba(244,115,42,0.15);
+  border: 1px solid rgba(255,173,126,0.35);
+  border-radius: 50%;
+}
+
+.od-hero-visual strong {
+  color: var(--white);
+  font-size: 14px;
+  letter-spacing: 1.5px;
+}
+
+.od-hero-visual > span {
+  margin-top: 6px;
+  color: #FFAD7E;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.od-introduction {
+  background: var(--white);
+}
+
+.od-intro-layout {
+  display: grid;
+  grid-template-columns: 0.75fr 1.7fr;
+  gap: 45px;
+  align-items: start;
+}
+
+.od-intro-aside {
+  padding: 26px;
+  background: var(--orange-background);
+  border-left: 4px solid var(--primary-color);
+  border-radius: 8px;
+}
+
+.od-intro-aside-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 19px;
+  color: var(--primary-dark);
+  background: var(--white);
+  border-radius: 50%;
+}
+
+.od-intro-aside > span {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--primary-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.od-intro-aside h3 {
+  margin: 0;
+  color: var(--navy-color);
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+.od-intro-aside p {
+  margin: 12px 0 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.od-intro-content h2 {
+  margin: 0 0 18px;
+  color: var(--navy-color);
+  font-size: 29px;
+  line-height: 1.35;
+}
+
+.od-intro-content > p {
+  margin: 0 0 13px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   WHY ONLINE DONATION
+========================================= */
+
+.od-why-section {
+  background: var(--light-background);
+}
+
+.od-why-content {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 25px 28px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--primary-color);
+  border-radius: 8px;
+}
+
+.od-why-content > svg {
+  flex-shrink: 0;
+  color: var(--primary-color);
+}
+
+.od-why-content p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   MINISTRY ACTIVITIES
+========================================= */
+
+.od-activities-section {
+  background: var(--white);
+}
+
+.od-activities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.od-activity-card {
+  position: relative;
+  min-width: 0;
+  padding: 23px 20px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.od-activity-card:hover {
+  border-color: var(--primary-color);
+  box-shadow: var(--shadow);
+}
+
+.od-card-number {
+  color: var(--primary-color);
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: 1px;
+}
+
+.od-activity-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 13px 0;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 8px;
+}
+
+.od-activity-card h3 {
+  margin: 0 0 9px;
+  color: var(--navy-color);
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.od-activity-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   DONATION METHODS
+========================================= */
+
+.od-methods-section {
+  background: var(--light-background);
+}
+
+.od-methods-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.od-method-card {
+  padding: 23px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+}
+
+.od-method-icon {
+  width: 53px;
+  height: 53px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 17px 0;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 9px;
+}
+
+.od-method-card h3 {
+  margin: 0 0 10px;
+  color: var(--navy-color);
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.od-method-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.od-important-notice,
+.od-bank-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 25px;
+  padding: 19px 21px;
+  background: var(--orange-background);
+  border-left: 4px solid var(--primary-color);
+  border-radius: 6px;
+}
+
+.od-important-notice > svg,
+.od-bank-warning > svg {
+  flex-shrink: 0;
+  color: var(--primary-dark);
+}
+
+.od-important-notice strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--navy-color);
+  font-size: 13px;
+}
+
+.od-important-notice p,
+.od-bank-warning p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   QR PAYMENT
+========================================= */
+
+.od-qr-section {
+  background: var(--white);
+}
+
+.od-qr-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.od-qr-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px;
+  text-align: center;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.od-qr-label {
+  color: var(--primary-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.od-qr-card h3 {
+  margin: 9px 0 17px;
+  color: var(--navy-color);
+  font-size: 18px;
+}
+
+.od-qr-image {
+  width: 100%;
+  max-width: 240px;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.od-qr-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.od-qr-card > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  color: var(--primary-dark);
+  font-size: 14px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.od-qr-note {
+  max-width: 750px;
+  margin: 22px auto 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* =========================================
+   DONOR SAFETY
+========================================= */
+
+.od-safety-section {
+  background: var(--light-background);
+}
+
+.od-safety-layout {
+  display: grid;
+  grid-template-columns: 0.75fr 1.4fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.od-safety-intro h2 {
+  margin: 0 0 12px;
+  color: var(--navy-color);
+  font-size: 29px;
+  line-height: 1.35;
+}
+
+.od-safety-intro > p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.od-safety-symbol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 150px;
+  margin-top: 28px;
+  padding: 20px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 9px;
+}
+
+.od-safety-symbol strong {
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.od-safety-list {
+  display: grid;
+  gap: 10px;
+}
+
+.od-safety-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 14px 16px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 7px;
+}
+
+.od-safety-item > span {
+  flex-shrink: 0;
+  color: var(--primary-dark);
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.od-safety-item p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.od-safety-footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+  padding: 16px 20px;
+  background: var(--orange-background);
+  border-left: 4px solid var(--primary-color);
+  border-radius: 6px;
+}
+
+.od-safety-footer svg {
+  flex-shrink: 0;
+  color: var(--primary-dark);
+}
+
+.od-safety-footer p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   TRANSPARENCY
+========================================= */
+
+.od-transparency-section {
+  background: var(--white);
+}
+
+.od-transparency-layout {
+  display: grid;
+  grid-template-columns: 85px 1fr;
+  align-items: start;
+  gap: 25px;
+  max-width: 1000px;
+}
+
+.od-transparency-icon {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 12px;
+}
+
+.od-transparency-layout h2 {
+  margin: 0 0 15px;
+  color: var(--navy-color);
+  font-size: 27px;
+  line-height: 1.4;
+}
+
+.od-transparency-layout p {
+  margin: 0 0 12px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   THANK YOU
+========================================= */
+
+.od-thankyou-section {
+  background: var(--light-background);
+}
+
+.od-thankyou-inner {
+  max-width: 900px;
+  text-align: center;
+}
+
+.od-thankyou-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 50%;
+}
+
+.od-thankyou-inner h2 {
+  margin: 0 0 18px;
+  color: var(--navy-color);
+  font-size: 30px;
+  line-height: 1.35;
+}
+
+.od-thankyou-inner h3 {
+  margin: 0 0 17px;
+  color: var(--primary-dark);
+  font-size: 16px;
+}
+
+.od-thankyou-inner p {
+  margin: 0 0 12px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   SCRIPTURES
+========================================= */
+
+.od-scriptures-section {
+  background: var(--white);
+}
+
+.od-scriptures-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.od-scripture-card {
+  position: relative;
+  min-width: 0;
+  padding: 22px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.od-scripture-card > svg {
+  display: block;
+  margin: 13px 0;
+  color: var(--primary-color);
+}
+
+.od-scripture-card h3 {
+  margin: 0 0 9px;
+  color: var(--navy-color);
+  font-size: 16px;
+}
+
+.od-scripture-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.od-scripture-version {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--primary-dark);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* =========================================
+   DONOR PRAYER
+========================================= */
+
+.od-prayer-section {
+  background: var(--light-background);
+}
+
+.od-prayer-card {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--primary-color);
+  border-radius: 9px;
+  box-shadow: var(--shadow);
+}
+
+.od-prayer-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 50%;
+}
+
+.od-prayer-card h2 {
+  margin: 0 0 20px;
+  color: var(--navy-color);
+  font-size: 27px;
+  line-height: 1.4;
+}
+
+.od-prayer-text p {
+  margin: 0 0 13px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   INVITATION
+========================================= */
+
+.od-invitation-section {
+  padding: 48px 0;
+  color: var(--white);
+  background: var(--navy-color);
+}
+
+.od-invitation-inner {
+  max-width: 1000px;
+}
+
+.od-invitation-inner .od-eyebrow {
+  color: #FFB184;
+}
+
+.od-invitation-inner h2 {
+  margin: 0 0 14px;
+  color: var(--white);
+  font-size: 31px;
+  line-height: 1.35;
+}
+
+.od-invitation-inner h3 {
+  margin: 0 0 13px;
+  color: #FFB184;
+  font-size: 16px;
+}
+
+.od-invitation-inner > p {
+  max-width: 900px;
+  margin: 0 0 11px;
+  color: #E4E5F2;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.od-invitation-inner .od-voluntary-note {
+  margin-top: 18px;
+  padding: 13px 16px;
+  color: var(--white);
+  background: rgba(255,255,255,0.08);
+  border-left: 3px solid var(--primary-color);
+}
+
+/* =========================================
+   BANK DETAILS
+========================================= */
+
+.od-bank-section {
+  background: var(--white);
+}
+
+.od-bank-warning {
+  margin: 0 0 22px;
+}
+
+.od-bank-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.od-bank-card {
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  background: var(--white);
+}
+
+.od-bank-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 15px;
+  color: var(--primary-dark);
+}
+
+.od-bank-card-heading span {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.od-bank-card h3 {
+  margin: 0 0 14px;
+  color: var(--navy-color);
+  font-size: 18px;
+}
+
+.od-bank-detail {
+  display: grid;
+  grid-template-columns: minmax(95px, 0.8fr) minmax(0, 1.2fr);
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.od-bank-detail:last-child {
+  border-bottom: none;
+}
+
+.od-bank-detail span {
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.od-bank-detail strong {
+  color: var(--dark-navy);
+  font-size: 12px;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+/* Remittance */
+
+.od-remittance-section {
+  margin-top: 35px;
+}
+
+.od-remittance-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 18px;
+  color: var(--primary-color);
+}
+
+.od-remittance-heading h3 {
+  margin: 0;
+  color: var(--navy-color);
+  font-size: 20px;
+}
+
+.od-remittance-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.od-remittance-card {
+  padding: 22px;
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+}
+
+.od-remittance-card h4 {
+  margin: 0 0 12px;
+  color: var(--primary-dark);
+  font-size: 12px;
+  letter-spacing: 0.7px;
+}
+
+.od-remittance-card h3 {
+  margin: 0 0 6px;
+  color: var(--navy-color);
+  font-size: 17px;
+}
+
+.od-remittance-card > p {
+  margin: 0 0 12px;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+.od-remittance-address {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 15px 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.od-remittance-address svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--primary-color);
+}
+
+.od-remittance-card > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary-dark);
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.od-traditional-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 22px;
+  padding: 17px;
+  background: var(--orange-background);
+  border-left: 4px solid var(--primary-color);
+  border-radius: 6px;
+}
+
+.od-traditional-note svg {
+  flex-shrink: 0;
+  color: var(--primary-dark);
+}
+
+.od-traditional-note p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.od-contact-section {
+  background: var(--light-background);
+}
+
+.od-contact-card {
+  max-width: 850px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.od-contact-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 24px;
+  background: var(--navy-color);
+}
+
+.od-contact-logo {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #FFAD7E;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50%;
+}
+
+.od-contact-header h3 {
+  margin: 0 0 5px;
+  color: var(--white);
+  font-size: 18px;
+}
+
+.od-contact-header p {
+  margin: 0 0 4px;
+  color: #FFB184;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.od-contact-header span {
+  color: #E2E4F2;
+  font-size: 12px;
+}
+
+.od-contact-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+  padding: 25px;
+}
+
+.od-contact-body h4 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 14px;
+  color: var(--navy-color);
+  font-size: 15px;
+}
+
+.od-contact-body h4 svg {
+  color: var(--primary-color);
+}
+
+.od-contact-links {
+  display: grid;
+  gap: 9px;
+}
+
+.od-contact-links a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.od-contact-links a svg {
+  color: var(--primary-color);
+  flex-shrink: 0;
+}
+
+.od-contact-links a svg:last-child {
+  margin-left: auto;
+}
+
+.od-contact-email a {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--primary-dark);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.od-contact-address {
+  grid-column: 1 / -1;
+}
+
+.od-contact-address p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.od-contact-motto {
+  padding: 17px 20px;
+  color: var(--white);
+  background: var(--primary-color);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+  line-height: 1.7;
+  text-align: center;
+}
+
+/* =========================================
+   FINAL MESSAGE
+========================================= */
+
+.od-final-section {
+  padding: 43px 0;
+  color: var(--white);
+  background: var(--navy-color);
+  text-align: center;
+}
+
+.od-final-inner {
+  max-width: 900px;
+}
+
+.od-final-inner > svg {
+  margin-bottom: 13px;
+  color: #FFAD7E;
+}
+
+.od-final-inner .od-eyebrow {
+  display: block;
+  color: #FFAD7E;
+}
+
+.od-final-inner h2 {
+  margin: 0 0 14px;
+  color: var(--white);
+  font-size: clamp(22px, 3vw, 29px);
+  line-height: 1.4;
+}
+
+.od-final-inner > p {
+  margin: 0;
+  color: #E2E4F2;
+  font-size: 13px;
+  line-height: 1.8;
+  font-weight: 650;
+}
+
+.od-final-divider {
+  display: block;
+  width: 55px;
+  height: 3px;
+  margin: 20px auto;
+  background: var(--primary-color);
+}
+
+.od-final-inner .od-final-blessing {
+  margin-bottom: 15px;
+  font-weight: 400;
+}
+
+.od-final-inner > strong {
+  color: #FFAD7E;
+  font-size: 12px;
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+}
+
+/* =========================================
+   RESPONSIVE TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .od-hero-inner {
+    grid-template-columns: 1.4fr 0.7fr;
+    gap: 22px;
+  }
+
+  .od-intro-layout {
+    grid-template-columns: 0.7fr 1.3fr;
+    gap: 25px;
+  }
+
+  .od-activities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .od-safety-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .od-safety-symbol {
+    display: none;
+  }
+}
+
+/* =========================================
+   RESPONSIVE MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .od-container {
+    width: calc(100% - 30px);
+  }
+
+  .od-section-space {
+    padding: 36px 0;
+  }
+
+  .od-section-heading {
+    margin-bottom: 25px;
+    text-align: left;
+  }
+
+  .od-section-heading p {
+    margin-left: 0;
+    font-size: 14px;
+  }
+
+  .od-heading-line {
+    margin-left: 0;
+  }
+
+  /* Hero */
+
+  .od-hero-inner {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-top: 35px;
+    padding-bottom: 35px;
+  }
+
+  .od-hero h1 {
+    font-size: 36px;
+  }
+
+  .od-hero-content h2 {
+    font-size: 18px;
+  }
+
+  .od-hero-content > p {
+    font-size: 14px;
+  }
+
+  .od-hero-visual {
+    min-height: 175px;
+  }
+
+  .od-hero-visual-circle {
+    width: 85px;
+    height: 85px;
+  }
+
+  .od-hero-visual-circle svg {
+    width: 48px;
+  }
+
+  /* Introduction */
+
+  .od-intro-layout {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+
+  .od-intro-aside {
+    padding: 20px;
+  }
+
+  .od-intro-content h2 {
+    font-size: 25px;
+  }
+
+  /* Cards */
+
+  .od-activities-grid,
+  .od-methods-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .od-activity-card,
+  .od-method-card {
+    padding: 19px;
+  }
+
+  /* Why donation */
+
+  .od-why-content {
+    align-items: flex-start;
+    gap: 14px;
+    padding: 19px;
+  }
+
+  .od-why-content p {
+    font-size: 14px;
+  }
+
+  /* QR */
+
+  .od-qr-grid {
+    grid-template-columns: 1fr;
+    max-width: 420px;
+  }
+
+  /* Safety */
+
+  .od-safety-intro h2 {
+    font-size: 25px;
+  }
+
+  .od-safety-item {
+    gap: 11px;
+    padding: 12px;
+  }
+
+  /* Transparency */
+
+  .od-transparency-layout {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .od-transparency-layout h2 {
+    font-size: 24px;
+  }
+
+  /* Thank you */
+
+  .od-thankyou-inner {
+    text-align: left;
+  }
+
+  .od-thankyou-icon {
+    margin-left: 0;
+  }
+
+  .od-thankyou-inner h2 {
+    font-size: 25px;
+  }
+
+  /* Scriptures */
+
+  .od-scriptures-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Prayer */
+
+  .od-prayer-card {
+    padding: 22px 17px;
+  }
+
+  .od-prayer-card h2 {
+    font-size: 23px;
+  }
+
+  /* Invitation */
+
+  .od-invitation-section {
+    padding: 35px 0;
+  }
+
+  .od-invitation-inner h2 {
+    font-size: 26px;
+  }
+
+  /* Bank */
+
+  .od-bank-grid,
+  .od-remittance-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .od-bank-card {
+    padding: 18px 15px;
+  }
+
+  /* Contact */
+
+  .od-contact-body {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .od-contact-address {
+    grid-column: auto;
+  }
+
+  .od-contact-header {
+    padding: 19px 16px;
+  }
+
+  .od-contact-header h3 {
+    font-size: 15px;
+  }
+
+  /* Final */
+
+  .od-final-section {
+    padding: 35px 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .od-container {
+    width: calc(100% - 26px);
+  }
+
+  .od-hero h1 {
+    font-size: 32px;
+  }
+
+  .od-hero-kicker {
+    font-size: 10px;
+  }
+
+  .od-primary-button {
+    width: 100%;
+    padding: 13px;
+  }
+
+  .od-bank-detail {
+    grid-template-columns: 95px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .od-bank-detail strong {
+    font-size: 11px;
+  }
+
+  .od-contact-header {
+    align-items: flex-start;
+  }
+
+  .od-contact-logo {
+    width: 43px;
+    height: 43px;
+  }
+
+  .od-contact-logo svg {
+    width: 24px;
+  }
+}
+
+.od-contact-section {
+  background: var(--light-background);
+}
+
+.od-contact-card {
+  max-width: 950px;
+  margin: 32px auto 0;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.od-contact-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 26px 30px;
+  background: var(--navy-color);
+  color: var(--white);
+}
+
+.od-contact-logo {
+  width: 62px;
+  height: 62px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+  background: var(--white);
+  border-radius: 12px;
+}
+
+.od-contact-brand h3 {
+  margin: 0 0 5px;
+  color: var(--white);
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.od-contact-brand p {
+  margin: 0 0 6px;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.od-contact-brand span {
+  color: #e2e5ff;
+  font-size: 13px;
+}
+
+.od-contact-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px 32px;
+  padding: 30px;
+}
+
+.od-contact-group h4,
+.od-contact-address h4 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 16px;
+  color: var(--dark-navy);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.od-contact-group h4 svg,
+.od-contact-address h4 svg {
+  color: var(--primary-color);
+  flex-shrink: 0;
+}
+
+.donation-contact-emails {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.donation-contact-emails a {
+  min-height: 45px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 13px;
+  color: var(--dark-navy);
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.donation-contact-emails a svg:first-child {
+  flex-shrink: 0;
+  color: var(--primary-color);
+}
+
+.donation-contact-emails a span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.donation-contact-emails a svg:last-child {
+  flex-shrink: 0;
+  color: var(--navy-color);
+}
+
+.donation-contact-emails a:hover {
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-color: var(--primary-color);
+  transform: translateY(-2px);
+}
+
+.od-contact-address {
+  grid-column: 1 / -1;
+  padding: 19px 20px;
+  background: var(--orange-background);
+  border: 1px solid #f8d8c5;
+  border-radius: 10px;
+}
+
+.od-contact-address h4 {
+  margin-bottom: 9px;
+}
+
+.od-contact-address p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.od-contact-motto {
+  padding: 17px 24px;
+  color: var(--white);
+  background: var(--primary-color);
+  text-align: center;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.7;
+  letter-spacing: 0.4px;
+}
+
+@media (max-width: 650px) {
+  .od-contact-card {
+    margin-top: 24px;
+  }
+
+  .od-contact-header {
+    align-items: flex-start;
+    gap: 14px;
+    padding: 21px 17px;
+  }
+
+  .od-contact-logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .od-contact-logo svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .od-contact-brand h3 {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .od-contact-brand p {
+    font-size: 11px;
+  }
+
+  .od-contact-brand span {
+    font-size: 12px;
+  }
+
+  .od-contact-body {
+    grid-template-columns: 1fr;
+    gap: 23px;
+    padding: 21px 17px;
+  }
+
+  .od-contact-address {
+    grid-column: auto;
+    padding: 16px;
+  }
+
+  .donation-contact-emails a {
+    font-size: 12px;
+  }
+
+  .od-contact-motto {
+    padding: 15px;
+    font-size: 11px;
+  }
+}

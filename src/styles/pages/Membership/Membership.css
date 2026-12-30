@@ -1,0 +1,931 @@
+
+.ipm-page {
+  width: 100%;
+  overflow: hidden;
+  color: var(--text-color, #010736);
+  background: #fff;
+}
+
+.ipm-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.ipm-section {
+  padding: 64px 0;
+}
+
+.ipm-application {
+  padding: 42px 0 58px;
+  background: #fff;
+}
+
+.ipm-section-heading {
+  margin-bottom: 30px;
+}
+
+.ipm-application-heading {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.ipm-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--primary-dark, #d95b19);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.ipm-section-heading h1,
+.ipm-section-heading h2,
+.ipm-invitation-content h2,
+.ipm-prayer-card h2 {
+  margin: 0;
+  color: var(--dark-navy, #010736);
+  font-size: clamp(25px, 3vw, 36px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.ipm-application-heading h1 {
+  font-size: clamp(27px, 3vw, 38px);
+}
+
+.ipm-section-heading > p {
+  max-width: 720px;
+  margin: 12px auto 0;
+  color: var(--text-secondary, #555b75);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.ipm-heading-line {
+  display: block;
+  width: 58px;
+  height: 4px;
+  margin-top: 17px;
+  border-radius: 5px;
+  background: var(--primary-color, #f4732a);
+}
+
+.ipm-centered-heading {
+  text-align: center;
+}
+
+.ipm-centered-heading .ipm-heading-line {
+  margin-right: auto;
+  margin-left: auto;
+}
+
+/* Membership application form wrapper */
+.ipm-application > .ipm-container > :not(.ipm-application-heading) {
+  width: 100%;
+}
+
+/* Vision */
+.ipm-vision {
+  background: var(--light-background, #f8f9fc);
+}
+
+.ipm-vision-layout {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: start;
+  gap: 45px;
+}
+
+.ipm-vision-layout .ipm-section-heading {
+  margin: 0;
+}
+
+.ipm-vision-content > p {
+  margin: 0 0 15px;
+  color: var(--text-secondary, #555b75);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.ipm-vision-highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-top: 22px;
+  padding: 20px;
+  border-left: 4px solid var(--primary-color, #f4732a);
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: var(--shadow, 0 5px 20px rgba(3, 1, 100, 0.08));
+}
+
+.ipm-vision-highlight svg {
+  flex: 0 0 auto;
+  color: var(--primary-color, #f4732a);
+}
+
+.ipm-vision-highlight p {
+  margin: 0;
+  color: var(--dark-navy, #010736);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Membership types */
+.ipm-types {
+  background: #fff;
+}
+
+.ipm-types-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.ipm-type-card {
+  position: relative;
+  min-height: 230px;
+  padding: 25px 23px;
+  overflow: hidden;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 12px;
+  background: #fff;
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.ipm-type-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(244, 115, 42, 0.5);
+  box-shadow: var(--shadow-hover, 0 10px 28px rgba(3, 1, 100, 0.13));
+}
+
+.ipm-type-number {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  color: #e9eaf2;
+  font-size: 34px;
+  font-weight: 900;
+}
+
+.ipm-type-icon {
+  display: grid;
+  width: 51px;
+  height: 51px;
+  margin-bottom: 18px;
+  place-items: center;
+  border-radius: 11px;
+  color: var(--primary-dark, #d95b19);
+  background: var(--primary-light, #fff0e7);
+}
+
+.ipm-type-card h3 {
+  position: relative;
+  margin: 0 0 10px;
+  color: var(--dark-navy, #010736);
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.ipm-type-card p {
+  position: relative;
+  margin: 0;
+  color: var(--text-secondary, #555b75);
+  font-size: 13.5px;
+  line-height: 1.75;
+}
+
+.ipm-policy-note,
+.ipm-donation-note,
+.ipm-bank-warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 25px;
+  padding: 18px 20px;
+  border: 1px solid #f5d4c2;
+  border-radius: 9px;
+  background: var(--orange-background, #fff5ef);
+}
+
+.ipm-policy-note svg,
+.ipm-donation-note svg,
+.ipm-bank-warning svg {
+  flex: 0 0 auto;
+  color: var(--primary-dark, #d95b19);
+}
+
+.ipm-policy-note p,
+.ipm-donation-note p,
+.ipm-bank-warning p {
+  margin: 0;
+  color: var(--dark-navy, #010736);
+  font-size: 13.5px;
+  line-height: 1.75;
+}
+
+/* Prayer contacts */
+.ipm-prayer-contact {
+  background: var(--light-background, #f8f9fc);
+}
+
+.ipm-prayer-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.ipm-prayer-contact-card {
+  padding: 26px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.ipm-prayer-contact-card > svg {
+  color: var(--primary-color, #f4732a);
+}
+
+.ipm-prayer-contact-card h3 {
+  margin: 13px 0 18px;
+  color: var(--dark-navy, #010736);
+  font-size: 17px;
+}
+
+.ipm-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.ipm-contact-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 8px;
+  color: var(--dark-navy, #010736);
+  background: #fff;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.ipm-contact-link svg:first-child {
+  flex: 0 0 auto;
+  color: #218838;
+}
+
+.ipm-contact-link svg:last-child {
+  flex: 0 0 auto;
+  color: var(--primary-color, #f4732a);
+}
+
+.ipm-contact-link:hover {
+  border-color: var(--primary-color, #f4732a);
+  background: var(--primary-light, #fff0e7);
+}
+
+/* Bible scriptures */
+.ipm-scriptures {
+  background: #fff;
+}
+
+.ipm-scriptures-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ipm-scripture-card {
+  position: relative;
+  min-height: 220px;
+  padding: 22px 19px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 3px 14px rgba(3, 1, 100, 0.04);
+}
+
+.ipm-scripture-number {
+  position: absolute;
+  top: 14px;
+  right: 15px;
+  color: #e7e8f0;
+  font-size: 27px;
+  font-weight: 900;
+}
+
+.ipm-scripture-card > svg {
+  margin-bottom: 14px;
+  color: var(--primary-color, #f4732a);
+}
+
+.ipm-scripture-card h3 {
+  margin: 0 0 10px;
+  color: var(--dark-navy, #010736);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.ipm-scripture-card p {
+  margin: 0 0 17px;
+  color: var(--text-secondary, #555b75);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ipm-scripture-version {
+  color: var(--primary-dark, #d95b19);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* Invitation */
+.ipm-invitation {
+  background: var(--orange-background, #fff5ef);
+}
+
+.ipm-invitation-layout {
+  display: grid;
+  grid-template-columns: 1.5fr 0.5fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.ipm-invitation-content h2 {
+  margin-bottom: 22px;
+  font-size: clamp(25px, 3vw, 34px);
+}
+
+.ipm-invitation-content > p {
+  margin: 0 0 13px;
+  color: var(--text-secondary, #555b75);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.ipm-invitation-highlight {
+  margin: 22px 0;
+  padding: 18px 20px;
+  border-left: 4px solid var(--primary-color, #f4732a);
+  border-radius: 7px;
+  color: var(--dark-navy, #010736);
+  background: #fff;
+  font-size: 13px;
+  font-weight: 850;
+  line-height: 1.8;
+}
+
+.ipm-primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 21px;
+  border-radius: 7px;
+  color: #fff;
+  background: var(--primary-color, #f4732a);
+  font-size: 14px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.ipm-primary-button:hover {
+  transform: translateY(-2px);
+  color: #fff;
+  background: var(--primary-dark, #d95b19);
+}
+
+.ipm-invitation-art {
+  display: grid;
+  min-height: 300px;
+  place-items: center;
+}
+
+.ipm-invitation-circle {
+  display: flex;
+  width: 230px;
+  height: 230px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  border: 10px solid rgba(244, 115, 42, 0.16);
+  border-radius: 50%;
+  color: #fff;
+  background: var(--navy-color, #030164);
+  box-shadow: 0 15px 35px rgba(3, 1, 100, 0.16);
+}
+
+.ipm-invitation-circle svg {
+  margin-bottom: 12px;
+  color: #ffb27e;
+}
+
+.ipm-invitation-circle span {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.ipm-invitation-circle small {
+  margin-top: 4px;
+  color: #ffb27e;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+/* Prayer for members */
+.ipm-prayer {
+  background: #fff;
+}
+
+.ipm-prayer-card {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 38px 45px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 13px;
+  background: var(--light-background, #f8f9fc);
+  text-align: center;
+}
+
+.ipm-prayer-icon {
+  display: grid;
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 17px;
+  place-items: center;
+  border-radius: 50%;
+  color: var(--primary-dark, #d95b19);
+  background: var(--primary-light, #fff0e7);
+}
+
+.ipm-prayer-card h2 {
+  margin-bottom: 23px;
+}
+
+.ipm-prayer-text {
+  max-width: 740px;
+  margin: 0 auto;
+}
+
+.ipm-prayer-text p {
+  margin: 0 0 13px;
+  color: var(--text-secondary, #555b75);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* Contact details */
+.ipm-contact-section {
+  background: var(--light-background, #f8f9fc);
+}
+
+.ipm-contact-panel {
+  max-width: 850px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: var(--shadow, 0 5px 20px rgba(3, 1, 100, 0.08));
+}
+
+.ipm-contact-panel-header {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 25px;
+  color: #fff;
+  background: var(--navy-color, #030164);
+}
+
+.ipm-contact-logo {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 10px;
+  color: var(--primary-color, #f4732a);
+  background: #fff;
+}
+
+.ipm-contact-panel-header h3 {
+  margin: 0 0 6px;
+  font-size: 19px;
+}
+
+.ipm-contact-panel-header p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 13px;
+}
+
+.ipm-contact-panel-body {
+  padding: 26px;
+}
+
+.ipm-contact-panel-body h4,
+.ipm-email-block h4 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 15px;
+  color: var(--dark-navy, #010736);
+  font-size: 15px;
+}
+
+.ipm-contact-panel-body h4 svg,
+.ipm-email-block h4 svg {
+  color: var(--primary-color, #f4732a);
+}
+
+.ipm-email-block {
+  margin-top: 25px;
+  padding-top: 22px;
+  border-top: 1px solid var(--border-color, #e5e7ef);
+}
+
+.ipm-email-block a {
+  display: inline-block;
+  margin: 0 20px 7px 0;
+  color: var(--navy-color, #030164);
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.ipm-email-block a:hover {
+  color: var(--primary-dark, #d95b19);
+}
+
+.ipm-contact-motto {
+  padding: 20px 25px;
+  color: #fff;
+  background: var(--navy-color, #030164);
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.ipm-contact-motto strong {
+  display: block;
+  margin-top: 8px;
+  color: #ffb27e;
+  font-size: 11px;
+  letter-spacing: 0.8px;
+}
+
+/* Donations and bank details */
+.ipm-donation {
+  background: #fff;
+}
+
+.ipm-donation-note {
+  margin: 0 0 22px;
+}
+
+.ipm-payment-methods {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.ipm-payment-methods article {
+  padding: 23px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 10px;
+  background: var(--light-background, #f8f9fc);
+}
+
+.ipm-payment-methods article > span {
+  display: inline-grid;
+  width: 37px;
+  height: 37px;
+  margin-bottom: 13px;
+  place-items: center;
+  border-radius: 8px;
+  color: var(--primary-dark, #d95b19);
+  background: var(--primary-light, #fff0e7);
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.ipm-payment-methods h3 {
+  margin: 0 0 9px;
+  color: var(--dark-navy, #010736);
+  font-size: 16px;
+}
+
+.ipm-payment-methods p {
+  margin: 0;
+  color: var(--text-secondary, #555b75);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.ipm-bank-grid,
+.ipm-remittance-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.ipm-bank-card,
+.ipm-remittance-card {
+  padding: 23px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.ipm-bank-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 45px;
+  margin-bottom: 16px;
+  color: var(--primary-dark, #d95b19);
+}
+
+.ipm-bank-card-heading h3 {
+  margin: 0;
+  color: var(--dark-navy, #010736);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.ipm-bank-card > h4 {
+  margin: 0 0 14px;
+  color: var(--primary-dark, #d95b19);
+  font-size: 15px;
+}
+
+.ipm-bank-card dl {
+  margin: 0;
+}
+
+.ipm-bank-card dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-top: 1px solid var(--border-color, #e5e7ef);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.ipm-bank-card dt {
+  color: var(--text-secondary, #555b75);
+  font-weight: 650;
+}
+
+.ipm-bank-card dd {
+  margin: 0;
+  color: var(--dark-navy, #010736);
+  font-weight: 750;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.ipm-remittance-card {
+  background: var(--light-background, #f8f9fc);
+}
+
+.ipm-remittance-card h3 {
+  margin: 0 0 14px;
+  color: var(--dark-navy, #010736);
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.ipm-remittance-card strong {
+  color: var(--primary-dark, #d95b19);
+  font-size: 14px;
+}
+
+.ipm-remittance-card p {
+  margin: 12px 0 0;
+  color: var(--text-secondary, #555b75);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.ipm-bank-warning {
+  margin-top: 22px;
+}
+
+/* Closing section */
+.ipm-closing {
+  padding: 55px 0;
+  color: #fff;
+  background: var(--navy-color, #030164);
+  text-align: center;
+}
+
+.ipm-closing-inner {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.ipm-closing-inner > svg {
+  margin-bottom: 18px;
+  color: #ffad78;
+}
+
+.ipm-closing-inner h2 {
+  max-width: 900px;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(19px, 2.5vw, 27px);
+  font-weight: 850;
+  line-height: 1.6;
+}
+
+.ipm-closing-inner > span {
+  width: 60px;
+  height: 3px;
+  margin: 22px 0;
+  background: var(--primary-color, #f4732a);
+}
+
+.ipm-closing-inner p {
+  margin: 0 0 9px;
+  color: #ffb27e;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+}
+
+.ipm-closing-inner strong {
+  color: #fff;
+  font-size: 12px;
+  line-height: 1.7;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive */
+@media (max-width: 950px) {
+  .ipm-scriptures-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ipm-types-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ipm-vision-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .ipm-invitation-layout {
+    grid-template-columns: 1fr 260px;
+    gap: 25px;
+  }
+}
+
+@media (max-width: 700px) {
+  .ipm-container {
+    width: min(100% - 30px, 1180px);
+  }
+
+  .ipm-section {
+    padding: 45px 0;
+  }
+
+  .ipm-application {
+    padding: 30px 0 42px;
+  }
+
+  .ipm-section-heading {
+    margin-bottom: 23px;
+  }
+
+  .ipm-section-heading h1,
+  .ipm-section-heading h2 {
+    font-size: 25px;
+  }
+
+  .ipm-section-heading > p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .ipm-types-grid,
+  .ipm-prayer-contact-grid,
+  .ipm-payment-methods,
+  .ipm-bank-grid,
+  .ipm-remittance-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ipm-type-card {
+    min-height: auto;
+    padding: 22px;
+  }
+
+  .ipm-prayer-contact-card {
+    padding: 20px;
+  }
+
+  .ipm-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ipm-invitation-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .ipm-invitation-art {
+    min-height: 220px;
+    order: -1;
+  }
+
+  .ipm-invitation-circle {
+    width: 180px;
+    height: 180px;
+  }
+
+  .ipm-invitation-circle svg {
+    width: 45px;
+    height: 45px;
+  }
+
+  .ipm-invitation-circle span {
+    font-size: 18px;
+  }
+
+  .ipm-prayer-card {
+    padding: 27px 20px;
+  }
+
+  .ipm-contact-panel-header {
+    padding: 20px;
+  }
+
+  .ipm-contact-panel-body {
+    padding: 20px;
+  }
+
+  .ipm-bank-card,
+  .ipm-remittance-card {
+    padding: 19px;
+  }
+
+  .ipm-bank-card dl > div {
+    align-items: flex-start;
+  }
+
+  .ipm-closing {
+    padding: 42px 0;
+  }
+
+  .ipm-closing-inner h2 {
+    font-size: 19px;
+  }
+}
+
+@media (max-width: 420px) {
+  .ipm-container {
+    width: calc(100% - 24px);
+  }
+
+  .ipm-section-heading h1,
+  .ipm-section-heading h2 {
+    font-size: 23px;
+  }
+
+  .ipm-contact-link {
+    font-size: 12px;
+  }
+
+  .ipm-bank-card dl > div {
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .ipm-bank-card dd {
+    text-align: left;
+  }
+
+  .ipm-contact-panel-header h3 {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,516 @@
+
+.fpd-page {
+  background: var(--white);
+  color: var(--text-color);
+}
+
+.fpd-page .container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* HERO */
+
+.fpd-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 75px 0 72px;
+  background: var(--navy-color);
+  color: var(--white);
+  border-radius: 0;
+}
+
+.fpd-hero-content {
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.fpd-eyebrow {
+  display: inline-block;
+  margin-bottom: 17px;
+  color: #ffd1b6;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.fpd-hero h1 {
+  margin: 0;
+  color: var(--white);
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.25;
+  font-weight: 800;
+}
+
+.fpd-hero-line {
+  width: 75px;
+  height: 4px;
+  margin: 24px auto;
+  background: var(--primary-color);
+  border-radius: 5px;
+}
+
+.fpd-hero p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* INTRODUCTION */
+
+.fpd-intro-section {
+  padding: 55px 0;
+  background: var(--white);
+}
+
+.fpd-intro-heading,
+.fpd-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.fpd-heading-icon,
+.fpd-feature-icon {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 14px;
+}
+
+.fpd-intro-heading h2,
+.fpd-section-heading h2 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.35;
+  font-weight: 800;
+}
+
+.fpd-intro-copy {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.fpd-intro-copy p,
+.fpd-feature-content p {
+  margin: 0 0 17px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.fpd-intro-copy p:last-child,
+.fpd-feature-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* VIDEO AND CONTENT SECTIONS */
+
+.fpd-video-feature {
+  padding: 55px 0;
+}
+
+.fpd-video-feature-first {
+  background: var(--light-background);
+}
+
+.fpd-video-feature-second {
+  background: var(--white);
+}
+
+.fpd-feature-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 42px;
+}
+
+.fpd-feature-media,
+.fpd-feature-content {
+  min-width: 0;
+}
+
+.fpd-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.fpd-video-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #e8eaf0;
+  border: 3px solid var(--white);
+  border-radius: 11px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.fpd-video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.fpd-video-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fpd-video-play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  background: rgba(1, 7, 54, 0.12);
+  transition: background 0.25s ease;
+}
+
+.fpd-video-card:hover .fpd-video-play {
+  background: rgba(1, 7, 54, 0.35);
+}
+
+.fpd-feature-icon {
+  margin-bottom: 20px;
+}
+
+.fpd-feature-content strong {
+  color: var(--dark-navy);
+}
+
+/* CONTACTS */
+
+.fpd-contact-section {
+  padding: 55px 0;
+  background: var(--light-background);
+}
+
+.fpd-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.fpd-contact-card {
+  padding: 25px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+}
+
+.fpd-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.fpd-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 43px;
+  height: 43px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 12px;
+}
+
+.fpd-contact-heading h3 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: 17px;
+  line-height: 1.4;
+  font-weight: 800;
+}
+
+.fpd-contact-label {
+  margin: 0 0 12px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.fpd-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fpd-contact-number {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 11px 12px;
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+}
+
+.fpd-contact-number > span {
+  color: var(--dark-navy);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.fpd-contact-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.fpd-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 10px;
+  color: var(--white);
+  background: var(--navy-color);
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.fpd-contact-actions a:hover {
+  background: var(--primary-dark);
+}
+
+/* BIBLE VERSES */
+
+.fpd-bible-section {
+  padding: 60px 0;
+  background: var(--white);
+}
+
+.fpd-bible-section > .container > .fpd-section-heading {
+  max-width: 850px;
+  margin: 0 auto 38px;
+}
+
+.fpd-verse-group {
+  margin-top: 38px;
+}
+
+.fpd-verse-group > h3 {
+  margin: 0 0 20px;
+  padding-bottom: 12px;
+  color: var(--dark-navy);
+  border-bottom: 2px solid var(--primary-light);
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.fpd-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.fpd-verse-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 19px;
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 11px;
+}
+
+.fpd-verse-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  color: var(--white);
+  background: var(--navy-color);
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.fpd-verse-card h4 {
+  margin: 2px 0 8px;
+  color: var(--primary-dark);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.fpd-verse-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* PRAYER */
+
+.fpd-prayer-section {
+  padding: 60px 0;
+  background: var(--orange-background);
+}
+
+.fpd-prayer-card {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 38px;
+  background: var(--white);
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.fpd-prayer-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 18px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 16px;
+}
+
+.fpd-prayer-card h2 {
+  margin: 0 0 25px;
+  color: var(--dark-navy);
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.4;
+  font-weight: 800;
+}
+
+.fpd-prayer-copy {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.fpd-prayer-copy p {
+  margin: 0 0 16px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.fpd-prayer-copy > strong {
+  display: block;
+  margin-top: 20px;
+  color: var(--primary-dark);
+  font-size: 18px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .fpd-feature-layout {
+    gap: 25px;
+  }
+
+  .fpd-contact-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 680px) {
+  .fpd-page .container {
+    width: min(100% - 30px, 1180px);
+  }
+
+  .fpd-hero {
+    padding: 55px 0;
+  }
+
+  .fpd-intro-section,
+  .fpd-contact-section,
+  .fpd-bible-section,
+  .fpd-prayer-section {
+    padding: 40px 0;
+  }
+
+  .fpd-intro-heading,
+  .fpd-section-heading {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .fpd-intro-copy p,
+  .fpd-feature-content p {
+    font-size: 14px;
+    text-align: left;
+  }
+
+  .fpd-video-feature {
+    padding: 38px 0;
+  }
+
+  .fpd-feature-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .fpd-video-grid {
+    gap: 10px;
+  }
+
+  .fpd-contact-grid,
+  .fpd-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fpd-contact-card {
+    padding: 18px;
+  }
+
+  .fpd-contact-number {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .fpd-prayer-card {
+    padding: 25px 19px;
+  }
+
+  .fpd-prayer-copy p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+  .fpd-contact-actions {
+    width: 100%;
+  }
+
+  .fpd-contact-actions a {
+    flex: 1;
+  }
+}

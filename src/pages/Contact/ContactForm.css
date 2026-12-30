@@ -1,0 +1,335 @@
+
+.ipl-form-card {
+  width: 100%;
+  padding: 27px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: var(--shadow, 0 5px 20px rgba(3, 1, 100, 0.08));
+}
+
+.ipl-form-header {
+  text-align: center;
+}
+
+.ipl-form-icon {
+  display: grid;
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 13px;
+  place-items: center;
+  border-radius: 12px;
+  color: var(--primary-dark, #d95b19);
+  background: var(--primary-light, #fff0e7);
+}
+
+.ipl-form-eyebrow {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--primary-dark, #d95b19);
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 1px;
+}
+
+.ipl-form-header h2 {
+  margin: 0;
+  color: var(--dark-navy, #010736);
+  font-size: 23px;
+  font-weight: 850;
+  line-height: 1.35;
+}
+
+.ipl-form-header > p {
+  max-width: 430px;
+  margin: 9px auto 0;
+  color: var(--text-secondary, #555b75);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.ipl-form-divider {
+  height: 1px;
+  margin: 22px 0;
+  background: var(--border-color, #e5e7ef);
+}
+
+.ipl-form-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 19px;
+}
+
+.ipl-form-section-heading > span {
+  display: grid;
+  width: 37px;
+  height: 37px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 8px;
+  color: var(--primary-dark, #d95b19);
+  background: var(--primary-light, #fff0e7);
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.ipl-form-section-heading h3 {
+  margin: 0 0 3px;
+  color: var(--dark-navy, #010736);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.ipl-form-section-heading p {
+  margin: 0;
+  color: var(--text-secondary, #555b75);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.ipl-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ipl-form-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ipl-form-field-full {
+  grid-column: 1 / -1;
+}
+
+.ipl-form-field label {
+  color: var(--dark-navy, #010736);
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.ipl-form-field label span,
+.ipl-form-footer > p span {
+  color: #dc2626;
+}
+
+.ipl-form-field input,
+.ipl-form-field textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 12px 13px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 7px;
+  outline: none;
+  color: var(--dark-navy, #010736);
+  background: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.5;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ipl-form-field input {
+  height: 43px;
+}
+
+.ipl-form-field textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.ipl-form-field input::placeholder,
+.ipl-form-field textarea::placeholder {
+  color: #9a9db0;
+}
+
+.ipl-form-field input:focus,
+.ipl-form-field textarea:focus {
+  border-color: var(--primary-color, #f4732a);
+  box-shadow: 0 0 0 3px rgba(244, 115, 42, 0.1);
+}
+
+.ipl-form-field input.ipl-has-error,
+.ipl-form-field textarea.ipl-has-error {
+  border-color: #dc2626;
+  background: #fffafa;
+}
+
+.ipl-form-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  color: #dc2626;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.ipl-form-error svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+}
+
+.ipl-form-prayer-heading {
+  margin-top: 28px;
+}
+
+.ipl-form-submit-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 12px;
+  border: 1px solid #fecaca;
+  border-radius: 7px;
+  color: #b91c1c;
+  background: #fef2f2;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.ipl-form-submit-error svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+}
+
+.ipl-form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 23px;
+  padding-top: 19px;
+  border-top: 1px solid var(--border-color, #e5e7ef);
+}
+
+.ipl-form-footer > p {
+  margin: 0;
+  color: var(--text-secondary, #555b75);
+  font-size: 11px;
+}
+
+.ipl-form-submit-button,
+.ipl-form-another-button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 7px;
+  color: #fff;
+  background: var(--primary-color, #f4732a);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.ipl-form-submit-button:hover:not(:disabled),
+.ipl-form-another-button:hover {
+  transform: translateY(-2px);
+  background: var(--primary-dark, #d95b19);
+}
+
+.ipl-form-submit-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Success state */
+.ipl-form-success {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 35px 10px;
+  text-align: center;
+}
+
+.ipl-form-success-icon {
+  display: grid;
+  width: 75px;
+  height: 75px;
+  margin-bottom: 18px;
+  place-items: center;
+  border-radius: 50%;
+  color: #218838;
+  background: #eaf7ed;
+}
+
+.ipl-form-success h3 {
+  margin: 0 0 12px;
+  color: var(--dark-navy, #010736);
+  font-size: 22px;
+}
+
+.ipl-form-success > p {
+  max-width: 420px;
+  margin: 0 0 22px;
+  color: var(--text-secondary, #555b75);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.ipl-form-another-button {
+  min-height: 42px;
+}
+
+/* Responsive form */
+@media (max-width: 1050px) {
+  .ipl-form-card {
+    padding: 22px;
+  }
+
+  .ipl-form-grid {
+    gap: 13px;
+  }
+}
+
+@media (max-width: 760px) {
+  .ipl-form-card {
+    padding: 21px 17px;
+    border-radius: 10px;
+  }
+
+  .ipl-form-header h2 {
+    font-size: 21px;
+  }
+
+  .ipl-form-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .ipl-form-field-full {
+    grid-column: auto;
+  }
+
+  .ipl-form-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .ipl-form-submit-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 400px) {
+  .ipl-form-card {
+    padding: 18px 13px;
+  }
+
+  .ipl-form-header h2 {
+    font-size: 19px;
+  }
+
+  .ipl-form-section-heading h3 {
+    font-size: 15px;
+  }
+}

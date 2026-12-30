@@ -1,0 +1,916 @@
+
+/* ==========================================
+   GIFTS OF THE HOLY SPIRIT PAGE
+   INTERNATIONAL PRAYER LINE - GOD'S FAMILY
+========================================== */
+
+.gifts-page {
+  width: 100%;
+  overflow: hidden;
+  color: #010736;
+  background: #ffffff;
+}
+
+.gifts-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.gifts-hero {
+  min-height: 245px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 45px 20px;
+  background: linear-gradient(120deg, #030164, #010736);
+}
+
+.gifts-hero::before {
+  content: "";
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  top: -220px;
+  left: -100px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+}
+
+.gifts-hero::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  right: -100px;
+  bottom: -210px;
+  border: 1px solid rgba(244, 115, 42, 0.35);
+  border-radius: 50%;
+}
+
+.gifts-hero-decoration {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(244, 115, 42, 0.12);
+  pointer-events: none;
+}
+
+.gifts-hero-decoration-one {
+  width: 110px;
+  height: 110px;
+  top: 25px;
+  right: 14%;
+}
+
+.gifts-hero-decoration-two {
+  width: 65px;
+  height: 65px;
+  bottom: 20px;
+  left: 17%;
+}
+
+.gifts-hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.gifts-hero-label {
+  display: inline-block;
+  color: #ffb486;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.gifts-hero h1 {
+  color: #ffffff;
+  font-size: clamp(28px, 4vw, 46px);
+  font-weight: 850;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.gifts-hero-line {
+  width: 65px;
+  height: 4px;
+  margin: 17px auto 0;
+  background: #f4732a;
+  border-radius: 10px;
+}
+
+/* ==========================================
+   COMMON SECTION HEADING
+========================================== */
+
+.gifts-section-heading {
+  text-align: center;
+  margin-bottom: 27px;
+}
+
+.gifts-section-label {
+  display: block;
+  color: #d95b19;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 1.5px;
+  line-height: 1.5;
+  margin-bottom: 7px;
+}
+
+.gifts-section-heading h2,
+.gifts-intro-heading h2 {
+  color: #030164;
+  font-size: clamp(22px, 2.6vw, 30px);
+  font-weight: 850;
+  line-height: 1.35;
+  margin: 0;
+}
+
+.gifts-section-heading h2::after,
+.gifts-intro-heading h2::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  margin: 11px auto 0;
+  border-radius: 5px;
+  background: #f4732a;
+}
+
+/* ==========================================
+   INTRODUCTION
+========================================== */
+
+.gifts-intro-section {
+  padding: 40px 0 34px;
+  background: #ffffff;
+}
+
+.gifts-intro-heading {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto 23px;
+}
+
+.gifts-intro-content {
+  padding: 23px 27px;
+  background: #fff5ef;
+  border: 1px solid #f9dfcf;
+  border-radius: 12px;
+  border-left: 4px solid #f4732a;
+}
+
+.gifts-intro-content p {
+  color: #333b58;
+  font-size: 15px;
+  line-height: 1.85;
+  margin: 0 0 13px;
+  text-align: justify;
+}
+
+.gifts-intro-content p:last-child {
+  margin-bottom: 0;
+}
+
+.gifts-intro-content strong {
+  color: #030164;
+}
+
+/* ==========================================
+   DIFFERENT GIFTS
+========================================== */
+
+.gifts-list-section {
+  padding: 36px 0;
+  background: #f8f9fc;
+}
+
+.gifts-list-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.gifts-list-card {
+  position: relative;
+  min-width: 0;
+  padding: 17px 15px;
+  background: #ffffff;
+  border: 1px solid #e5e7ef;
+  border-radius: 11px;
+  box-shadow: 0 3px 12px rgba(3, 1, 100, 0.04);
+  transition: 0.25s ease;
+}
+
+.gifts-list-card:hover {
+  transform: translateY(-4px);
+  border-color: #f4732a;
+  box-shadow: 0 8px 20px rgba(3, 1, 100, 0.09);
+}
+
+.gifts-list-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.gifts-list-count {
+  color: #d95b19;
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.gifts-list-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  color: #f4732a;
+  background: #fff0e7;
+  border-radius: 9px;
+}
+
+.gifts-list-card h3 {
+  color: #030164;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin: 0 0 8px;
+}
+
+.gifts-list-card p {
+  color: #555b75;
+  font-size: 13px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* ==========================================
+   VIDEO GRID
+========================================== */
+
+.gifts-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: 100%;
+}
+
+.gifts-video-card {
+  min-width: 0;
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #030164;
+  border-radius: 9px;
+  box-shadow: 0 4px 12px rgba(3, 1, 100, 0.1);
+}
+
+.gifts-video-card iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ==========================================
+   FIRST VIDEO + CONTENT SECTION
+========================================== */
+
+.gifts-video-content-section {
+  padding: 40px 0;
+  background: #ffffff;
+}
+
+.gifts-video-content-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 35px;
+}
+
+.gifts-video-side,
+.gifts-content-side {
+  min-width: 0;
+}
+
+.gifts-content-side h2,
+.gifts-use-content h2 {
+  color: #030164;
+  font-size: clamp(21px, 2.3vw, 27px);
+  font-weight: 850;
+  line-height: 1.4;
+  margin: 0 0 19px;
+}
+
+.gifts-reasons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.gifts-reasons-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  background: #f8f9fc;
+  border: 1px solid #e5e7ef;
+  border-radius: 8px;
+}
+
+.gifts-reasons-list-item svg {
+  flex-shrink: 0;
+  color: #f4732a;
+  margin-top: 2px;
+}
+
+.gifts-reasons-list-item p {
+  color: #333b58;
+  font-size: 14px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ==========================================
+   FULL WIDTH REASONS
+========================================== */
+
+.gifts-reasons-section {
+  padding: 35px 0;
+  background: #fff5ef;
+}
+
+.gifts-reasons-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.gifts-reason-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 76px;
+  padding: 15px;
+  background: #ffffff;
+  border: 1px solid #f3dfd3;
+  border-radius: 9px;
+  transition: 0.25s ease;
+}
+
+.gifts-reason-card:hover {
+  border-color: #f4732a;
+  transform: translateY(-3px);
+}
+
+.gifts-reason-card span {
+  flex-shrink: 0;
+  color: #d95b19;
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.gifts-reason-card p {
+  color: #333b58;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ==========================================
+   NEW COMPACT CONTACT DESIGN
+========================================== */
+
+.gifts-contact-section {
+  padding: 20px 16px;
+  background: #ffffff;
+}
+
+.gifts-contact-panel {
+  max-width: 1050px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e5e7ef;
+  border-radius: 11px;
+  box-shadow: 0 4px 15px rgba(3, 1, 100, 0.06);
+}
+
+.gifts-contact-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 17px;
+  color: #ffffff;
+  background: #030164;
+  border-bottom: 3px solid #f4732a;
+}
+
+.gifts-contact-header-icon {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  background: rgba(244, 115, 42, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 9px;
+}
+
+.gifts-contact-header span {
+  display: block;
+  color: #ffb486;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  margin-bottom: 2px;
+}
+
+.gifts-contact-header h2 {
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 750;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.gifts-contact-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 22px;
+  padding: 5px 18px;
+}
+
+.gifts-contact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 9px;
+  min-width: 0;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e7ef;
+}
+
+.gifts-contact-row:nth-last-child(-n + 2) {
+  border-bottom: none;
+}
+
+.gifts-contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-width: 0;
+}
+
+.gifts-contact-index {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: #d95b19;
+  background: #fff0e7;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.gifts-contact-number {
+  color: #010736;
+  font-size: 14px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.gifts-contact-buttons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.gifts-contact-buttons a {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.gifts-call-button {
+  background: #030164;
+}
+
+.gifts-call-button:hover {
+  background: #010736;
+  transform: translateY(-2px);
+}
+
+.gifts-whatsapp-button {
+  background: #218838;
+}
+
+.gifts-whatsapp-button:hover {
+  background: #176b2b;
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   HOW TO USE SPIRITUAL GIFTS
+========================================== */
+
+.gifts-use-section {
+  padding: 42px 0;
+  background: #f8f9fc;
+}
+
+.gifts-use-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+  gap: 35px;
+}
+
+.gifts-use-content,
+.gifts-use-videos {
+  min-width: 0;
+}
+
+.gifts-use-content p {
+  color: #424a65;
+  font-size: 14px;
+  line-height: 1.8;
+  text-align: justify;
+  margin: 0 0 13px;
+}
+
+.gifts-use-content .gifts-invitation {
+  padding: 13px 15px;
+  color: #030164;
+  background: #fff0e7;
+  border-left: 3px solid #f4732a;
+  border-radius: 7px;
+  text-align: left;
+  margin-top: 17px;
+}
+
+/* ==========================================
+   BIBLE VERSES
+========================================== */
+
+.gifts-bible-section {
+  padding: 42px 0;
+  background: #ffffff;
+}
+
+.gifts-bible-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.gifts-bible-tab {
+  min-height: 42px;
+  padding: 10px 20px;
+  color: #030164;
+  background: #f8f9fc;
+  border: 1px solid #e5e7ef;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.gifts-bible-tab:hover,
+.gifts-bible-tab.active {
+  color: #ffffff;
+  background: #030164;
+  border-color: #030164;
+}
+
+.gifts-bible-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.gifts-verse-card {
+  padding: 17px;
+  background: #f8f9fc;
+  border: 1px solid #e5e7ef;
+  border-left: 3px solid #f4732a;
+  border-radius: 9px;
+  transition: 0.2s ease;
+}
+
+.gifts-verse-card:hover {
+  border-color: #f4732a;
+  box-shadow: 0 4px 13px rgba(3, 1, 100, 0.06);
+}
+
+.gifts-verse-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+
+.gifts-verse-heading span {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: #d95b19;
+  background: #fff0e7;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 850;
+}
+
+.gifts-verse-heading h3 {
+  color: #030164;
+  font-size: 15px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.gifts-verse-card p {
+  color: #424a65;
+  font-size: 13px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* ==========================================
+   HEARTFELT PRAYER
+========================================== */
+
+.gifts-prayer-section {
+  padding: 38px 20px;
+  background: #fff5ef;
+}
+
+.gifts-prayer-card {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 28px 35px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #f3dfd3;
+  border-radius: 13px;
+  box-shadow: 0 5px 20px rgba(3, 1, 100, 0.06);
+}
+
+.gifts-prayer-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 13px;
+  color: #f4732a;
+  background: #fff0e7;
+  border-radius: 12px;
+}
+
+.gifts-prayer-card h2 {
+  max-width: 760px;
+  color: #030164;
+  font-size: clamp(20px, 2.5vw, 27px);
+  font-weight: 850;
+  line-height: 1.4;
+  margin: 0 auto 22px;
+}
+
+.gifts-prayer-content {
+  text-align: left;
+}
+
+.gifts-prayer-content p {
+  color: #424a65;
+  font-size: 14px;
+  line-height: 1.85;
+  margin: 0 0 13px;
+}
+
+.gifts-prayer-content p:last-child {
+  color: #030164;
+  font-weight: 800;
+  text-align: center;
+  margin: 20px 0 0;
+}
+
+/* ==========================================
+   RESPONSIVE TABLET
+========================================== */
+
+@media (max-width: 1050px) {
+  .gifts-list-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .gifts-reasons-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gifts-video-content-grid,
+  .gifts-use-grid {
+    gap: 23px;
+  }
+}
+
+@media (max-width: 800px) {
+  .gifts-video-content-grid,
+  .gifts-use-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .gifts-video-content-grid .gifts-video-side {
+    order: 1;
+  }
+
+  .gifts-video-content-grid .gifts-content-side {
+    order: 2;
+  }
+
+  .gifts-use-content {
+    order: 1;
+  }
+
+  .gifts-use-videos {
+    order: 2;
+  }
+
+  .gifts-contact-list {
+    column-gap: 12px;
+  }
+}
+
+/* ==========================================
+   RESPONSIVE MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+  .gifts-container {
+    width: calc(100% - 28px);
+  }
+
+  .gifts-hero {
+    min-height: 190px;
+    padding: 35px 15px;
+  }
+
+  .gifts-hero h1 {
+    font-size: 27px;
+  }
+
+  .gifts-intro-section,
+  .gifts-video-content-section,
+  .gifts-use-section,
+  .gifts-bible-section {
+    padding: 28px 0;
+  }
+
+  .gifts-intro-content {
+    padding: 17px;
+  }
+
+  .gifts-intro-content p {
+    font-size: 14px;
+    line-height: 1.75;
+    text-align: left;
+  }
+
+  .gifts-list-section {
+    padding: 28px 0;
+  }
+
+  .gifts-list-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .gifts-list-card {
+    padding: 13px 11px;
+  }
+
+  .gifts-list-card h3 {
+    font-size: 13px;
+  }
+
+  .gifts-list-card p {
+    font-size: 12px;
+  }
+
+  .gifts-video-grid {
+    gap: 8px;
+  }
+
+  .gifts-video-content-grid,
+  .gifts-use-grid {
+    gap: 20px;
+  }
+
+  .gifts-content-side h2,
+  .gifts-use-content h2 {
+    font-size: 21px;
+  }
+
+  .gifts-reasons-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .gifts-reason-card {
+    min-height: auto;
+    padding: 12px;
+  }
+
+  .gifts-contact-section {
+    padding: 16px 12px;
+  }
+
+  .gifts-contact-list {
+    grid-template-columns: 1fr;
+    padding: 5px 13px;
+  }
+
+  .gifts-contact-row:nth-last-child(-n + 2) {
+    border-bottom: 1px solid #e5e7ef;
+  }
+
+  .gifts-contact-row:last-child {
+    border-bottom: none;
+  }
+
+  .gifts-contact-number {
+    font-size: 14px;
+  }
+
+  .gifts-bible-tabs {
+    flex-direction: column;
+  }
+
+  .gifts-bible-tab {
+    width: 100%;
+  }
+
+  .gifts-bible-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .gifts-prayer-section {
+    padding: 25px 12px;
+  }
+
+  .gifts-prayer-card {
+    padding: 22px 17px;
+  }
+
+  .gifts-prayer-content p {
+    font-size: 13px;
+    text-align: left;
+  }
+}
+
+@media (max-width: 390px) {
+  .gifts-list-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gifts-contact-number {
+    font-size: 13px;
+  }
+
+  .gifts-contact-detail {
+    gap: 7px;
+  }
+
+  .gifts-contact-buttons {
+    gap: 5px;
+  }
+
+  .gifts-contact-buttons a {
+    width: 30px;
+    height: 30px;
+  }
+}

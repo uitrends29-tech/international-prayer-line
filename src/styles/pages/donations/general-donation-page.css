@@ -1,0 +1,1837 @@
+
+/* =========================================
+   GENERAL DONATION PAGE
+   INTERNATIONAL PRAYER LINE - GOD'S FAMILY
+========================================= */
+
+.gd-page {
+  --gd-orange: #F4732A;
+  --gd-orange-dark: #D95B19;
+  --gd-orange-light: #FFF0E7;
+  --gd-navy: #030164;
+  --gd-dark: #010736;
+  --gd-text: #010736;
+  --gd-muted: #555B75;
+  --gd-border: #E5E7EF;
+  --gd-light: #F8F9FC;
+  --gd-white: #FFFFFF;
+
+  width: 100%;
+  overflow: hidden;
+  color: var(--gd-text);
+  background: var(--gd-white);
+}
+
+.gd-page *,
+.gd-page *::before,
+.gd-page *::after {
+  box-sizing: border-box;
+}
+
+.gd-container {
+  width: min(1180px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.gd-section-space {
+  padding: 64px 0;
+}
+
+.gd-page p {
+  color: var(--gd-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.gd-page h1,
+.gd-page h2,
+.gd-page h3,
+.gd-page h4 {
+  color: var(--gd-dark);
+}
+
+.gd-page a {
+  transition: all 0.25s ease;
+}
+
+/* =========================================
+   COMPACT HERO
+========================================= */
+
+.gd-hero {
+  position: relative;
+  padding: 22px 0;
+  background: var(--gd-navy);
+  color: var(--gd-white);
+  overflow: hidden;
+}
+
+.gd-hero-layout {
+  display: block;
+  min-height: auto;
+}
+
+.gd-hero-content {
+  width: 100%;
+  padding: 0;
+  text-align: center;
+}
+
+.gd-hero-kicker {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--gd-orange);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.gd-hero-overline {
+  margin: 0 0 7px;
+  color: rgba(255, 255, 255, 0.75) !important;
+  font-size: 11px !important;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+}
+
+.gd-hero-content h1 {
+  margin: 0;
+  color: var(--gd-white);
+  font-size: clamp(23px, 3vw, 32px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.gd-hero-divider {
+  display: flex;
+  justify-content: center;
+  margin-top: 11px;
+}
+
+.gd-hero-divider span {
+  display: block;
+  width: 45px;
+  height: 3px;
+  background: var(--gd-orange);
+}
+
+/* =========================================
+   COMMON SECTION HEADING
+========================================= */
+
+.gd-section-heading {
+  max-width: 760px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.gd-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--gd-orange-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  line-height: 1.5;
+}
+
+.gd-section-heading h2 {
+  margin: 0 0 12px;
+  color: var(--gd-navy);
+  font-size: clamp(25px, 3vw, 34px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.gd-section-heading > p {
+  max-width: 680px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.gd-introduction {
+  background: var(--gd-white);
+}
+
+.gd-intro-layout {
+  display: grid;
+  grid-template-columns: 0.72fr 1.6fr;
+  gap: 45px;
+  align-items: start;
+}
+
+.gd-intro-aside {
+  position: sticky;
+  top: 100px;
+  padding: 30px 25px;
+  background: var(--gd-light);
+  border: 1px solid var(--gd-border);
+  border-top: 4px solid var(--gd-orange);
+  border-radius: 10px;
+}
+
+.gd-intro-aside-symbol {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  background: var(--gd-orange-light);
+  color: var(--gd-orange-dark);
+}
+
+.gd-intro-aside > span {
+  color: var(--gd-orange-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.gd-intro-aside h3 {
+  margin: 12px 0;
+  color: var(--gd-navy);
+  font-size: 23px;
+  line-height: 1.45;
+}
+
+.gd-intro-aside-line {
+  width: 45px;
+  height: 3px;
+  margin: 18px 0;
+  background: var(--gd-orange);
+}
+
+.gd-intro-aside p {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.gd-intro-content h2 {
+  margin: 0 0 18px;
+  color: var(--gd-navy);
+  font-size: clamp(26px, 3vw, 35px);
+  line-height: 1.3;
+}
+
+.gd-intro-content h2 span {
+  color: var(--gd-orange-dark);
+}
+
+.gd-intro-content > p {
+  margin: 0 0 15px;
+}
+
+.gd-intro-hero-message {
+  margin: 20px 0;
+  padding: 20px 22px;
+  background: var(--gd-orange-light);
+  border-left: 4px solid var(--gd-orange);
+  border-radius: 0 8px 8px 0;
+}
+
+.gd-intro-hero-message h3 {
+  margin: 0 0 13px;
+  color: var(--gd-navy);
+  font-size: 19px;
+  line-height: 1.5;
+}
+
+.gd-intro-verse {
+  margin: 0 0 13px;
+  padding: 12px 16px;
+  background: var(--gd-white);
+  border: 1px solid var(--gd-border);
+  border-radius: 7px;
+}
+
+.gd-intro-verse p {
+  margin: 0 0 5px;
+  color: var(--gd-dark);
+  font-size: 16px;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.gd-intro-verse strong {
+  color: var(--gd-orange-dark);
+  font-size: 12px;
+}
+
+.gd-intro-hero-message > p {
+  margin: 0 0 14px;
+}
+
+.gd-intro-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 17px;
+  border-radius: 5px;
+  background: var(--gd-orange);
+  color: var(--gd-white) !important;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.gd-intro-button:hover {
+  background: var(--gd-orange-dark);
+  transform: translateY(-2px);
+}
+
+.gd-intro-highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-top: 22px;
+  padding: 17px;
+  background: var(--gd-light);
+  border: 1px solid var(--gd-border);
+  border-radius: 8px;
+}
+
+.gd-intro-highlight > svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: var(--gd-orange-dark);
+}
+
+.gd-intro-highlight p {
+  margin: 0;
+  color: var(--gd-dark);
+  font-weight: 600;
+}
+
+/* =========================================
+   WHY SUPPORT / MINISTRY CARDS
+========================================= */
+
+.gd-why-section {
+  background: var(--gd-light);
+}
+
+.gd-ministry-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.gd-ministry-card {
+  position: relative;
+  padding: 23px;
+  background: var(--gd-white);
+  border: 1px solid var(--gd-border);
+  border-radius: 9px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gd-ministry-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(3, 1, 100, 0.09);
+}
+
+.gd-ministry-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.gd-ministry-card-top > span {
+  color: #AEB1C8;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.gd-ministry-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 9px;
+  background: var(--gd-orange-light);
+  color: var(--gd-orange-dark);
+}
+
+.gd-ministry-card h3 {
+  min-height: 48px;
+  margin: 0;
+  color: var(--gd-navy);
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+.gd-ministry-card-line {
+  width: 38px;
+  height: 3px;
+  margin: 13px 0;
+  background: var(--gd-orange);
+}
+
+.gd-ministry-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.gd-why-closing {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 25px;
+  padding: 18px 22px;
+  background: var(--gd-white);
+  border-left: 4px solid var(--gd-orange);
+  border-radius: 6px;
+}
+
+.gd-why-closing svg {
+  flex-shrink: 0;
+  color: var(--gd-orange-dark);
+}
+
+.gd-why-closing p {
+  margin: 0;
+  color: var(--gd-dark);
+  font-weight: 600;
+}
+
+/* =========================================
+   WHATSAPP HELP SECTIONS
+========================================= */
+
+.gd-help-section {
+  padding: 58px 0;
+  background: var(--gd-navy);
+}
+
+.gd-heading-light h2 {
+  color: var(--gd-white);
+}
+
+.gd-heading-light > p {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.gd-heading-light .gd-eyebrow {
+  color: #FFB17F;
+}
+
+.gd-help-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.gd-help-panel {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 24px;
+  background: var(--gd-white);
+  border-radius: 9px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.gd-help-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 49px;
+  height: 49px;
+  background: var(--gd-orange-light);
+  color: var(--gd-orange-dark);
+  border-radius: 50%;
+}
+
+.gd-help-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.gd-help-label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--gd-orange-dark);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.gd-help-content h3 {
+  margin: 0 0 6px;
+  color: var(--gd-navy);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.gd-help-content > p {
+  margin: 0 0 15px;
+  font-size: 12px;
+}
+
+.gd-help-number-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.gd-help-number-grid a,
+.gd-donor-contact-list a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--gd-border);
+  border-radius: 5px;
+  color: var(--gd-dark);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.gd-help-number-grid a > svg:first-child,
+.gd-donor-contact-list a > svg:first-child {
+  flex-shrink: 0;
+  color: var(--gd-orange-dark);
+}
+
+.gd-help-number-grid a > span,
+.gd-donor-contact-list a > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.gd-help-number-grid a > svg:last-child,
+.gd-donor-contact-list a > svg:last-child {
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.gd-help-number-grid a:hover,
+.gd-donor-contact-list a:hover {
+  border-color: var(--gd-orange);
+  background: var(--gd-orange-light);
+}
+
+.gd-help-section-alt {
+  background: #010736;
+}
+
+/* =========================================
+   DONATION METHODS
+========================================= */
+
+.gd-method-section {
+  background: var(--gd-white);
+}
+
+.gd-method-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.gd-method-card {
+  position: relative;
+  padding: 26px 23px;
+  text-align: center;
+  background: var(--gd-light);
+  border: 1px solid var(--gd-border);
+  border-radius: 9px;
+}
+
+.gd-method-number {
+  position: absolute;
+  top: 13px;
+  right: 16px;
+  color: #C9CAD8;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.gd-method-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 62px;
+  height: 62px;
+  margin: 8px auto 17px;
+  background: var(--gd-orange-light);
+  color: var(--gd-orange-dark);
+  border-radius: 50%;
+}
+
+.gd-method-card h3 {
+  margin: 0 0 9px;
+  color: var(--gd-navy);
+  font-size: 18px;
+}
+
+.gd-method-card p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.gd-method-warning,
+.gd-transparency-note,
+.gd-bank-important {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-top: 25px;
+  padding: 18px 20px;
+  background: var(--gd-orange-light);
+  border: 1px solid #F9D5C0;
+  border-radius: 7px;
+}
+
+.gd-method-warning svg,
+.gd-transparency-note svg,
+.gd-bank-important svg {
+  flex-shrink: 0;
+  color: var(--gd-orange-dark);
+}
+
+.gd-method-warning p,
+.gd-transparency-note p,
+.gd-bank-important p {
+  margin: 0;
+  color: var(--gd-dark);
+  font-size: 13px;
+}
+
+/* =========================================
+   DONOR INSTRUCTIONS
+========================================= */
+
+.gd-instructions-section {
+  background: var(--gd-light);
+}
+
+.gd-instructions-layout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.gd-instructions-heading h2 {
+  margin: 0 0 13px;
+  color: var(--gd-navy);
+  font-size: 30px;
+  line-height: 1.3;
+}
+
+.gd-instructions-heading > p {
+  margin: 0;
+}
+
+.gd-instructions-art {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+  padding: 25px 15px;
+  background: var(--gd-white);
+  border: 1px solid var(--gd-border);
+  border-radius: 9px;
+}
+
+.gd-instructions-art-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 105px;
+  height: 105px;
+  margin-bottom: 15px;
+  background: var(--gd-orange-light);
+  color: var(--gd-orange-dark);
+  border-radius: 50%;
+}
+
+.gd-instructions-art > span {
+  color: var(--gd-orange-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.gd-instructions-art strong {
+  margin-top: 8px;
+  color: var(--gd-navy);
+  font-size: 11px;
+  letter-spacing: 0.7px;
+  text-align: center;
+}
+
+.gd-instructions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.gd-instruction-item {
+  display: grid;
+  grid-template-columns: 34px 20px 1fr;
+  align-items: start;
+  gap: 12px;
+  padding: 15px;
+  background: var(--gd-white);
+  border: 1px solid var(--gd-border);
+  border-radius: 7px;
+}
+
+.gd-instruction-item > span {
+  color: var(--gd-orange-dark);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.gd-instruction-item > svg {
+  margin-top: 2px;
+  color: #218838;
+}
+
+.gd-instruction-item p {
+  margin: 0;
+  color: var(--gd-dark);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.gd-transparency-note {
+  background: var(--gd-white);
+  border-color: var(--gd-border);
+}
+
+/* =========================================
+   SCRIPTURE CARDS
+========================================= */
+
+.gd-scriptures-section {
+  background: var(--gd-white);
+}
+
+.gd-scripture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.gd-scripture-card {
+  padding: 22px;
+  background: var(--gd-light);
+  border: 1px solid var(--gd-border);
+  border-radius: 8px;
+}
+
+.gd-scripture-featured {
+  background: var(--gd-orange-light);
+  border-color: #F5C9AE;
+}
+
+.gd-scripture-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 13px;
+}
+
+.gd-scripture-top span {
+  color: var(--gd-orange-dark);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.gd-scripture-top svg {
+  color: var(--gd-orange-dark);
+}
+
+.gd-scripture-card p {
+  margin: 0 0 15px;
+  color: var(--gd-dark);
+  font-size: 14px;
+  line-height: 1.8;
+  font-style: italic;
+}
+
+.gd-scripture-card > strong {
+  color: var(--gd-navy);
+  font-size: 12px;
+}
+
+/* =========================================
+   DONOR PRAYER
+========================================= */
+
+.gd-prayer-section {
+  position: relative;
+  padding: 65px 0;
+  background: var(--gd-navy);
+  color: var(--gd-white);
+}
+
+.gd-prayer-inner {
+  max-width: 850px;
+  text-align: center;
+}
+
+.gd-prayer-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 20px;
+  background: rgba(244, 115, 42, 0.15);
+  border: 1px solid rgba(244, 115, 42, 0.4);
+  border-radius: 50%;
+  color: var(--gd-orange);
+}
+
+.gd-prayer-inner .gd-eyebrow {
+  color: #FFB17F;
+}
+
+.gd-prayer-inner h2 {
+  margin: 0 0 28px;
+  color: var(--gd-white);
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.35;
+}
+
+.gd-prayer-text {
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 9px;
+  text-align: left;
+}
+
+.gd-prayer-text p {
+  margin: 0 0 14px;
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 14px;
+}
+
+.gd-prayer-text .gd-prayer-greeting {
+  color: var(--gd-orange);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.gd-prayer-text .gd-prayer-ending {
+  margin: 20px 0 0;
+  color: var(--gd-white);
+  font-weight: 700;
+}
+
+/* =========================================
+   SUPPORT INVITATION
+========================================= */
+
+.gd-invitation-section {
+  background: var(--gd-light);
+}
+
+.gd-invitation-layout {
+  display: grid;
+  grid-template-columns: 0.65fr 1.35fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.gd-invitation-art {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 280px;
+  background: var(--gd-white);
+  border: 1px solid var(--gd-border);
+  border-radius: 10px;
+}
+
+.gd-invitation-art-ring {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 175px;
+  height: 175px;
+  border: 2px solid #F8C5A8;
+  border-radius: 50%;
+}
+
+.gd-invitation-art-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 125px;
+  height: 125px;
+  background: var(--gd-orange-light);
+  border-radius: 50%;
+  color: var(--gd-orange-dark);
+}
+
+.gd-invitation-star {
+  position: absolute;
+  color: var(--gd-orange);
+  font-size: 27px;
+}
+
+.gd-invitation-star-one {
+  top: 45px;
+  right: 55px;
+}
+
+.gd-invitation-star-two {
+  bottom: 45px;
+  left: 48px;
+}
+
+.gd-invitation-content h2 {
+  margin: 0 0 17px;
+  color: var(--gd-navy);
+  font-size: clamp(25px, 3vw, 33px);
+  line-height: 1.35;
+}
+
+.gd-invitation-content > p {
+  margin: 0 0 13px;
+}
+
+.gd-invitation-content .gd-invitation-greeting {
+  color: var(--gd-dark);
+  font-weight: 700;
+}
+
+.gd-voluntary-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 19px 0;
+  padding: 16px;
+  background: var(--gd-orange-light);
+  border-left: 4px solid var(--gd-orange);
+  border-radius: 5px;
+}
+
+.gd-voluntary-note svg {
+  flex-shrink: 0;
+  color: var(--gd-orange-dark);
+}
+
+.gd-voluntary-note p {
+  margin: 0;
+  color: var(--gd-dark);
+  font-size: 13px;
+}
+
+/* =========================================
+   PAYMENT METHODS
+========================================= */
+
+.gd-payment-section {
+  background: var(--gd-white);
+}
+
+.gd-payment-traditional,
+.gd-payment-upi {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 25px;
+  background: var(--gd-light);
+  border: 1px solid var(--gd-border);
+  border-radius: 9px;
+}
+
+.gd-payment-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 62px;
+  height: 62px;
+  background: var(--gd-orange-light);
+  color: var(--gd-orange-dark);
+  border-radius: 10px;
+}
+
+.gd-payment-traditional > div:last-child > span,
+.gd-payment-upi-content > span {
+  color: var(--gd-orange-dark);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.gd-payment-traditional h3,
+.gd-payment-upi h3 {
+  margin: 6px 0 7px;
+  color: var(--gd-navy);
+  font-size: 19px;
+}
+
+.gd-payment-traditional p,
+.gd-payment-upi p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.gd-payment-or {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  max-width: 850px;
+  margin: 17px auto;
+}
+
+.gd-payment-or span {
+  height: 1px;
+  flex: 1;
+  background: var(--gd-border);
+}
+
+.gd-payment-or strong {
+  color: var(--gd-orange-dark);
+  font-size: 12px;
+}
+
+.gd-payment-reminder {
+  margin-top: 9px !important;
+  color: var(--gd-orange-dark) !important;
+  font-weight: 600;
+}
+
+.gd-payment-contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.gd-payment-contact-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 13px;
+  background: var(--gd-white);
+  border: 1px solid var(--gd-border);
+  border-radius: 5px;
+  color: var(--gd-navy);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.gd-payment-contact-links a:hover {
+  border-color: var(--gd-orange);
+  color: var(--gd-orange-dark);
+}
+
+/* =========================================
+   BANK DETAILS
+========================================= */
+
+.gd-bank-section {
+  background: var(--gd-light);
+}
+
+.gd-bank-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.gd-bank-card {
+  overflow: hidden;
+  background: var(--gd-white);
+  border: 1px solid var(--gd-border);
+  border-radius: 9px;
+}
+
+.gd-bank-card-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 21px;
+  background: var(--gd-navy);
+}
+
+.gd-bank-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  color: var(--gd-orange);
+}
+
+.gd-bank-card-header span {
+  color: #FFB17F;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.gd-bank-card-header h3 {
+  margin: 5px 0 0;
+  color: var(--gd-white);
+  font-size: 17px;
+}
+
+.gd-bank-card-body {
+  padding: 8px 20px;
+}
+
+.gd-bank-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--gd-border);
+}
+
+.gd-bank-row:last-child {
+  border-bottom: 0;
+}
+
+.gd-bank-row span {
+  flex-shrink: 0;
+  color: var(--gd-muted);
+  font-size: 12px;
+}
+
+.gd-bank-row strong,
+.gd-bank-row a {
+  color: var(--gd-dark);
+  font-size: 12px;
+  font-weight: 700;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.gd-bank-row a {
+  color: var(--gd-orange-dark);
+  text-decoration: none;
+}
+
+.gd-bank-account-number {
+  padding: 14px 12px;
+  margin: 5px -10px;
+  background: var(--gd-orange-light);
+  border: 0;
+  border-radius: 5px;
+}
+
+.gd-bank-important {
+  background: var(--gd-white);
+}
+
+/* =========================================
+   INTERNATIONAL TRANSFER
+========================================= */
+
+.gd-international-section {
+  background: var(--gd-white);
+}
+
+.gd-international-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.gd-international-card {
+  overflow: hidden;
+  border: 1px solid var(--gd-border);
+  border-radius: 9px;
+  background: var(--gd-white);
+}
+
+.gd-international-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 20px;
+  background: var(--gd-navy);
+}
+
+.gd-international-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 47px;
+  height: 47px;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--gd-orange);
+  border-radius: 8px;
+}
+
+.gd-international-heading span {
+  color: #FFB17F;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.gd-international-heading h3 {
+  margin: 5px 0 0;
+  color: var(--gd-white);
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.gd-international-body {
+  padding: 22px;
+}
+
+.gd-recipient-label {
+  color: var(--gd-orange-dark);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.gd-international-body h4 {
+  margin: 8px 0 4px;
+  color: var(--gd-navy);
+  font-size: 19px;
+}
+
+.gd-relationship {
+  margin: 0 0 15px;
+  font-size: 12px;
+}
+
+.gd-postal-address {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 17px 0;
+  padding: 14px;
+  background: var(--gd-light);
+  border-radius: 6px;
+}
+
+.gd-postal-address svg {
+  flex-shrink: 0;
+  color: var(--gd-orange-dark);
+}
+
+.gd-postal-address p {
+  margin: 0;
+  color: var(--gd-dark);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.gd-international-mobile {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gd-orange-dark);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* =========================================
+   CONTACT DETAILS
+========================================= */
+
+.gd-contact-section {
+  background: var(--gd-light);
+}
+
+.gd-contact-card {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  max-width: 950px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--gd-white);
+  border: 1px solid var(--gd-border);
+  border-radius: 10px;
+}
+
+.gd-contact-ministry {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 25px;
+  background: var(--gd-navy);
+  text-align: center;
+}
+
+.gd-contact-ministry-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  margin-bottom: 18px;
+  color: var(--gd-orange);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+}
+
+.gd-contact-ministry > span {
+  color: #FFB17F;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.gd-contact-ministry h3 {
+  margin: 10px 0;
+  color: var(--gd-white);
+  font-size: 20px;
+}
+
+.gd-contact-ministry p {
+  margin: 5px 0;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.gd-contact-ministry > strong {
+  color: var(--gd-white);
+  font-size: 16px;
+}
+
+.gd-contact-information {
+  padding: 30px;
+}
+
+.gd-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.gd-contact-heading svg {
+  color: var(--gd-orange-dark);
+}
+
+.gd-contact-heading h3 {
+  margin: 0;
+  color: var(--gd-navy);
+  font-size: 17px;
+}
+
+.gd-donor-contact-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.gd-contact-email-heading {
+  margin-top: 25px;
+}
+
+.gd-contact-information > a[href^="mailto:"] {
+  display: block;
+  width: fit-content;
+  margin: 9px 0;
+  color: var(--gd-orange-dark);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.gd-contact-information > a[href^="mailto:"]:hover {
+  text-decoration: underline;
+}
+
+/* =========================================
+   VIDEO SECTION
+========================================= */
+
+.gd-video-section {
+  background: var(--gd-white);
+}
+
+/* =========================================
+   CLOSING SECTION
+========================================= */
+
+.gd-closing-section {
+  padding: 55px 20px;
+  background: var(--gd-navy);
+  text-align: center;
+}
+
+.gd-closing-inner {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.gd-closing-heart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  margin: 0 auto 18px;
+  background: rgba(244, 115, 42, 0.15);
+  border: 1px solid rgba(244, 115, 42, 0.4);
+  border-radius: 50%;
+  color: var(--gd-orange);
+}
+
+.gd-closing-inner > span {
+  color: #FFB17F;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.gd-closing-inner h2 {
+  margin: 15px 0 8px;
+  color: var(--gd-white);
+  font-size: clamp(25px, 4vw, 37px);
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.gd-closing-motto {
+  margin: 0;
+  color: var(--gd-orange) !important;
+  font-size: 13px !important;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.gd-closing-divider {
+  width: 55px;
+  height: 3px;
+  margin: 22px auto;
+  background: var(--gd-orange);
+}
+
+.gd-closing-inner h3 {
+  margin: 0 0 13px;
+  color: var(--gd-white);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.gd-closing-message {
+  margin: 0 0 12px;
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-size: 12px !important;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  line-height: 1.8;
+}
+
+.gd-closing-blessing {
+  max-width: 650px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.7) !important;
+  font-size: 13px !important;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+  .gd-ministry-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gd-intro-layout {
+    grid-template-columns: 0.65fr 1.35fr;
+    gap: 28px;
+  }
+
+  .gd-instructions-layout {
+    gap: 25px;
+  }
+
+  .gd-help-panel {
+    padding: 19px;
+  }
+
+  .gd-help-number-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .gd-container {
+    width: min(100% - 30px, 600px);
+  }
+
+  .gd-section-space {
+    padding: 45px 0;
+  }
+
+  .gd-hero {
+    padding: 17px 0;
+  }
+
+  .gd-hero-content h1 {
+    font-size: 23px;
+  }
+
+  .gd-hero-overline {
+    font-size: 10px !important;
+  }
+
+  .gd-section-heading {
+    margin-bottom: 25px;
+  }
+
+  .gd-section-heading h2 {
+    font-size: 26px;
+  }
+
+  .gd-intro-layout,
+  .gd-instructions-layout,
+  .gd-invitation-layout,
+  .gd-contact-card {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .gd-intro-aside {
+    position: static;
+    padding: 22px;
+  }
+
+  .gd-intro-aside h3 {
+    font-size: 21px;
+  }
+
+  .gd-intro-content h2 {
+    font-size: 28px;
+  }
+
+  .gd-ministry-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+
+  .gd-ministry-card {
+    padding: 17px;
+  }
+
+  .gd-ministry-card h3 {
+    min-height: auto;
+    font-size: 15px;
+  }
+
+  .gd-ministry-card p {
+    font-size: 12px;
+  }
+
+  .gd-help-section {
+    padding: 45px 0;
+  }
+
+  .gd-help-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gd-help-number-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gd-method-grid {
+    gap: 12px;
+  }
+
+  .gd-method-card {
+    padding: 20px 12px;
+  }
+
+  .gd-method-card h3 {
+    font-size: 15px;
+  }
+
+  .gd-method-card p {
+    font-size: 12px;
+  }
+
+  .gd-instructions-art {
+    margin-top: 20px;
+  }
+
+  .gd-scripture-grid {
+    gap: 12px;
+  }
+
+  .gd-scripture-card {
+    padding: 17px;
+  }
+
+  .gd-scripture-card p {
+    font-size: 13px;
+  }
+
+  .gd-invitation-art {
+    min-height: 220px;
+  }
+
+  .gd-invitation-art-ring {
+    width: 145px;
+    height: 145px;
+  }
+
+  .gd-invitation-art-center {
+    width: 105px;
+    height: 105px;
+  }
+
+  .gd-bank-grid,
+  .gd-international-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gd-contact-information {
+    padding: 24px;
+  }
+
+  .gd-prayer-section {
+    padding: 48px 0;
+  }
+
+  .gd-prayer-text {
+    padding: 21px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 520px) {
+  .gd-container {
+    width: calc(100% - 28px);
+  }
+
+  .gd-section-space {
+    padding: 38px 0;
+  }
+
+  .gd-hero {
+    padding: 16px 0;
+  }
+
+  .gd-hero-kicker {
+    font-size: 10px;
+  }
+
+  .gd-hero-content h1 {
+    font-size: 21px;
+  }
+
+  .gd-hero-overline {
+    font-size: 9px !important;
+    letter-spacing: 1px;
+  }
+
+  .gd-section-heading h2 {
+    font-size: 23px;
+  }
+
+  .gd-intro-hero-message {
+    padding: 15px;
+  }
+
+  .gd-intro-hero-message h3 {
+    font-size: 17px;
+  }
+
+  .gd-intro-button {
+    width: 100%;
+  }
+
+  .gd-ministry-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gd-ministry-card h3 {
+    font-size: 16px;
+  }
+
+  .gd-ministry-card p {
+    font-size: 13px;
+  }
+
+  .gd-help-panel {
+    flex-direction: column;
+    padding: 18px;
+  }
+
+  .gd-help-number-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gd-method-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gd-method-card {
+    padding: 20px;
+  }
+
+  .gd-method-card p {
+    font-size: 13px;
+  }
+
+  .gd-instruction-item {
+    grid-template-columns: 27px 19px 1fr;
+    gap: 8px;
+    padding: 12px;
+  }
+
+  .gd-instruction-item p {
+    font-size: 12px;
+  }
+
+  .gd-scripture-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gd-prayer-text {
+    padding: 17px;
+  }
+
+  .gd-prayer-text p {
+    font-size: 13px;
+  }
+
+  .gd-payment-traditional,
+  .gd-payment-upi {
+    flex-direction: column;
+    padding: 19px;
+  }
+
+  .gd-payment-traditional h3,
+  .gd-payment-upi h3 {
+    font-size: 17px;
+  }
+
+  .gd-payment-contact-links {
+    flex-direction: column;
+  }
+
+  .gd-payment-contact-links a {
+    justify-content: center;
+  }
+
+  .gd-bank-card-header {
+    padding: 16px;
+  }
+
+  .gd-bank-card-body {
+    padding: 8px 13px;
+  }
+
+  .gd-bank-row {
+    gap: 8px;
+  }
+
+  .gd-bank-row span,
+  .gd-bank-row strong,
+  .gd-bank-row a {
+    font-size: 11px;
+  }
+
+  .gd-contact-information {
+    padding: 19px;
+  }
+
+  .gd-donor-contact-list {
+    grid-template-columns: 1fr;
+  }
+
+  .gd-contact-information > a[href^="mailto:"] {
+    font-size: 12px;
+  }
+
+  .gd-closing-section {
+    padding: 42px 16px;
+  }
+
+  .gd-closing-inner h2 {
+    font-size: 25px;
+  }
+
+  .gd-closing-inner h3 {
+    font-size: 13px;
+  }
+}
+/* MINISTRY VIDEOS */
+
+.gd-videos-section {
+  background: var(--light-background);
+}
+
+.gd-videos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.gd-video-card {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--dark-navy);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.gd-video-card iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (max-width: 900px) {
+  .gd-videos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .gd-videos-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}

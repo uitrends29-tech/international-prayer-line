@@ -1,0 +1,187 @@
+
+/* ==========================================
+   MIRACLE OF GOD - PAGE DESIGN
+========================================== */
+
+.mog-miracles-section {
+  position: relative;
+  padding: 65px 0;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 5% 10%,
+      rgba(244, 115, 42, 0.07),
+      transparent 25%
+    ),
+    var(--light-background);
+}
+
+.mog-section-heading {
+  max-width: 850px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.mog-heading-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 15px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 16px;
+}
+
+.mog-section-heading h2 {
+  margin: 0 0 14px;
+  color: var(--dark-navy);
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.3;
+  font-weight: 800;
+}
+
+.mog-section-heading > p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.mog-miracles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.mog-miracle-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+  padding: 25px 25px 27px;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.mog-miracle-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(244, 115, 42, 0.5);
+  box-shadow: var(--shadow-hover);
+}
+
+.mog-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 19px;
+}
+
+.mog-card-number {
+  color: rgba(3, 1, 100, 0.16);
+  font-size: 29px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.mog-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 13px;
+  transition:
+    color 0.3s ease,
+    background 0.3s ease;
+}
+
+.mog-miracle-card:hover .mog-card-icon {
+  color: var(--white);
+  background: var(--primary-color);
+}
+
+.mog-miracle-card h3 {
+  margin: 0 0 11px;
+  color: var(--navy-color);
+  font-size: 19px;
+  font-weight: 750;
+  line-height: 1.4;
+}
+
+.mog-miracle-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.mog-card-accent {
+  width: 42px;
+  height: 3px;
+  margin-top: auto;
+  padding-top: 3px;
+  background: var(--primary-color);
+  border-radius: 5px;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+  .mog-miracles-section {
+    padding: 45px 0;
+  }
+
+  .mog-miracles-grid {
+    gap: 15px;
+  }
+
+  .mog-miracle-card {
+    min-height: 230px;
+    padding: 20px;
+  }
+
+  .mog-miracle-card h3 {
+    font-size: 17px;
+  }
+
+  .mog-miracle-card p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 560px) {
+  .mog-miracles-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .mog-miracle-card {
+    min-height: auto;
+    padding: 20px;
+  }
+
+  .mog-card-top {
+    margin-bottom: 14px;
+  }
+
+  .mog-section-heading {
+    margin-bottom: 27px;
+  }
+}

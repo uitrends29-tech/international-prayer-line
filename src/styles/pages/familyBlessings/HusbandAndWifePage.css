@@ -1,0 +1,777 @@
+
+.haw-page {
+  color: var(--text-color);
+  background: var(--background-color);
+  overflow: hidden;
+}
+
+.haw-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* Hero */
+.haw-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 62px 20px 54px;
+  color: var(--white);
+  text-align: center;
+  background:
+    radial-gradient(circle at 12% 15%, rgba(244, 115, 42, .2), transparent 27%),
+    radial-gradient(circle at 88% 85%, rgba(244, 115, 42, .16), transparent 30%),
+    linear-gradient(125deg, #010736, #030164 65%, #10105c);
+}
+
+.haw-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.haw-hero-decoration {
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgba(255, 255, 255, .09);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.haw-decoration-one {
+  width: 310px;
+  height: 310px;
+  top: -190px;
+  left: -90px;
+}
+
+.haw-decoration-two {
+  width: 390px;
+  height: 390px;
+  right: -160px;
+  bottom: -280px;
+}
+
+.haw-hero-label {
+  display: inline-block;
+  padding: 8px 17px;
+  color: #fff;
+  background: rgba(244, 115, 42, .16);
+  border: 1px solid rgba(244, 115, 42, .5);
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.haw-hero-divider {
+  display: block;
+  width: 55px;
+  height: 3px;
+  margin: 19px auto 15px;
+  background: var(--primary-color);
+  border-radius: 5px;
+}
+
+.haw-hero-submenu {
+  margin: 0 0 12px;
+  color: #ffb17e;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.haw-hero-brand {
+  margin: 0 0 13px;
+  color: rgba(255, 255, 255, .82);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.haw-hero h1 {
+  max-width: 850px;
+  margin: 0 auto;
+  color: var(--white);
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.haw-hero-bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+  color: rgba(255, 255, 255, .9);
+  font-size: 14px;
+}
+
+.haw-hero-bottom svg {
+  color: #ff9a5e;
+}
+
+/* Intro */
+.haw-intro-section {
+  padding-top: 48px;
+  padding-bottom: 42px;
+}
+
+.haw-section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.haw-section-kicker svg {
+  color: var(--primary-color);
+}
+
+.haw-intro-layout {
+  display: grid;
+  grid-template-columns: 205px 1fr;
+  align-items: stretch;
+  gap: 28px;
+  margin-top: 17px;
+}
+
+.haw-intro-mark {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 13px;
+  min-height: 230px;
+  color: var(--primary-color);
+  background:
+    radial-gradient(circle at top right, rgba(244, 115, 42, .13), transparent 55%),
+    var(--orange-background);
+  border: 1px solid rgba(244, 115, 42, .2);
+  border-radius: 16px;
+}
+
+.haw-intro-mark span {
+  color: var(--dark-navy);
+  font-weight: 800;
+  font-size: 17px;
+}
+
+.haw-intro-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+
+.haw-intro-copy p,
+.haw-video-copy p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.85;
+  text-align: justify;
+}
+
+/* Videos and supporting content */
+.haw-video-section {
+  padding: 43px 0;
+  background:
+    radial-gradient(circle at 8% 20%, rgba(244, 115, 42, .055), transparent 25%),
+    var(--light-background);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.haw-video-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 42px;
+}
+
+.haw-video-layout-second {
+  margin-top: 38px;
+  padding-top: 35px;
+  border-top: 1px dashed #d6d8e4;
+}
+
+.haw-video-side {
+  min-width: 0;
+}
+
+.haw-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.haw-video-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #010736;
+  border: 3px solid var(--white);
+  border-radius: 11px;
+  box-shadow: 0 5px 16px rgba(3, 1, 100, .12);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.haw-video-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .35s ease;
+}
+
+.haw-video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(3, 1, 100, .2);
+}
+
+.haw-video-card:hover img {
+  transform: scale(1.05);
+}
+
+.haw-video-play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: rgba(1, 7, 54, .12);
+  transition: background .25s ease;
+}
+
+.haw-video-play svg {
+  fill: rgba(3, 1, 100, .75);
+  stroke: #fff;
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, .3));
+}
+
+.haw-video-card:hover .haw-video-play {
+  background: rgba(1, 7, 54, .3);
+}
+
+.haw-video-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 24px 25px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--primary-color);
+  border-radius: 13px;
+  box-shadow: var(--shadow);
+}
+
+.haw-copy-icon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  flex: 0 0 43px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 11px;
+}
+
+/* Contact panels */
+.haw-contact-section {
+  padding-top: 48px;
+  padding-bottom: 50px;
+}
+
+.haw-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.haw-heading-icon {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  flex: 0 0 50px;
+  color: var(--white);
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  border-radius: 13px;
+  box-shadow: 0 5px 14px rgba(244, 115, 42, .2);
+}
+
+.haw-section-heading h2 {
+  margin: 4px 0 0;
+  color: var(--dark-navy);
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.25;
+}
+
+.haw-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.haw-contact-panel {
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 13px;
+  box-shadow: var(--shadow);
+}
+
+.haw-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 17px;
+  color: var(--white);
+  background: var(--navy-color);
+  border-bottom: 3px solid var(--primary-color);
+}
+
+.haw-contact-icon {
+  display: grid;
+  place-items: center;
+  width: 39px;
+  height: 39px;
+  flex: 0 0 39px;
+  color: var(--white);
+  background: rgba(255, 255, 255, .13);
+  border-radius: 10px;
+}
+
+.haw-contact-heading h3 {
+  margin: 0 0 4px;
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.haw-contact-heading p {
+  margin: 0;
+  color: #ffc49e;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.haw-contact-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  padding: 5px 13px 9px;
+}
+
+.haw-contact-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: 12px 8px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.haw-contact-item:nth-last-child(-n + 2) {
+  border-bottom: 0;
+}
+
+.haw-contact-number {
+  color: var(--dark-navy);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .1px;
+  white-space: nowrap;
+}
+
+.haw-contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.haw-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 30px;
+  padding: 6px 9px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: .2s ease;
+}
+
+.haw-call {
+  color: var(--navy-color);
+  background: #eef0ff;
+}
+
+.haw-whatsapp {
+  color: #16733b;
+  background: #eaf8ef;
+}
+
+.haw-action:hover {
+  transform: translateY(-2px);
+  filter: brightness(.96);
+}
+
+/* Bible verses */
+.haw-bible-section {
+  padding: 47px 0 52px;
+  background:
+    radial-gradient(circle at 90% 10%, rgba(244, 115, 42, .08), transparent 25%),
+    var(--orange-background);
+  border-top: 1px solid rgba(244, 115, 42, .13);
+  border-bottom: 1px solid rgba(244, 115, 42, .13);
+}
+
+.haw-bible-heading {
+  margin-bottom: 22px;
+}
+
+.haw-bible-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 23px;
+}
+
+.haw-bible-tabs button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 16px;
+  color: var(--navy-color);
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.haw-bible-tabs button.active {
+  color: var(--white);
+  background: var(--navy-color);
+  border-color: var(--navy-color);
+  box-shadow: 0 4px 12px rgba(3, 1, 100, .14);
+}
+
+.haw-bible-tabs button.active svg {
+  color: #ffb17e;
+}
+
+.haw-testament-title {
+  margin: 0 0 15px;
+  color: var(--dark-navy);
+  font-size: 19px;
+}
+
+.haw-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.haw-verse-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  min-width: 0;
+  padding: 17px 18px;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid rgba(3, 1, 100, .09);
+  border-radius: 11px;
+  box-shadow: 0 4px 14px rgba(3, 1, 100, .045);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.haw-verse-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+.haw-verse-number {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  color: var(--white);
+  background: var(--navy-color);
+  border-radius: 9px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.haw-verse-content {
+  min-width: 0;
+  padding-right: 12px;
+}
+
+.haw-verse-content h4 {
+  margin: 1px 0 7px;
+  color: var(--primary-dark);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.haw-verse-content p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.haw-verse-cross {
+  position: absolute;
+  right: 12px;
+  bottom: 10px;
+  color: rgba(244, 115, 42, .18);
+}
+
+/* Prayer */
+.haw-prayer-section {
+  padding-top: 50px;
+  padding-bottom: 55px;
+}
+
+.haw-prayer-card {
+  position: relative;
+  padding: 30px 34px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(244, 115, 42, .09), transparent 30%),
+    var(--white);
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--primary-color);
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.haw-prayer-title {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.haw-prayer-icon {
+  display: grid;
+  place-items: center;
+  width: 53px;
+  height: 53px;
+  flex: 0 0 53px;
+  color: var(--white);
+  background: var(--navy-color);
+  border-radius: 14px;
+}
+
+.haw-prayer-title h2 {
+  margin: 4px 0 0;
+  color: var(--dark-navy);
+  font-size: clamp(22px, 3vw, 29px);
+}
+
+.haw-prayer-text {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.haw-prayer-text p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.85;
+  text-align: justify;
+}
+
+.haw-prayer-text strong {
+  color: var(--primary-dark);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .haw-video-layout {
+    gap: 25px;
+  }
+
+  .haw-contact-grid {
+    gap: 14px;
+  }
+
+  .haw-contact-list {
+    grid-template-columns: 1fr;
+  }
+
+  .haw-contact-item:nth-last-child(2) {
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .haw-contact-item:last-child {
+    border-bottom: 0;
+  }
+}
+
+@media (max-width: 680px) {
+  .haw-container {
+    width: min(100% - 30px, 1180px);
+  }
+
+  .haw-hero {
+    padding: 45px 17px 40px;
+  }
+
+  .haw-hero-label {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .haw-hero-submenu,
+  .haw-hero-brand {
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+  .haw-hero-bottom {
+    align-items: flex-start;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .haw-intro-section {
+    padding-top: 35px;
+    padding-bottom: 32px;
+  }
+
+  .haw-intro-layout {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .haw-intro-mark {
+    min-height: 125px;
+  }
+
+  .haw-video-section {
+    padding: 30px 0;
+  }
+
+  .haw-video-layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .haw-video-layout-second {
+    margin-top: 28px;
+    padding-top: 27px;
+  }
+
+  .haw-video-layout-second .haw-video-copy {
+    order: 1;
+  }
+
+  .haw-video-layout-second .haw-video-side {
+    order: 2;
+  }
+
+  .haw-video-copy {
+    padding: 19px;
+  }
+
+  .haw-contact-section,
+  .haw-bible-section {
+    padding-top: 35px;
+    padding-bottom: 38px;
+  }
+
+  .haw-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .haw-contact-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .haw-contact-item:nth-last-child(2) {
+    border-bottom: 0;
+  }
+
+  .haw-contact-item:nth-child(3) {
+    border-bottom: 0;
+  }
+
+  .haw-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .haw-prayer-section {
+    padding-top: 35px;
+    padding-bottom: 40px;
+  }
+
+  .haw-prayer-card {
+    padding: 23px 19px;
+  }
+}
+
+@media (max-width: 420px) {
+  .haw-contact-list {
+    grid-template-columns: 1fr;
+  }
+
+  .haw-contact-item:nth-child(3) {
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .haw-contact-item:last-child {
+    border-bottom: 0;
+  }
+
+  .haw-contact-item {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .haw-contact-number {
+    font-size: 12px;
+  }
+
+  .haw-action {
+    padding: 6px 8px;
+  }
+
+  .haw-bible-tabs {
+    flex-direction: column;
+  }
+
+  .haw-bible-tabs button {
+    width: 100%;
+    text-align: left;
+  }
+
+  .haw-prayer-title {
+    align-items: flex-start;
+  }
+}

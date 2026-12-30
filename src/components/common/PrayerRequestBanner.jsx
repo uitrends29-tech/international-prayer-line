@@ -35,7 +35,7 @@ export default function PrayerRequestBanner() {
         </div>
 
         <div className="prayer-request-banner-action">
-          <Link to="/contact" className="prayer-request-banner-button">
+          <Link to="/prayer-request" className="prayer-request-banner-button">
             <MessageCircleHeart size={18} />
             Submit Prayer Request
             <ArrowRight size={17} />

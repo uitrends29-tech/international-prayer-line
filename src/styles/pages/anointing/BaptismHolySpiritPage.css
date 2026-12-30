@@ -1,0 +1,1188 @@
+
+.bhs-page {
+  width: 100%;
+  overflow: hidden;
+  color: #010736;
+  background: #ffffff;
+}
+
+.bhs-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* HERO */
+
+.bhs-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 65px 0 58px;
+  color: #ffffff;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(244, 115, 42, 0.2), transparent 28%),
+    radial-gradient(circle at 5% 95%, rgba(60, 75, 180, 0.22), transparent 30%),
+    linear-gradient(135deg, #01032f 0%, #030164 55%, #080b42 100%);
+}
+
+.bhs-hero::before {
+  position: absolute;
+  top: -100px;
+  right: -80px;
+  width: 280px;
+  height: 280px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.bhs-hero::after {
+  position: absolute;
+  right: 10%;
+  bottom: -140px;
+  width: 250px;
+  height: 250px;
+  border: 1px solid rgba(244, 115, 42, 0.25);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.bhs-hero .bhs-container {
+  position: relative;
+  z-index: 1;
+}
+
+.bhs-eyebrow {
+  display: inline-block;
+  padding: 9px 17px;
+  margin-bottom: 19px;
+  border: 1px solid rgba(244, 115, 42, 0.5);
+  border-radius: 30px;
+  color: #ffad7c;
+  background: rgba(244, 115, 42, 0.12);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.bhs-hero h1 {
+  margin: 0 0 17px;
+  color: #ffffff;
+  font-size: clamp(27px, 4vw, 42px);
+  font-weight: 850;
+  line-height: 1.3;
+}
+
+.bhs-hero h2 {
+  max-width: 950px;
+  padding-left: 17px;
+  margin: 0 0 27px;
+  border-left: 4px solid #f4732a;
+  color: #ffad7c;
+  font-size: clamp(19px, 2.5vw, 25px);
+  line-height: 1.5;
+}
+
+.bhs-intro-content {
+  display: grid;
+  gap: 13px;
+  max-width: 1050px;
+}
+
+.bhs-intro-content p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.bhs-intro-content strong {
+  color: #ffad7c;
+}
+
+/* VIDEO AND CONTENT SECTIONS */
+
+.bhs-video-section {
+  position: relative;
+  padding: 48px 0;
+  background: #ffffff;
+}
+
+.bhs-video-section-alt {
+  background:
+    radial-gradient(circle at 95% 10%, rgba(244, 115, 42, 0.055), transparent 25%),
+    #f8f9fc;
+}
+
+.bhs-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 38px;
+}
+
+.bhs-split-reverse {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.bhs-video-side,
+.bhs-content-side {
+  min-width: 0;
+}
+
+.bhs-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.bhs-video-card {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #e5e7ef;
+  border-radius: 12px;
+  background: #010736;
+  box-shadow: 0 5px 17px rgba(3, 1, 100, 0.1);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.bhs-video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(3, 1, 100, 0.16);
+}
+
+.bhs-video-card iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* CONTENT HEADINGS */
+
+.bhs-section-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-bottom: 19px;
+}
+
+.bhs-section-heading > span,
+.bhs-main-heading > span {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  border-radius: 11px;
+  color: #d95b19;
+  background: #fff0e7;
+}
+
+.bhs-section-heading h2 {
+  margin: 3px 0 0;
+  color: #030164;
+  font-size: clamp(19px, 2vw, 24px);
+  font-weight: 850;
+  line-height: 1.45;
+}
+
+.bhs-content-side > p {
+  margin: 0 0 14px;
+  color: #555b75;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* BENEFIT GRID */
+
+.bhs-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.bhs-benefit-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-height: 78px;
+  padding: 13px;
+  overflow: hidden;
+  border: 1px solid #e5e7ef;
+  border-radius: 11px;
+  background: #ffffff;
+  box-shadow: 0 3px 12px rgba(3, 1, 100, 0.045);
+  transition: 0.25s ease;
+}
+
+.bhs-benefit-card::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 100%;
+  background: #f4732a;
+  content: "";
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.25s ease;
+}
+
+.bhs-benefit-card:hover {
+  border-color: #f4732a;
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(3, 1, 100, 0.09);
+}
+
+.bhs-benefit-card:hover::before {
+  transform: scaleY(1);
+}
+
+.bhs-benefit-number {
+  color: #d95b19;
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.bhs-benefit-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  color: #d95b19;
+  background: #fff0e7;
+}
+
+.bhs-benefit-card p {
+  margin: 0;
+  color: #010736;
+  font-size: 13px;
+  font-weight: 650;
+  line-height: 1.55;
+}
+
+/* SEEKING STEPS */
+
+.bhs-seeking-heading {
+  margin-top: 30px;
+}
+
+.bhs-steps {
+  display: grid;
+  gap: 10px;
+}
+
+.bhs-step-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 13px 15px;
+  border: 1px solid #e5e7ef;
+  border-radius: 10px;
+  background: #ffffff;
+  transition: 0.25s ease;
+}
+
+.bhs-step-card:hover {
+  border-color: #f4732a;
+  box-shadow: 0 5px 15px rgba(3, 1, 100, 0.07);
+  transform: translateX(3px);
+}
+
+.bhs-step-number {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  color: #ffffff;
+  background: #030164;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.bhs-step-card p {
+  margin: 2px 0 0;
+  color: #555b75;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.bhs-step-card strong {
+  color: #030164;
+}
+
+.bhs-encouragement {
+  padding: 15px 17px;
+  margin-top: 22px !important;
+  border-left: 4px solid #f4732a;
+  border-radius: 0 9px 9px 0;
+  color: #555b75;
+  background: #fff5ef;
+}
+
+.bhs-invitation {
+  padding: 15px 17px;
+  border: 1px solid #f5d6c5;
+  border-radius: 10px;
+  color: #030164 !important;
+  background: #fff0e7;
+}
+
+/* CONTACT SECTIONS - TWO PLACES */
+
+.bhs-contact-section {
+  padding: 35px 0;
+  background: #ffffff;
+}
+
+.bhs-contact-middle {
+  background: #f8f9fc;
+}
+
+.bhs-contact-bottom {
+  padding-top: 25px;
+  padding-bottom: 50px;
+  background:
+    radial-gradient(circle at 90% 10%, rgba(244, 115, 42, 0.09), transparent 25%),
+    #f8f9fc;
+}
+
+.bhs-contact-panel {
+  position: relative;
+  padding: 27px;
+  overflow: hidden;
+  border: 1px solid #e5e7ef;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 7px 25px rgba(3, 1, 100, 0.07);
+}
+
+.bhs-contact-panel::after {
+  position: absolute;
+  top: -65px;
+  right: -65px;
+  width: 160px;
+  height: 160px;
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.bhs-contact-heading {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 23px;
+}
+
+.bhs-contact-main-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 13px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #f4732a, #d95b19);
+}
+
+.bhs-contact-eyebrow {
+  display: block;
+  margin-bottom: 5px;
+  color: #d95b19;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 1.3px;
+}
+
+.bhs-contact-heading h2,
+.bhs-contact-heading h3 {
+  margin: 0 0 4px;
+  color: #030164;
+  font-size: 16px;
+  font-weight: 850;
+  line-height: 1.5;
+}
+
+.bhs-contact-heading h3 {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.bhs-contact-heading p {
+  margin: 0;
+  color: #555b75;
+  font-size: 12px;
+}
+
+.bhs-contact-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.bhs-contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+  padding: 17px 10px;
+  border: 1px solid #e5e7ef;
+  border-radius: 11px;
+  background: #f8f9fc;
+  transition: 0.25s ease;
+}
+
+.bhs-contact-card:hover {
+  border-color: #f4732a;
+  background: #fff5ef;
+  box-shadow: 0 6px 17px rgba(3, 1, 100, 0.08);
+  transform: translateY(-3px);
+}
+
+.bhs-contact-card > strong {
+  color: #030164;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.bhs-contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.bhs-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 7px 12px;
+  border: 1px solid #f4732a;
+  border-radius: 7px;
+  color: #d95b19;
+  background: #ffffff;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.bhs-contact-actions a:hover {
+  color: #ffffff;
+  background: #f4732a;
+}
+
+/* BIBLE VERSES */
+
+.bhs-scripture-section {
+  padding: 50px 0;
+  background: #ffffff;
+}
+
+.bhs-main-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.bhs-main-heading h2 {
+  margin: 0;
+  color: #030164;
+  font-size: clamp(22px, 3vw, 29px);
+  font-weight: 850;
+}
+
+.bhs-scripture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 25px;
+}
+
+.bhs-scripture-column {
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid #e5e7ef;
+  border-radius: 14px;
+  background: #f8f9fc;
+}
+
+.bhs-scripture-column > h3 {
+  padding-bottom: 13px;
+  margin: 0 0 17px;
+  border-bottom: 2px solid #f4732a;
+  color: #030164;
+  font-size: 18px;
+  font-weight: 850;
+}
+
+.bhs-verse-list {
+  display: grid;
+  gap: 11px;
+}
+
+.bhs-verse-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 13px;
+  border: 1px solid #e5e7ef;
+  border-radius: 10px;
+  background: #ffffff;
+  transition: 0.2s ease;
+}
+
+.bhs-verse-card:hover {
+  border-color: #f4732a;
+  box-shadow: 0 4px 13px rgba(3, 1, 100, 0.06);
+}
+
+.bhs-verse-number {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  color: #d95b19;
+  background: #fff0e7;
+  font-size: 12px;
+  font-weight: 850;
+}
+
+.bhs-verse-card h4 {
+  margin: 1px 0 6px;
+  color: #030164;
+  font-size: 14px;
+  font-weight: 850;
+}
+
+.bhs-verse-card p {
+  margin: 0;
+  color: #555b75;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* PRAYER */
+
+.bhs-prayer-section {
+  padding: 45px 20px;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(244, 115, 42, 0.1), transparent 25%),
+    #fff5ef;
+}
+
+.bhs-prayer-card {
+  width: min(900px, 100%);
+  padding: 32px;
+  margin: 0 auto;
+  border: 1px solid #f2d9ca;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 8px 28px rgba(3, 1, 100, 0.07);
+}
+
+.bhs-prayer-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 16px;
+  border-radius: 15px;
+  color: #ffffff;
+  background: #030164;
+}
+
+.bhs-prayer-card > h2 {
+  margin: 0 0 24px;
+  color: #030164;
+  font-size: clamp(20px, 2.7vw, 26px);
+  font-weight: 850;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.bhs-prayer-text {
+  display: grid;
+  gap: 13px;
+}
+
+.bhs-prayer-text p {
+  margin: 0;
+  color: #555b75;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.bhs-prayer-text p:last-child {
+  color: #030164;
+  font-weight: 800;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .bhs-split,
+  .bhs-split-reverse {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .bhs-contact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bhs-scripture-grid {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 640px) {
+  .bhs-container {
+    width: min(100% - 28px, 1180px);
+  }
+
+  .bhs-hero {
+    padding: 42px 0;
+  }
+
+  .bhs-hero h1 {
+    font-size: 27px;
+  }
+
+  .bhs-hero h2 {
+    font-size: 18px;
+  }
+
+  .bhs-intro-content p {
+    font-size: 14px;
+  }
+
+  .bhs-video-section {
+    padding: 32px 0;
+  }
+
+  .bhs-video-grid {
+    gap: 9px;
+  }
+
+  .bhs-section-heading {
+    gap: 10px;
+  }
+
+  .bhs-section-heading > span {
+    width: 37px;
+    height: 37px;
+  }
+
+  .bhs-section-heading h2 {
+    font-size: 18px;
+  }
+
+  .bhs-benefit-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .bhs-benefit-card {
+    min-height: 65px;
+    padding: 11px;
+  }
+
+  .bhs-contact-section {
+    padding: 27px 0;
+  }
+
+  .bhs-contact-panel {
+    padding: 18px 13px;
+  }
+
+  .bhs-contact-heading {
+    gap: 10px;
+  }
+
+  .bhs-contact-main-icon {
+    width: 39px;
+    height: 39px;
+  }
+
+  .bhs-contact-heading h2 {
+    font-size: 14px;
+  }
+
+  .bhs-contact-heading h3 {
+    font-size: 12px;
+  }
+
+  .bhs-contact-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .bhs-contact-card {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 13px;
+  }
+
+  .bhs-contact-card > strong {
+    font-size: 13px;
+  }
+
+  .bhs-scripture-section {
+    padding: 35px 0;
+  }
+
+  .bhs-scripture-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bhs-scripture-column {
+    padding: 14px;
+  }
+
+  .bhs-prayer-section {
+    padding: 30px 14px;
+  }
+
+  .bhs-prayer-card {
+    padding: 23px 17px;
+  }
+
+  .bhs-prayer-text p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 380px) {
+  .bhs-contact-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .bhs-contact-actions {
+    justify-content: flex-start;
+  }
+
+  .bhs-video-grid {
+    gap: 7px;
+  }
+}
+
+/* INTRODUCTION BELOW HERO */
+
+.bhs-introduction-section {
+  padding: 35px 0;
+  background: #ffffff;
+}
+
+.bhs-introduction-content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.bhs-introduction-content p {
+  padding: 17px 19px;
+  margin: 0;
+  border: 1px solid #e5e7ef;
+  border-left: 3px solid #f4732a;
+  border-radius: 10px;
+  color: #555b75;
+  background: #f8f9fc;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.bhs-introduction-content strong {
+  color: #030164;
+}
+
+/* FULL-WIDTH BENEFITS SECTION */
+
+.bhs-benefits-section {
+  position: relative;
+  padding: 45px 0;
+  background:
+    radial-gradient(circle at 95% 10%, rgba(244, 115, 42, 0.07), transparent 25%),
+    #ffffff;
+}
+
+.bhs-benefits-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  margin-bottom: 27px;
+  text-align: center;
+}
+
+.bhs-benefits-header > span {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  color: #d95b19;
+  background: #fff0e7;
+}
+
+.bhs-benefits-header h2 {
+  margin: 0;
+  color: #030164;
+  font-size: clamp(21px, 2.8vw, 28px);
+  font-weight: 850;
+  line-height: 1.4;
+}
+
+.bhs-benefits-section .bhs-benefit-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.bhs-benefits-section .bhs-benefit-card {
+  min-height: 125px;
+  padding: 17px;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.bhs-benefits-section .bhs-benefit-card p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.bhs-benefits-section .bhs-benefit-number {
+  position: absolute;
+  top: 13px;
+  right: 14px;
+  color: #d95b19;
+  font-size: 13px;
+}
+
+.bhs-benefits-section .bhs-benefit-icon {
+  width: 38px;
+  height: 38px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .bhs-benefits-section .bhs-benefit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bhs-introduction-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .bhs-introduction-section {
+    padding: 25px 0;
+  }
+
+  .bhs-introduction-content {
+    gap: 10px;
+  }
+
+  .bhs-introduction-content p {
+    padding: 14px;
+    font-size: 13px;
+  }
+
+  .bhs-benefits-section {
+    padding: 32px 0;
+  }
+
+  .bhs-benefits-header {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .bhs-benefits-header h2 {
+    font-size: 19px;
+  }
+
+  .bhs-benefits-section .bhs-benefit-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .bhs-benefits-section .bhs-benefit-card {
+    min-height: 85px;
+    padding: 13px;
+  }
+}
+
+/* =========================================
+   COMPACT PRAYER CONTACT SECTION
+========================================= */
+
+.bhs-contact-section {
+  width: 100%;
+  padding: 24px 16px;
+  background: #f8f9fc;
+}
+
+.bhs-contact-container {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* HEADING */
+
+.bhs-contact-heading {
+  text-align: center;
+  margin-bottom: 17px;
+}
+
+.bhs-contact-heading span {
+  display: block;
+  color: #f4732a;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 3px;
+}
+
+.bhs-contact-heading h2 {
+  color: #030164;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.bhs-contact-heading-line {
+  width: 42px;
+  height: 3px;
+  background: #f4732a;
+  border-radius: 5px;
+  margin: 7px auto 0;
+}
+
+/* CONTACT GRID */
+
+.bhs-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+/* CONTACT CARD */
+
+.bhs-contact-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  padding: 13px 15px;
+  background: #ffffff;
+  border: 1px solid #e5e7ef;
+  border-left: 3px solid #f4732a;
+  border-radius: 9px;
+  box-shadow: 0 3px 12px rgba(3, 1, 100, 0.05);
+  transition: 0.25s ease;
+}
+
+.bhs-contact-card:hover {
+  transform: translateY(-2px);
+  border-color: #f4732a;
+  box-shadow: 0 6px 16px rgba(3, 1, 100, 0.1);
+}
+
+/* CONTACT INFORMATION */
+
+.bhs-contact-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.bhs-contact-number {
+  width: 29px;
+  height: 29px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  background: #fff0e7;
+  color: #d95b19;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.bhs-contact-details {
+  min-width: 0;
+}
+
+.bhs-contact-details h3 {
+  color: #030164;
+  font-size: 14px;
+  font-weight: 750;
+  line-height: 1.3;
+  margin: 0 0 4px;
+}
+
+.bhs-contact-details p {
+  color: #010736;
+  font-size: 15px;
+  font-weight: 750;
+  letter-spacing: 0.2px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+/* ACTION BUTTONS */
+
+.bhs-contact-actions {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 6px;
+}
+
+.bhs-contact-actions a {
+  min-height: 32px;
+  padding: 7px 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+
+.bhs-contact-call {
+  color: #ffffff;
+  background: #030164;
+}
+
+.bhs-contact-call:hover {
+  background: #010736;
+}
+
+.bhs-contact-whatsapp {
+  color: #ffffff;
+  background: #218838;
+}
+
+.bhs-contact-whatsapp:hover {
+  background: #176b2b;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+  .bhs-contact-card {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .bhs-contact-actions {
+    margin-left: 39px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+  .bhs-contact-section {
+    padding: 20px 12px;
+  }
+
+  .bhs-contact-heading {
+    margin-bottom: 14px;
+  }
+
+  .bhs-contact-heading h2 {
+    font-size: 19px;
+  }
+
+  .bhs-contact-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .bhs-contact-card {
+    flex-direction: row;
+    align-items: center;
+    padding: 11px 12px;
+    gap: 8px;
+  }
+
+  .bhs-contact-info {
+    gap: 8px;
+  }
+
+  .bhs-contact-details h3 {
+    font-size: 13px;
+  }
+
+  .bhs-contact-details p {
+    font-size: 13px;
+  }
+
+  .bhs-contact-actions {
+    margin-left: 0;
+    gap: 5px;
+  }
+
+  .bhs-contact-actions a {
+    min-height: 30px;
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 390px) {
+  .bhs-contact-card {
+    flex-wrap: wrap;
+  }
+
+  .bhs-contact-actions {
+    margin-left: 37px;
+  }
+}

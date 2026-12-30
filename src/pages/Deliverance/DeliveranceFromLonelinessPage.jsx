@@ -336,7 +336,7 @@ export default function DeliveranceFromLonelinessPage() {
         </div>
       </section>
 
-      <section className="lonely-urgent-support" aria-label="Urgent mental health support">
+      {/* <section className="lonely-urgent-support" aria-label="Urgent mental health support">
         <div className="lonely-urgent-icon"><LifeBuoy /></div>
         <div>
           <h2>IMMEDIATE SUPPORT IS AVAILABLE</h2>
@@ -359,7 +359,7 @@ export default function DeliveranceFromLonelinessPage() {
             service in India. For immediate danger, call 112.
           </small>
         </div>
-      </section>
+      </section> */}
 
       <section className="lonely-section lonely-comfort-section">
         <div className="lonely-section-heading">
