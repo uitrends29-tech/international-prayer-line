@@ -1,4 +1,3 @@
-
 import {
   BookOpen,
   Cross,
@@ -186,31 +185,13 @@ function TestimonySection({ section }) {
 export default function FoundersWifeTestimonyPage() {
   return (
     <main className="fwt-page">
-
-      {/* HERO */}
-      <section className="fwt-hero">
-        <div className="fwt-hero-decoration fwt-hero-decoration-one" />
-        <div className="fwt-hero-decoration fwt-hero-decoration-two" />
-
-        <div className="fwt-container fwt-hero-content">
-          <span className="fwt-eyebrow">
-            <Sparkles size={16} />
-            GOD’S FAMILY – THE UNIVERSAL FAMILY
-          </span>
-
-          <h1>TRIBULATION AND GLORY</h1>
-
-          <div className="fwt-hero-divider">
-            <span />
-            <Cross size={21} />
-            <span />
-          </div>
-
-          <h2>A LIVING TESTIMONY OF GOD’S GRACE AND FAITHFULNESS</h2>
-
-          <p>Evangelist Christadasi Pani</p>
-          <small>GOD’S FAMILY</small>
-        </div>
+      {/* HERO - IMAGE ONLY */}
+      <section className="fwt-hero" aria-label="Christadasi Pani's Testimony">
+        <img
+          src="/images/founder-wife-hero.png"
+          alt="Evangelist Christadasi Pani"
+          className="fwt-hero-image"
+        />
       </section>
 
       {/* INTRODUCTION */}
@@ -225,15 +206,15 @@ export default function FoundersWifeTestimonyPage() {
 
             <p>
               My name is Christadasi Pani. I was born and brought up in a very
-              poor family in the village of Gumma, in Gajapati District,
-              Odisha, India. With a heart full of gratitude to Almighty God,
-              I would like to share my life testimony—a journey marked by
-              poverty, family struggles, rejection, suffering, prayer, and,
-              above all, the sustaining grace of God. My life has taught me
-              that even in seasons of deep darkness, the Lord can strengthen
-              us, shape our character, and lead us according to His purpose.
-              I pray that my testimony will encourage everyone who is passing
-              through trials and remind them never to lose hope in God.
+              poor family in the village of Gumma, in Gajapati District, Odisha,
+              India. With a heart full of gratitude to Almighty God, I would
+              like to share my life testimony—a journey marked by poverty,
+              family struggles, rejection, suffering, prayer, and, above all,
+              the sustaining grace of God. My life has taught me that even in
+              seasons of deep darkness, the Lord can strengthen us, shape our
+              character, and lead us according to His purpose. I pray that my
+              testimony will encourage everyone who is passing through trials
+              and remind them never to lose hope in God.
             </p>
           </div>
         </div>
@@ -249,10 +230,7 @@ export default function FoundersWifeTestimonyPage() {
 
           <div className="fwt-story-list">
             {testimonySections.map((section) => (
-              <TestimonySection
-                key={section.number}
-                section={section}
-              />
+              <TestimonySection key={section.number} section={section} />
             ))}
           </div>
         </div>
@@ -287,7 +265,6 @@ export default function FoundersWifeTestimonyPage() {
       <section className="fwt-signature-section">
         <div className="fwt-container">
           <div className="fwt-signature-card">
-
             <div className="fwt-signature-image">
               <img
                 src="/images/founder-wife.jpg"
@@ -313,11 +290,9 @@ export default function FoundersWifeTestimonyPage() {
                 <span>GOD’S FAMILY – THE UNIVERSAL FAMILY</span>
               </div>
             </div>
-
           </div>
         </div>
       </section>
-
     </main>
   );
 }

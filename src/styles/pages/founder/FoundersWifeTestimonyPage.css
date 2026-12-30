@@ -578,3 +578,39 @@
     flex-wrap: wrap;
   }
 }
+
+/* ==========================================
+   HERO - IMAGE ONLY
+========================================== */
+
+.fwt-hero {
+  position: relative;
+  width: 100%;
+  height: 430px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #010736;
+}
+
+.fwt-hero-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .fwt-hero {
+    height: 350px;
+  }
+}
+
+@media (max-width: 480px) {
+  .fwt-hero {
+    height: 280px;
+  }
+}

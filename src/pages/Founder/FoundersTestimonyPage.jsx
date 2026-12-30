@@ -118,29 +118,13 @@ export default function FoundersTestimonyPage() {
   return (
     <main className="ft-page">
       {/* HERO */}
-      <section className="ft-hero">
-        <div className="ft-hero-circle ft-hero-circle-one" />
-        <div className="ft-hero-circle ft-hero-circle-two" />
 
-        <div className="ft-container ft-hero-content">
-          <div className="ft-hero-icon">
-            <Cross size={31} />
-          </div>
-          <span className="ft-hero-label">
-            GOD’S FAMILY – THE UNIVERSAL FAMILY
-          </span>
-          <h1>MY TESTIMONY AND THE CALLING OF GOD</h1>
-          <p>A Testimony of God’s Grace, Healing, and Calling</p>
-          <div className="ft-hero-divider">
-            <span />
-            <Heart size={17} />
-            <span />
-          </div>
-          <div className="ft-hero-quote">
-            <Quote size={18} />
-            <span>A LIFE TRANSFORMED BY THE GRACE OF GOD</span>
-          </div>
-        </div>
+      <section className="ft-hero" aria-label="Founder's Testimony">
+        <img
+          src="/images/founder-hero.png"
+          alt="Founder's Testimony"
+          className="ft-hero-image"
+        />
       </section>
 
       {/* INTRODUCTION */}
