@@ -8,9 +8,9 @@ import PlaceholderPage from "../components/common/PlaceholderPage";
 
 // ABOUT US PAGES
 import AboutPage from "../pages/About/AboutPage";
-import EvangelismSoulWinningPage from "../pages/about/EvangelismSoulWinningPage";
-import MissionVisionPage from "../pages/about/MissionVisionPage";
-import MissionStatementPage from "../pages/about/MissionStatementPage";
+// import EvangelismSoulWinningPage from "../pages/About/EvangelismSoulWinningPage";
+import MissionVisionPage from "../pages/About/MissionVisionPage";
+import MissionStatementPage from "../pages/About/MissionStatementPage";
 import MissionFaithBeliefPage from "../pages/About/MissionFaithBeliefPage";
 import OurGoalPage from "../pages/About/OurGoalPage";
 import FounderPage from "../pages/Founder/FounderPage";
@@ -68,6 +68,7 @@ import Membership from "../pages/Membership/Membership";
 import Contact from "../pages/Contact/Contact";
 import PrayerRequest from "../pages/PrayerRequest/PrayerRequest";
 import OnlineDonation from "../pages/Donations/OnlineDonation";
+import EvangelismSoulWinningPage from "../pages/About/EvangelismSoulWinningPage";
 
 function AppRoutes() {
   const implementedRoutes = {
