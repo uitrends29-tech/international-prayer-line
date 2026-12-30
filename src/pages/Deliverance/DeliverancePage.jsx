@@ -1,5 +1,7 @@
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
+
 import {
   ShieldCheck,
   HeartHandshake,
@@ -12,7 +14,11 @@ import {
   HandHeart,
   Sun,
   ArrowRight,
+  ChevronLeft,
+  ChevronRight,
+  ArrowUpRight,
 } from "lucide-react";
+
 import "../../styles/pages/deliverance/DeliverancePage.css";
 
 const contacts = [
@@ -193,39 +199,148 @@ function VerseList({ verses, startNumber = 1 }) {
   );
 }
 
+const deliveranceSlides = [
+  {
+    label: "DELIVERANCE FROM SINS",
+    title: "Find Freedom Through Jesus Christ",
+    description:
+      "Prayer and biblical encouragement for those seeking freedom from sinful habits and a transformed life through Jesus Christ.",
+    buttonText: "Explore Deliverance From Sins",
+    link: "/deliverance/deliverance-from-sins",
+    icon: HeartHandshake,
+  },
+  {
+    label: "DELIVERANCE FROM WITCHCRAFT",
+    title: "Place Your Faith and Trust in God",
+    description:
+      "Prayer and biblical guidance for people troubled by fear of witchcraft, occult practices and superstitious beliefs.",
+    buttonText: "Explore Deliverance From Witchcraft",
+    link: "/deliverance/from-witchcraft",
+    icon: ShieldCheck,
+  },
+  {
+    label: "FREEDOM FROM BONDAGES",
+    title: "Stand Firm in the Truth of God's Word",
+    description:
+      "Prayer and encouragement for people experiencing spiritual fear, temptation, deception and discouragement.",
+    buttonText: "Explore Freedom From Bondages",
+    link: "/deliverance/from-bondages-of-devil",
+    icon: Cross,
+  },
+  {
+    label: "PRAYER AND EMOTIONAL SUPPORT",
+    title: "You Are Not Alone",
+    description:
+      "Prayerful care and compassionate support for people experiencing loneliness, despair and emotional struggles.",
+    buttonText: "Explore Prayer and Support",
+    link: "/deliverance/from-loneliness-and-suicidal-spirit",
+    icon: HeartHandshake,
+  },
+];
+
+function DeliveranceHero() {
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveSlide((prev) => (prev + 1) % deliveranceSlides.length);
+    }, 5500);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  const currentSlide = deliveranceSlides[activeSlide];
+  const SlideIcon = currentSlide.icon;
+
+  const previousSlide = () => {
+    setActiveSlide(
+      (prev) =>
+        (prev - 1 + deliveranceSlides.length) % deliveranceSlides.length
+    );
+  };
+
+  const nextSlide = () => {
+    setActiveSlide((prev) => (prev + 1) % deliveranceSlides.length);
+  };
+
+  return (
+    <section className="deliverance-hero">
+      <div className="deliverance-hero-decoration deliverance-decoration-one" />
+      <div className="deliverance-hero-decoration deliverance-decoration-two" />
+
+      <div className="deliverance-container deliverance-hero-inner">
+        <div className="deliverance-hero-content" key={activeSlide}>
+          <span className="deliverance-hero-label">
+            INTERNATIONAL PRAYER LINE – GOD’S FAMILY
+          </span>
+
+          <span className="deliverance-slide-category">
+            <SlideIcon size={18} />
+            {currentSlide.label}
+          </span>
+
+          <h1>{currentSlide.title}</h1>
+
+          <div className="deliverance-hero-line" />
+
+          <p>{currentSlide.description}</p>
+
+          <Link
+            to={currentSlide.link}
+            className="deliverance-hero-link"
+          >
+            {currentSlide.buttonText}
+            <ArrowUpRight size={17} />
+          </Link>
+        </div>
+      </div>
+
+      <div className="deliverance-hero-controls">
+        <button
+          type="button"
+          className="deliverance-hero-arrow"
+          onClick={previousSlide}
+          aria-label="Previous slide"
+        >
+          <ChevronLeft size={21} />
+        </button>
+
+        <div className="deliverance-hero-dots">
+          {deliveranceSlides.map((slide, index) => (
+            <button
+              key={slide.title}
+              type="button"
+              className={`deliverance-hero-dot ${
+                activeSlide === index ? "active" : ""
+              }`}
+              onClick={() => setActiveSlide(index)}
+              aria-label={`Go to slide ${index + 1}`}
+              aria-current={activeSlide === index ? "true" : undefined}
+            />
+          ))}
+        </div>
+
+        <button
+          type="button"
+          className="deliverance-hero-arrow"
+          onClick={nextSlide}
+          aria-label="Next slide"
+        >
+          <ChevronRight size={21} />
+        </button>
+      </div>
+    </section>
+  );
+}
+
+
 export default function DeliverancePage() {
   const [activeTestament, setActiveTestament] = useState("old");
 
   return (
     <main className="deliverance-page">
       {/* HERO */}
-      <section className="deliverance-hero">
-        <div className="deliverance-hero-decoration deliverance-decoration-one" />
-        <div className="deliverance-hero-decoration deliverance-decoration-two" />
-
-        <div className="deliverance-container deliverance-hero-content">
-          <div className="deliverance-eyebrow">
-            <ShieldCheck size={17} />
-            <span>INTERNATIONAL PRAYER LINE – GOD’S FAMILY</span>
-          </div>
-
-          <h1>DELIVERANCE – FREEDOM THROUGH JESUS CHRIST</h1>
-
-          <div className="deliverance-hero-line" />
-
-          <p>
-            The love, mercy and saving power of our Lord Jesus Christ bring
-            hope to everyone who desires freedom from sin, spiritual
-            oppression, fear and the burdens of life. God calls every person
-            to turn away from darkness and walk in the light of His truth.
-          </p>
-
-          <a href="#deliverance-ministry" className="deliverance-hero-link">
-            Explore Our Deliverance Ministry
-            <ArrowRight size={17} />
-          </a>
-        </div>
-      </section>
+      <DeliveranceHero />
 
       <div className="deliverance-container">
         {/* INTRODUCTION */}

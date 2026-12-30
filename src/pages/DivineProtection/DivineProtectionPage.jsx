@@ -1,4 +1,6 @@
-import { useState } from "react";
+
+import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import {
   ShieldCheck,
   Shield,
@@ -12,6 +14,9 @@ import {
   LockKeyhole,
   Eye,
   Swords,
+  ChevronLeft,
+  ChevronRight,
+  ArrowUpRight,
 } from "lucide-react";
 
 import "../../styles/pages/divineProtection/DivineProtectionPage.css";
@@ -138,6 +143,139 @@ const newTestament = [
   },
 ];
 
+const divineProtectionSlides = [
+  {
+    label: "FROM POWER OF DARKNESS",
+    title: "Stand Strong Through the Power of God",
+    description:
+      "Learn about spiritual protection through Jesus Christ, the authority of God's Word, prayer, faith and the armour of God.",
+    buttonText: "Explore Spiritual Protection",
+    link: "/divine-protection/from-power-of-darkness",
+    icon: LockKeyhole,
+  },
+  {
+    label: "FROM HARMS AND DANGERS",
+    title: "Trust God for Protection and Guidance",
+    description:
+      "Seek God's protection and wisdom in daily life, during journeys, in homes, workplaces and dangerous circumstances.",
+    buttonText: "Explore Protection from Danger",
+    link: "/divine-protection/from-harms-and-dangers",
+    icon: ShieldCheck,
+  },
+  {
+    label: "FROM ENEMIES",
+    title: "Find Strength and Protection in God",
+    description:
+      "Trust God for strength, guidance and protection when facing hostility, opposition, injustice, threats or conflict.",
+    buttonText: "Explore Protection from Enemies",
+    link: "/divine-protection/from-enemies",
+    icon: ShieldAlert,
+  },
+];
+
+function DivineProtectionHero() {
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveSlide(
+        (prev) => (prev + 1) % divineProtectionSlides.length
+      );
+    }, 5500);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  const currentSlide = divineProtectionSlides[activeSlide];
+  const SlideIcon = currentSlide.icon;
+
+  const previousSlide = () => {
+    setActiveSlide(
+      (prev) =>
+        (prev - 1 + divineProtectionSlides.length) %
+        divineProtectionSlides.length
+    );
+  };
+
+  const nextSlide = () => {
+    setActiveSlide(
+      (prev) => (prev + 1) % divineProtectionSlides.length
+    );
+  };
+
+  return (
+    <section className="dp-hero">
+      <div className="dp-hero-pattern" />
+
+      <div className="dp-hero-inner">
+        <div className="dp-hero-content" key={activeSlide}>
+          <span className="dp-hero-eyebrow">
+            INTERNATIONAL PRAYER LINE – GOD'S FAMILY
+          </span>
+
+          <span className="dp-hero-label">
+            <SlideIcon size={18} />
+            {currentSlide.label}
+          </span>
+
+          <h1>{currentSlide.title}</h1>
+
+          <div className="dp-hero-divider">
+            <span />
+            <ShieldCheck size={22} />
+            <span />
+          </div>
+
+          <p>{currentSlide.description}</p>
+
+          <Link
+            to={currentSlide.link}
+            className="dp-hero-button"
+          >
+            {currentSlide.buttonText}
+            <ArrowUpRight size={18} />
+          </Link>
+        </div>
+      </div>
+
+      <div className="dp-hero-controls">
+        <button
+          type="button"
+          className="dp-hero-arrow"
+          onClick={previousSlide}
+          aria-label="Previous slide"
+        >
+          <ChevronLeft size={21} />
+        </button>
+
+        <div className="dp-hero-dots">
+          {divineProtectionSlides.map((slide, index) => (
+            <button
+              key={slide.title}
+              type="button"
+              className={`dp-hero-dot ${
+                activeSlide === index ? "active" : ""
+              }`}
+              onClick={() => setActiveSlide(index)}
+              aria-label={`Go to slide ${index + 1}`}
+              aria-current={activeSlide === index ? "true" : undefined}
+            />
+          ))}
+        </div>
+
+        <button
+          type="button"
+          className="dp-hero-arrow"
+          onClick={nextSlide}
+          aria-label="Next slide"
+        >
+          <ChevronRight size={21} />
+        </button>
+      </div>
+    </section>
+  );
+}
+
 function ContactPanel({ title }) {
   return (
     <article className="dp-contact-card">
@@ -218,27 +356,7 @@ export default function DivineProtectionPage() {
   return (
     <main className="dp-page">
       {/* HERO */}
-      <section className="dp-hero">
-        <div className="dp-hero-pattern" />
-        <div className="dp-hero-content">
-          <span className="dp-hero-label">DIVINE PROTECTION</span>
-
-          <div className="dp-hero-symbol">
-            <ShieldCheck size={34} />
-          </div>
-
-          <h1>INTERNATIONAL PRAYER LINE – GOD’S FAMILY</h1>
-
-          <p className="dp-hero-motto">
-            WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE PEOPLE AND FAMILIES
-            OF THE WORLD.
-          </p>
-
-          <span className="dp-hero-divider" />
-
-          <h2>Live Under the Divine Protection of God</h2>
-        </div>
-      </section>
+      <DivineProtectionHero />
 
       {/* INTRODUCTION */}
       <section className="dp-intro-section">

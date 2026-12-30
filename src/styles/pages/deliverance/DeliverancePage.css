@@ -793,3 +793,291 @@
     align-items: flex-start;
   }
 }
+
+/* ==========================================
+   DELIVERANCE HERO SLIDER
+   Centered Content
+========================================== */
+
+.deliverance-hero {
+  position: relative;
+  width: 100%;
+  min-height: 340px;
+  padding: 55px 0 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  color: #ffffff;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(244, 115, 42, 0.13),
+      transparent 30%
+    ),
+    linear-gradient(115deg, #030164 0%, #010736 100%);
+}
+
+.deliverance-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.deliverance-hero-content {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: deliveranceHeroFade 0.45s ease;
+}
+
+@keyframes deliveranceHeroFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.deliverance-hero-label {
+  display: block;
+  margin-bottom: 16px;
+  color: #ffd1b5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.deliverance-slide-category {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-bottom: 14px;
+  color: #ffb17f;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.deliverance-slide-category svg {
+  color: #f4732a;
+}
+
+.deliverance-hero-content h1 {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.deliverance-hero-line {
+  width: 65px;
+  height: 4px;
+  margin: 20px auto;
+  border-radius: 10px;
+  background: #f4732a;
+}
+
+.deliverance-hero-content p {
+  max-width: 700px;
+  margin: 0 auto 25px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.deliverance-hero-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 12px 22px;
+  border: 1px solid #f4732a;
+  border-radius: 5px;
+  background: #f4732a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.deliverance-hero-link:hover {
+  background: #d95b19;
+  border-color: #d95b19;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Decorative circles */
+
+.deliverance-hero-decoration {
+  position: absolute;
+  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+}
+
+.deliverance-decoration-one {
+  width: 360px;
+  height: 360px;
+  top: -190px;
+  right: 8%;
+}
+
+.deliverance-decoration-two {
+  width: 230px;
+  height: 230px;
+  right: 22%;
+  bottom: -160px;
+  border-color: rgba(244, 115, 42, 0.2);
+}
+
+/* Slider controls - bottom right */
+
+.deliverance-hero-controls {
+  position: absolute;
+  right: max(30px, calc((100% - 1180px) / 2));
+  bottom: 22px;
+  z-index: 5;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.deliverance-hero-arrow {
+  width: 35px;
+  height: 35px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.deliverance-hero-arrow:hover {
+  background: #f4732a;
+  border-color: #f4732a;
+}
+
+.deliverance-hero-dots {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 7px;
+}
+
+.deliverance-hero-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: none;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.deliverance-hero-dot.active {
+  width: 23px;
+  background: #f4732a;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .deliverance-hero {
+    min-height: 330px;
+    padding: 45px 0 75px;
+  }
+
+  .deliverance-hero-inner {
+    width: calc(100% - 36px);
+  }
+
+  .deliverance-hero-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .deliverance-hero-content h1 {
+    font-size: clamp(28px, 6vw, 38px);
+  }
+
+  .deliverance-hero-content p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .deliverance-hero-controls {
+    right: 18px;
+    bottom: 15px;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .deliverance-hero {
+    min-height: 350px;
+    padding: 38px 0 78px;
+  }
+
+  .deliverance-hero-label {
+    font-size: 10px;
+    letter-spacing: 1.3px;
+  }
+
+  .deliverance-slide-category {
+    font-size: 11px;
+  }
+
+  .deliverance-hero-content h1 {
+    font-size: 29px;
+  }
+
+  .deliverance-hero-content p {
+    font-size: 13px;
+  }
+
+  .deliverance-hero-link {
+    min-height: 42px;
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+
+  .deliverance-hero-arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .deliverance-hero-dot {
+    width: 7px;
+    height: 7px;
+  }
+
+  .deliverance-hero-dot.active {
+    width: 19px;
+  }
+}

@@ -1,5 +1,5 @@
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import {
   Phone,
   MessageCircle,
@@ -8,8 +8,11 @@ import {
   Heart,
   Baby,
   ShieldCheck,
+  ArrowUpRight,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
-
+import { Link } from "react-router-dom";
 import "../../styles/pages/babyBlessing/BabyBlessingPage.css";
 
 const videos = [
@@ -125,6 +128,141 @@ const ministryNeeds = [
   "Children to grow in wisdom, obedience and the fear of the Lord.",
   "Parents to receive God's wisdom, patience and strength.",
 ];
+
+const babyBlessingSlides = [
+  {
+    label: "BABY BLESSING MINISTRY",
+    title: "Gift of Child",
+    description:
+      "Join us in prayer as we encourage couples longing for the precious gift of a child, with faith, hope and God's strength.",
+    buttonText: "Explore Gift of Child",
+    link: "/baby-blessing/gift-of-child",
+    icon: Baby,
+  },
+  {
+    label: "CHILDREN BLESSING",
+    title: "Children Are a Precious Gift from God",
+    description:
+      "Praying for children's health, protection, education, spiritual growth and a life guided by the Word of God.",
+    buttonText: "Explore Children Blessing",
+    link: "/baby-blessing/children-blessing",
+    icon: Heart,
+  },
+  {
+    label: "TESTIMONIES OF GOD'S GRACE",
+    title: "Baby Blessings Testimonies",
+    description:
+      "Read and share testimonies of faith, prayer, hope and gratitude from families experiencing God's love and comfort.",
+    buttonText: "View Testimonies",
+    link: "/baby-blessing/baby-blessings-testimonies",
+    icon: ShieldCheck,
+  },
+];
+
+function BabyBlessingHero() {
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveSlide(
+        (prev) => (prev + 1) % babyBlessingSlides.length
+      );
+    }, 5500);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  const currentSlide = babyBlessingSlides[activeSlide];
+  const SlideIcon = currentSlide.icon;
+
+  const previousSlide = () => {
+    setActiveSlide(
+      (prev) =>
+        (prev - 1 + babyBlessingSlides.length) %
+        babyBlessingSlides.length
+    );
+  };
+
+  const nextSlide = () => {
+    setActiveSlide(
+      (prev) => (prev + 1) % babyBlessingSlides.length
+    );
+  };
+
+  return (
+    <section className="bb-hero">
+      {/* DECORATIVE CIRCLES */}
+      <div className="bb-hero-decoration bb-hero-decoration-one" />
+      <div className="bb-hero-decoration bb-hero-decoration-two" />
+
+      {/* LEFT SIDE CONTENT */}
+      <div className="bb-hero-inner">
+        <div className="bb-hero-content" key={activeSlide}>
+          <span className="bb-kicker">
+            INTERNATIONAL PRAYER LINE – GOD'S FAMILY
+          </span>
+
+          <span className="bb-hero-label">
+            <SlideIcon size={17} />
+            {currentSlide.label}
+          </span>
+
+          <h1>{currentSlide.title}</h1>
+
+          <div className="bb-hero-rule" />
+
+          <p>{currentSlide.description}</p>
+
+          <Link
+            to={currentSlide.link}
+            className="bb-hero-button"
+          >
+            {currentSlide.buttonText}
+            <ArrowUpRight size={17} />
+          </Link>
+        </div>
+      </div>
+
+      {/* BOTTOM-RIGHT SLIDER CONTROLS */}
+      <div className="bb-hero-controls">
+        <button
+          type="button"
+          className="bb-hero-arrow"
+          onClick={previousSlide}
+          aria-label="Previous slide"
+        >
+          <ChevronLeft size={21} />
+        </button>
+
+        <div className="bb-hero-dots">
+          {babyBlessingSlides.map((slide, index) => (
+            <button
+              key={slide.title}
+              type="button"
+              className={`bb-hero-dot ${
+                activeSlide === index ? "active" : ""
+              }`}
+              onClick={() => setActiveSlide(index)}
+              aria-label={`Go to slide ${index + 1}`}
+              aria-current={
+                activeSlide === index ? "true" : undefined
+              }
+            />
+          ))}
+        </div>
+
+        <button
+          type="button"
+          className="bb-hero-arrow"
+          onClick={nextSlide}
+          aria-label="Next slide"
+        >
+          <ChevronRight size={21} />
+        </button>
+      </div>
+    </section>
+  );
+}
 
 function VideoGrid({ ids }) {
   return (
@@ -256,23 +394,7 @@ export default function BabyBlessingPage() {
   return (
     <main className="bb-page">
       {/* HERO */}
-      <header className="bb-hero">
-        <div className="bb-hero-inner">
-          <span className="bb-kicker">
-            INTERNATIONAL PRAYER LINE – GOD’S FAMILY
-          </span>
-
-          <div className="bb-hero-icon">
-            <Baby size={34} strokeWidth={1.6} />
-          </div>
-
-          <p className="bb-overline">BABY BLESSING </p>
-
-          <h1>BABY BLESSING – A PRECIOUS GIFT FROM GOD -</h1>
-
-          <div className="bb-hero-rule" />
-        </div>
-      </header>
+      <BabyBlessingHero />
 
       <div className="bb-container">
         {/* INTRODUCTION */}

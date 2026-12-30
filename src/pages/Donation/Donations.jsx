@@ -1,4 +1,5 @@
-// src/pages/donations/DonationsPage.jsx
+import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 
 import {
   Heart,
@@ -19,6 +20,8 @@ import {
   Send,
   CreditCard,
   MessageCircle,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
 
 import "../../styles/pages/donations/DonationsPage.css";
@@ -122,7 +125,140 @@ function SectionHeading({ eyebrow, title, description, light = false }) {
     </div>
   );
 }
+const donationSlides = [
+  {
+    label: "GENERAL DONATION",
+    title: "Support the Work of God",
+    description:
+      "Support Gospel proclamation, prayer ministry, Christian service and compassion for people and families in need.",
+    buttonText: "Explore General Donation",
+    link: "/donation/general-donation",
+    icon: HandHeart,
+  },
+  {
+    label: "ONLINE DONATION",
+    title: "Give With a Cheerful Heart",
+    description:
+      "Learn about the available online donation methods and contact our ministry for payment-related information.",
+    buttonText: "Explore Online Donation",
+    link: "/donation/online-donation",
+    icon: Smartphone,
+  },
+  {
+    label: "DONATION FORM",
+    title: "Partner With Our Ministry",
+    description:
+      "Use the donation form to share your details and express your willingness to support the ministry.",
+    buttonText: "Open Donation Form",
+    link: "/donation/donation-form",
+    icon: CreditCard,
+  },
+  {
+    label: "MEMBERSHIP FORM",
+    title: "Become Part of God's Family",
+    description:
+      "Connect with our ministry and express your interest in becoming a member of GOD'S FAMILY.",
+    buttonText: "Open Membership Form",
+    link: "/donation/membership-form",
+    icon: Heart,
+  },
+];
+function DonationHero() {
+  const [activeSlide, setActiveSlide] = useState(0);
 
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveSlide((prev) => (prev + 1) % donationSlides.length);
+    }, 5500);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  const currentSlide = donationSlides[activeSlide];
+  const SlideIcon = currentSlide.icon;
+
+  const previousSlide = () => {
+    setActiveSlide(
+      (prev) => (prev - 1 + donationSlides.length) % donationSlides.length
+    );
+  };
+
+  const nextSlide = () => {
+    setActiveSlide((prev) => (prev + 1) % donationSlides.length);
+  };
+
+  return (
+    <section className="don-hero">
+      <div className="don-hero-pattern" />
+
+      <div className="don-container">
+        <div className="don-hero-content" key={activeSlide}>
+          <span className="don-hero-kicker">
+            INTERNATIONAL PRAYER LINE – GOD'S FAMILY
+          </span>
+
+          <div className="don-hero-icon">
+            <SlideIcon size={25} />
+          </div>
+
+          <span className="don-hero-label">
+            {currentSlide.label}
+          </span>
+
+          <h1>{currentSlide.title}</h1>
+
+          <div className="don-hero-divider" />
+
+          <p>{currentSlide.description}</p>
+
+          <Link to={currentSlide.link} className="don-hero-button">
+            {currentSlide.buttonText}
+            <ArrowUpRight size={18} />
+          </Link>
+
+          <span className="don-hero-ministry">
+            GOD’S FAMILY – THE UNIVERSAL FAMILY
+          </span>
+        </div>
+      </div>
+
+      <div className="don-hero-controls">
+        <button
+          type="button"
+          className="don-hero-arrow"
+          onClick={previousSlide}
+          aria-label="Previous slide"
+        >
+          <ChevronLeft size={21} />
+        </button>
+
+        <div className="don-hero-dots">
+          {donationSlides.map((slide, index) => (
+            <button
+              key={slide.title}
+              type="button"
+              className={`don-hero-dot ${
+                activeSlide === index ? "active" : ""
+              }`}
+              onClick={() => setActiveSlide(index)}
+              aria-label={`Go to slide ${index + 1}`}
+              aria-current={activeSlide === index ? "true" : undefined}
+            />
+          ))}
+        </div>
+
+        <button
+          type="button"
+          className="don-hero-arrow"
+          onClick={nextSlide}
+          aria-label="Next slide"
+        >
+          <ChevronRight size={21} />
+        </button>
+      </div>
+    </section>
+  );
+}
 function ContactNumbers({ call = true }) {
   return (
     <div className="don-contact-numbers">
@@ -267,36 +403,7 @@ export default function DonationsPage() {
     <main className="don-page">
       {/* HERO */}
 
-      <section className="don-hero">
-        <div className="don-container">
-          <div className="don-hero-layout">
-            <div className="don-hero-content">
-              <span className="don-hero-kicker">
-                GIVE WITH LOVE · SERVE WITH FAITH
-              </span>
-
-              <h1>SUPPORTING THE WORK OF GOD</h1>
-
-              <div className="don-hero-divider" />
-
-              <p className="don-hero-overline">INTERNATIONAL PRAYER LINE</p>
-            </div>
-
-            <div className="don-hero-visual">
-              <div className="don-hero-emblem">
-                <span>GIVE WITH A</span>
-                <strong>CHEERFUL HEART</strong>
-                <small>2 CORINTHIANS 9:7</small>
-              </div>
-            </div>
-          </div>
-
-          <div className="don-hero-footer">
-            GOD’S FAMILY INDIA
-            <span>GIVING · PARTNERSHIP · SERVICE</span>
-          </div>
-        </div>
-      </section>
+      <DonationHero />
 
       {/* INTRODUCTION */}
       <section className="don-section don-introduction">

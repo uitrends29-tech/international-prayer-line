@@ -926,4 +926,292 @@
   }
 }
 
+/* ==========================================
+   ANOINTING HERO SLIDER
+   Centered Content
+========================================== */
+
+.anoint-hero {
+  position: relative;
+  width: 100%;
+  min-height: 340px;
+  padding: 55px 0 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  color: #ffffff;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(244, 115, 42, 0.13),
+      transparent 30%
+    ),
+    linear-gradient(115deg, #030164 0%, #010736 100%);
+}
+
+.anoint-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.anoint-hero-content {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: anointHeroFade 0.45s ease;
+}
+
+@keyframes anointHeroFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.anoint-ministry-name {
+  display: block;
+  margin-bottom: 16px;
+  color: #ffd1b5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.anoint-slide-category {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-bottom: 14px;
+  color: #ffb17f;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.anoint-slide-category svg {
+  color: #f4732a;
+}
+
+.anoint-hero-content h1 {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.anoint-hero-line {
+  width: 65px;
+  height: 4px;
+  margin: 20px auto;
+  border-radius: 10px;
+  background: #f4732a;
+}
+
+.anoint-hero-content p {
+  max-width: 700px;
+  margin: 0 auto 25px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.anoint-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 12px 22px;
+  border: 1px solid #f4732a;
+  border-radius: 5px;
+  background: #f4732a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.anoint-hero-button:hover {
+  background: #d95b19;
+  border-color: #d95b19;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Decorative circles */
+
+.anoint-hero-decoration {
+  position: absolute;
+  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+}
+
+.anoint-decoration-one {
+  width: 360px;
+  height: 360px;
+  top: -190px;
+  right: 8%;
+}
+
+.anoint-decoration-two {
+  width: 230px;
+  height: 230px;
+  right: 22%;
+  bottom: -160px;
+  border-color: rgba(244, 115, 42, 0.2);
+}
+
+/* Slider controls - bottom right, horizontal */
+
+.anoint-hero-controls {
+  position: absolute;
+  right: max(30px, calc((100% - 1180px) / 2));
+  bottom: 22px;
+  z-index: 5;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.anoint-hero-arrow {
+  width: 35px;
+  height: 35px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.anoint-hero-arrow:hover {
+  background: #f4732a;
+  border-color: #f4732a;
+}
+
+.anoint-hero-dots {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 7px;
+}
+
+.anoint-hero-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: none;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.anoint-hero-dot.active {
+  width: 23px;
+  background: #f4732a;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .anoint-hero {
+    min-height: 330px;
+    padding: 45px 0 75px;
+  }
+
+  .anoint-hero-inner {
+    width: calc(100% - 36px);
+  }
+
+  .anoint-hero-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .anoint-hero-content h1 {
+    font-size: clamp(28px, 6vw, 38px);
+  }
+
+  .anoint-hero-content p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .anoint-hero-controls {
+    right: 18px;
+    bottom: 15px;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .anoint-hero {
+    min-height: 350px;
+    padding: 38px 0 78px;
+  }
+
+  .anoint-ministry-name {
+    font-size: 10px;
+    letter-spacing: 1.3px;
+  }
+
+  .anoint-slide-category {
+    font-size: 11px;
+  }
+
+  .anoint-hero-content h1 {
+    font-size: 29px;
+  }
+
+  .anoint-hero-content p {
+    font-size: 13px;
+  }
+
+  .anoint-hero-button {
+    min-height: 42px;
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+
+  .anoint-hero-arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .anoint-hero-dot {
+    width: 7px;
+    height: 7px;
+  }
+
+  .anoint-hero-dot.active {
+    width: 19px;
+  }
+}
+
 

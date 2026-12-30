@@ -1,5 +1,6 @@
+import React, { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 
-import React, { useState } from "react";
 import {
   HeartPulse,
   HeartHandshake,
@@ -14,6 +15,8 @@ import {
   HandHeart,
   Sparkles,
   ChevronRight,
+  ChevronLeft,
+  ArrowUpRight,
 } from "lucide-react";
 
 import "../../styles/pages/healing/HealingPage.css";
@@ -25,12 +28,7 @@ const contacts = [
   "+918754685724",
 ];
 
-const videosLeft = [
-  "rEACTz7nPAU",
-  "5xT0Fdr3pS0",
-  "y7fRyaNAuqQ",
-  "9jAK0MXsS9U",
-];
+const videosLeft = ["rEACTz7nPAU", "5xT0Fdr3pS0", "y7fRyaNAuqQ", "9jAK0MXsS9U"];
 
 const videosRight = [
   "sl_sTRMkXHI",
@@ -109,8 +107,7 @@ const oldTestament = [
   },
   {
     reference: "Psalm 147:3",
-    verse:
-      "He healeth the broken in heart, and bindeth up their wounds.",
+    verse: "He healeth the broken in heart, and bindeth up their wounds.",
   },
   {
     reference: "Proverbs 4:20–22",
@@ -172,8 +169,7 @@ const newTestament = [
   },
   {
     reference: "1 Peter 5:7",
-    verse:
-      "Casting all your care upon him; for he careth for you.",
+    verse: "Casting all your care upon him; for he careth for you.",
   },
 ];
 
@@ -193,6 +189,136 @@ function VideoGrid({ videos }) {
         </div>
       ))}
     </div>
+  );
+}
+
+const healingSlides = [
+  {
+    label: "PHYSICAL HEALING",
+    title: "God Is Our Source of Healing and Strength",
+    description:
+      "Prayer and encouragement for people experiencing sickness, physical pain, weakness and health difficulties.",
+    buttonText: "Explore Physical Healing",
+    link: "/divine-healing/physical-healing",
+    icon: HeartPulse,
+  },
+  {
+    label: "MENTAL HEALING",
+    title: "Finding Peace, Comfort and Hope",
+    description:
+      "Prayerful support for people experiencing anxiety, emotional distress, fear, loneliness and mental health challenges.",
+    buttonText: "Explore Mental Healing",
+    link: "/divine-healing/mental-healing",
+    icon: Brain,
+  },
+  {
+    label: "SPIRITUAL HEALING",
+    title: "Renew Your Faith and Spiritual Strength",
+    description:
+      "Prayer and biblical encouragement for spiritual renewal, strengthening faith and drawing closer to God.",
+    buttonText: "Explore Spiritual Healing",
+    link: "/divine-healing/spiritual-healing",
+    icon: Cross,
+  },
+  {
+    label: "COMPLETE DIVINE HEALING",
+    title: "God Cares for Every Part of Our Lives",
+    description:
+      "Seeking God's comfort, peace, strength and guidance through physical, mental, emotional and spiritual difficulties.",
+    buttonText: "Explore Complete Healing",
+    link: "/divine-healing/complete-divine-healing",
+    icon: ShieldCheck,
+  },
+];
+
+function HealingHero() {
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveSlide((prev) => (prev + 1) % healingSlides.length);
+    }, 5500);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  const currentSlide = healingSlides[activeSlide];
+  const SlideIcon = currentSlide.icon;
+
+  const previousSlide = () => {
+    setActiveSlide(
+      (prev) => (prev - 1 + healingSlides.length) % healingSlides.length,
+    );
+  };
+
+  const nextSlide = () => {
+    setActiveSlide((prev) => (prev + 1) % healingSlides.length);
+  };
+
+  return (
+    <section className="heal-hero">
+      <div className="heal-hero-circle heal-circle-one" />
+      <div className="heal-hero-circle heal-circle-two" />
+
+      <div className="heal-container heal-hero-inner">
+        <div className="heal-hero-content" key={activeSlide}>
+          <span className="heal-hero-label">
+            INTERNATIONAL PRAYER LINE – GOD’S FAMILY
+          </span>
+
+          <span className="heal-slide-category">
+            <SlideIcon size={18} />
+            {currentSlide.label}
+          </span>
+
+          <h1>{currentSlide.title}</h1>
+
+          <div className="heal-hero-rule" />
+
+          <p>{currentSlide.description}</p>
+
+          <Link to={currentSlide.link} className="heal-hero-button">
+            {currentSlide.buttonText}
+            <ArrowUpRight size={17} />
+          </Link>
+        </div>
+      </div>
+
+      <div className="heal-hero-controls">
+        <button
+          type="button"
+          className="heal-hero-arrow"
+          onClick={previousSlide}
+          aria-label="Previous slide"
+        >
+          <ChevronLeft size={21} />
+        </button>
+
+        <div className="heal-hero-dots">
+          {healingSlides.map((slide, index) => (
+            <button
+              key={slide.title}
+              type="button"
+              className={`heal-hero-dot ${
+                activeSlide === index ? "active" : ""
+              }`}
+              onClick={() => setActiveSlide(index)}
+              aria-label={`Go to slide ${index + 1}`}
+              aria-current={activeSlide === index ? "true" : undefined}
+            />
+          ))}
+        </div>
+
+        <button
+          type="button"
+          className="heal-hero-arrow"
+          onClick={nextSlide}
+          aria-label="Next slide"
+        >
+          <ChevronRight size={21} />
+        </button>
+      </div>
+    </section>
   );
 }
 
@@ -231,8 +357,7 @@ function ContactNumbers() {
 function BiblePromises() {
   const [activeTestament, setActiveTestament] = useState("old");
 
-  const verses =
-    activeTestament === "old" ? oldTestament : newTestament;
+  const verses = activeTestament === "old" ? oldTestament : newTestament;
 
   return (
     <section className="heal-bible-section">
@@ -279,27 +404,7 @@ export default function HealingPage() {
   return (
     <div className="heal-page">
       {/* HERO */}
-
-      <section className="heal-hero">
-        <div className="heal-hero-circle heal-circle-one" />
-        <div className="heal-hero-circle heal-circle-two" />
-
-        <div className="heal-container heal-hero-content">
-          <span className="heal-hero-label">
-            INTERNATIONAL PRAYER LINE – GOD’S FAMILY
-          </span>
-
-          <h1>HEALING</h1>
-
-          <h2>
-            HEALING – GOD IS OUR SOURCE OF COMFORT, STRENGTH AND HOPE
-          </h2>
-
-          <div className="heal-hero-icon">
-            <HeartPulse size={45} strokeWidth={1.5} />
-          </div>
-        </div>
-      </section>
+      <HealingHero />
 
       <main className="heal-container">
         {/* INTRODUCTION */}
@@ -311,29 +416,27 @@ export default function HealingPage() {
 
           <div className="heal-intro-content">
             <p>
-              Health is one of the precious blessings of life. When
-              sickness, pain, weakness or suffering enters a family,
-              it can affect not only the person who is ill but also
-              everyone who loves and cares for that person. During
-              such difficult moments, we need hope, encouragement,
-              compassion and support.
+              Health is one of the precious blessings of life. When sickness,
+              pain, weakness or suffering enters a family, it can affect not
+              only the person who is ill but also everyone who loves and cares
+              for that person. During such difficult moments, we need hope,
+              encouragement, compassion and support.
             </p>
 
             <p>
-              The Bible reveals that our God is compassionate and
-              merciful. Throughout His earthly ministry, Jesus Christ
-              showed great love and concern for the sick, suffering
-              and broken-hearted. He welcomed people, listened to
-              them, comforted them and demonstrated His love and power.
+              The Bible reveals that our God is compassionate and merciful.
+              Throughout His earthly ministry, Jesus Christ showed great love
+              and concern for the sick, suffering and broken-hearted. He
+              welcomed people, listened to them, comforted them and demonstrated
+              His love and power.
             </p>
 
             <p>
-              At GOD’S FAMILY, we believe in the power of prayer for
-              those who are experiencing physical, mental and spiritual
-              suffering. Our Healing Ministry is dedicated to praying
-              for people facing sickness, emotional distress, mental
-              health challenges, spiritual struggles and various
-              weaknesses in life.
+              At GOD’S FAMILY, we believe in the power of prayer for those who
+              are experiencing physical, mental and spiritual suffering. Our
+              Healing Ministry is dedicated to praying for people facing
+              sickness, emotional distress, mental health challenges, spiritual
+              struggles and various weaknesses in life.
             </p>
           </div>
         </section>
@@ -372,20 +475,19 @@ export default function HealingPage() {
 
           <div className="heal-support-content">
             <p>
-              Through our Healing Ministry, we desire to provide
-              prayerful comfort, hope and strength to people and
-              families who are going through difficult circumstances.
-              We encourage everyone to seek appropriate medical
-              treatment and professional support whenever necessary.
-              Prayer does not replace medical care, prescribed
+              Through our Healing Ministry, we desire to provide prayerful
+              comfort, hope and strength to people and families who are going
+              through difficult circumstances. We encourage everyone to seek
+              appropriate medical treatment and professional support whenever
+              necessary. Prayer does not replace medical care, prescribed
               medicines, psychological treatment or emergency assistance.
             </p>
 
             <p>
-              We believe that no person should feel alone in their
-              suffering. God invites us to bring our fears, tears and
-              difficulties before Him. We are here to pray, encourage
-              and stand with you in faith, trusting in His love and mercy.
+              We believe that no person should feel alone in their suffering.
+              God invites us to bring our fears, tears and difficulties before
+              Him. We are here to pray, encourage and stand with you in faith,
+              trusting in His love and mercy.
             </p>
           </div>
         </section>
@@ -401,10 +503,10 @@ export default function HealingPage() {
             <span className="heal-eyebrow">OUR PRAYERFUL DESIRE:</span>
 
             <p>
-              May every suffering person receive compassionate care,
-              renewed hope, inner peace and strength. May every family
-              find comfort in God's presence, and may the love of Jesus
-              Christ bring encouragement to every heart.
+              May every suffering person receive compassionate care, renewed
+              hope, inner peace and strength. May every family find comfort in
+              God's presence, and may the love of Jesus Christ bring
+              encouragement to every heart.
             </p>
           </div>
         </section>
@@ -430,12 +532,11 @@ export default function HealingPage() {
               <h3>HEALING AND PRAYER SUPPORT</h3>
 
               <p>
-                Our Healing Ministry is dedicated to praying for
-                people who are experiencing sickness, suffering,
-                emotional distress and spiritual difficulties.
-                We believe in bringing every concern before God
-                through prayer and trusting in His love, mercy
-                and compassion.
+                Our Healing Ministry is dedicated to praying for people who are
+                experiencing sickness, suffering, emotional distress and
+                spiritual difficulties. We believe in bringing every concern
+                before God through prayer and trusting in His love, mercy and
+                compassion.
               </p>
             </div>
           </div>
@@ -451,10 +552,10 @@ export default function HealingPage() {
               <h3>GOD IS OUR SOURCE OF COMFORT, STRENGTH AND HOPE</h3>
 
               <p>
-                We invite individuals and families to seek prayer,
-                encouragement and support during difficult seasons
-                of life. May God's Word bring hope, His presence
-                bring comfort and His grace strengthen every heart.
+                We invite individuals and families to seek prayer, encouragement
+                and support during difficult seasons of life. May God's Word
+                bring hope, His presence bring comfort and His grace strengthen
+                every heart.
               </p>
             </div>
 
@@ -484,39 +585,36 @@ export default function HealingPage() {
 
             <div className="heal-prayer-text">
               <p>
-                Heavenly Father, our loving and merciful God, we come
-                before Your holy presence in the precious name of our
-                Lord Jesus Christ.
+                Heavenly Father, our loving and merciful God, we come before
+                Your holy presence in the precious name of our Lord Jesus
+                Christ.
               </p>
 
               <p>
-                Father, we bring before You every person who is
-                suffering from sickness, pain, weakness, emotional
-                distress and spiritual struggles. You know every
-                person's situation, every silent tear and every
-                burden carried in the heart.
+                Father, we bring before You every person who is suffering from
+                sickness, pain, weakness, emotional distress and spiritual
+                struggles. You know every person's situation, every silent tear
+                and every burden carried in the heart.
               </p>
 
               <p>
-                Lord, please comfort the sick, strengthen the weak,
-                encourage the discouraged and give peace to those
-                who are afraid. Bless doctors, nurses, counsellors,
-                caregivers and all those who are serving people in
-                their time of need. Grant wisdom to those making
-                medical decisions and provide the support each
-                family requires.
+                Lord, please comfort the sick, strengthen the weak, encourage
+                the discouraged and give peace to those who are afraid. Bless
+                doctors, nurses, counsellors, caregivers and all those who are
+                serving people in their time of need. Grant wisdom to those
+                making medical decisions and provide the support each family
+                requires.
               </p>
 
               <p>
-                May Your Word bring hope, Your presence bring comfort
-                and Your grace sustain everyone through difficult
-                days. Restore strength, renew faith and fill every
-                heart with Your peace.
+                May Your Word bring hope, Your presence bring comfort and Your
+                grace sustain everyone through difficult days. Restore strength,
+                renew faith and fill every heart with Your peace.
               </p>
 
               <p>
-                We ask all these things in the mighty and precious
-                name of Jesus Christ. Amen.
+                We ask all these things in the mighty and precious name of Jesus
+                Christ. Amen.
               </p>
             </div>
           </div>

@@ -860,3 +860,345 @@
     font-size: 11px;
   }
 }
+
+/* ==========================================
+   DIVINE HEALING HERO SLIDER
+========================================== */
+
+.heal-hero {
+  position: relative;
+  width: 100%;
+  min-height: 340px;
+  padding: 55px 0 65px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  color: #ffffff;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(244, 115, 42, 0.13),
+      transparent 30%
+    ),
+    linear-gradient(115deg, #030164 0%, #010736 100%);
+}
+
+.heal-hero-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.heal-hero-content {
+  max-width: 760px;
+  animation: healHeroFade 0.45s ease;
+}
+
+@keyframes healHeroFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.heal-hero-label {
+  display: block;
+  margin-bottom: 16px;
+  color: #ffd1b5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.heal-slide-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 14px;
+  color: #ffb17f;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.heal-slide-category svg {
+  color: #f4732a;
+}
+
+.heal-hero-content h1 {
+  max-width: 720px;
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.heal-hero-rule {
+  width: 65px;
+  height: 4px;
+  margin: 20px 0;
+  border-radius: 10px;
+  background: #f4732a;
+}
+
+.heal-hero-content p {
+  max-width: 680px;
+  margin: 0 0 25px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.heal-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 12px 22px;
+  border: 1px solid #f4732a;
+  border-radius: 5px;
+  background: #f4732a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.heal-hero-button:hover {
+  background: #d95b19;
+  border-color: #d95b19;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Decorative circles */
+
+.heal-hero-circle {
+  position: absolute;
+  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+}
+
+.heal-circle-one {
+  width: 360px;
+  height: 360px;
+  top: -190px;
+  right: 8%;
+}
+
+.heal-circle-two {
+  width: 230px;
+  height: 230px;
+  right: 22%;
+  bottom: -160px;
+  border-color: rgba(244, 115, 42, 0.2);
+}
+
+/* Controls: bottom-right horizontal alignment */
+
+.heal-hero-controls {
+  position: absolute;
+  right: max(30px, calc((100% - 1180px) / 2));
+  bottom: 22px;
+  z-index: 5;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.heal-hero-arrow {
+  width: 35px;
+  height: 35px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.heal-hero-arrow:hover {
+  background: #f4732a;
+  border-color: #f4732a;
+}
+
+.heal-hero-dots {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 7px;
+}
+
+.heal-hero-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: none;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.heal-hero-dot.active {
+  width: 23px;
+  background: #f4732a;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .heal-hero {
+    min-height: 330px;
+    padding: 45px 0 75px;
+  }
+
+  .heal-hero-content {
+    max-width: 100%;
+  }
+
+  .heal-hero-content h1 {
+    font-size: clamp(28px, 6vw, 38px);
+  }
+
+  .heal-hero-content p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .heal-hero-controls {
+    right: 18px;
+    bottom: 15px;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heal-hero {
+    min-height: 350px;
+    padding: 38px 0 78px;
+  }
+
+  .heal-hero-label {
+    font-size: 10px;
+    letter-spacing: 1.3px;
+  }
+
+  .heal-slide-category {
+    font-size: 11px;
+  }
+
+  .heal-hero-content h1 {
+    font-size: 29px;
+  }
+
+  .heal-hero-content p {
+    font-size: 13px;
+  }
+
+  .heal-hero-button {
+    min-height: 42px;
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+
+  .heal-hero-arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .heal-hero-dot {
+    width: 7px;
+    height: 7px;
+  }
+
+  .heal-hero-dot.active {
+    width: 19px;
+  }
+}
+
+.heal-hero {
+  position: relative;
+  width: 100%;
+  min-height: 340px;
+  padding: 55px 0 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  color: #ffffff;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(244, 115, 42, 0.13),
+      transparent 30%
+    ),
+    linear-gradient(115deg, #030164 0%, #010736 100%);
+}
+
+.heal-hero-inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.heal-hero-content {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: healHeroFade 0.45s ease;
+}
+
+.heal-hero-content h1 {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.heal-hero-content p {
+  max-width: 700px;
+  margin: 0 auto 25px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.heal-hero-rule {
+  width: 65px;
+  height: 4px;
+  margin: 20px auto;
+  border-radius: 10px;
+  background: #f4732a;
+}
+
+.heal-hero-label {
+  text-align: center;
+}
+
+.heal-slide-category {
+  justify-content: center;
+  text-align: center;
+}

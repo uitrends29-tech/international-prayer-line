@@ -1,5 +1,6 @@
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import {
   BookOpen,
   HeartHandshake,
@@ -12,7 +13,9 @@ import {
   ShieldCheck,
   PlayCircle,
   Cross,
+  ChevronLeft,
   ChevronRight,
+  ArrowUpRight,
 } from "lucide-react";
 import "../../styles/pages/divinePeace/DivinePeacePage.css";
 
@@ -147,23 +150,140 @@ const newTestament = [
   },
 ];
 
+const divinePeaceSlides = [
+  {
+    label: "DIVINE PEACE MINISTRY",
+    title: "Experience the Divine Peace of God",
+    description:
+      "Discover the peace that comes from God and learn to trust Him through every season of life.",
+    buttonText: "Explore Divine Peace",
+    link: "/divine-peace/divine-peace",
+    icon: ShieldCheck,
+  },
+  {
+    label: "PEACE OF MIND",
+    title: "Find Peace in Every Situation",
+    description:
+      "Bring your worries, fears and unwanted tensions before the Lord and seek His strength, wisdom and comfort.",
+    buttonText: "Explore Peace of Mind",
+    link: "/divine-peace/peace-of-mind",
+    icon: Brain,
+  },
+  {
+    label: "DIVINE COMFORT",
+    title: "Receive God's Comfort and Strength",
+    description:
+      "Find encouragement through the promises of God during times of trouble, pain, grief and difficult circumstances.",
+    buttonText: "Explore Divine Comfort",
+    link: "/divine-peace/divine-comfort",
+    icon: HandHeart,
+  },
+  {
+    label: "PEACE IN FAMILY",
+    title: "Let God's Peace Fill Your Family",
+    description:
+      "Seek God's wisdom to build loving, forgiving, respectful and peaceful relationships among family members.",
+    buttonText: "Explore Peace in Family",
+    link: "/divine-peace/peace-in-family",
+    icon: Users,
+  },
+];
+
+
 function DivinePeaceHero() {
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveSlide((prev) => (prev + 1) % divinePeaceSlides.length);
+    }, 5500);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  const currentSlide = divinePeaceSlides[activeSlide];
+  const SlideIcon = currentSlide.icon;
+
+  const previousSlide = () => {
+    setActiveSlide(
+      (prev) =>
+        (prev - 1 + divinePeaceSlides.length) % divinePeaceSlides.length
+    );
+  };
+
+  const nextSlide = () => {
+    setActiveSlide((prev) => (prev + 1) % divinePeaceSlides.length);
+  };
+
   return (
     <section className="divine-peace-hero">
       <div className="divine-peace-hero-pattern" />
-      <div className="divine-peace-container divine-peace-hero-content">
-        <span className="divine-peace-eyebrow">DIVINE PEACE</span>
-        <h1>Experience the Divine Peace of God</h1>
-        <div className="divine-peace-hero-line" />
-        <p>INTERNATIONAL PRAYER LINE – GOD’S FAMILY</p>
-        <strong>
-          WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE PEOPLE AND FAMILIES
-          OF THE WORLD.
-        </strong>
+
+      <div className="divine-peace-container divine-peace-hero-inner">
+        <div className="divine-peace-hero-content" key={activeSlide}>
+          <span className="divine-peace-eyebrow">
+            INTERNATIONAL PRAYER LINE – GOD'S FAMILY
+          </span>
+
+          <span className="divine-peace-slide-label">
+            <SlideIcon size={18} />
+            {currentSlide.label}
+          </span>
+
+          <h1>{currentSlide.title}</h1>
+
+          <div className="divine-peace-hero-line" />
+
+          <p>{currentSlide.description}</p>
+
+          <Link
+            to={currentSlide.link}
+            className="divine-peace-hero-button"
+          >
+            {currentSlide.buttonText}
+            <ArrowUpRight size={18} />
+          </Link>
+        </div>
+      </div>
+
+      <div className="divine-peace-hero-controls">
+        <button
+          type="button"
+          className="divine-peace-hero-arrow"
+          onClick={previousSlide}
+          aria-label="Previous slide"
+        >
+          <ChevronLeft size={21} />
+        </button>
+
+        <div className="divine-peace-hero-dots">
+          {divinePeaceSlides.map((slide, index) => (
+            <button
+              key={slide.title}
+              type="button"
+              className={`divine-peace-hero-dot ${
+                activeSlide === index ? "active" : ""
+              }`}
+              onClick={() => setActiveSlide(index)}
+              aria-label={`Go to slide ${index + 1}`}
+              aria-current={activeSlide === index ? "true" : undefined}
+            />
+          ))}
+        </div>
+
+        <button
+          type="button"
+          className="divine-peace-hero-arrow"
+          onClick={nextSlide}
+          aria-label="Next slide"
+        >
+          <ChevronRight size={21} />
+        </button>
       </div>
     </section>
   );
 }
+
 
 function PeaceIntroduction() {
   return (

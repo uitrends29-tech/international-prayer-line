@@ -1,5 +1,6 @@
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import {
   HeartHandshake,
   Phone,
@@ -14,6 +15,10 @@ import {
   GraduationCap,
   HandHeart,
   ShieldCheck,
+  Baby,
+  ChevronLeft,
+  ChevronRight,
+  ArrowUpRight,
 } from "lucide-react";
 import "../../styles/pages/familyBlessings/FamilyBlessingsPage.css";
 
@@ -182,6 +187,167 @@ const newTestament = [
       "Beloved, I wish above all things that thou mayest prosper and be in health, even as thy soul prospereth.",
   },
 ];
+
+const familyBlessingSlides = [
+  {
+    label: "HUSBAND AND WIFE",
+    title: "God's Blessings for Husband and Wife",
+    description:
+      "Praying for love, joy, peace, faithfulness, unity and mutual respect throughout married life.",
+    buttonText: "Explore Husband and Wife",
+    link: "/family-blessings/husband-and-wife",
+    icon: HeartHandshake,
+  },
+  {
+    label: "BLESSINGS FOR PARENTS",
+    title: "God's Wisdom and Strength for Parents",
+    description:
+      "Praying for good health, wisdom, strength and peace for parents as they guide their children.",
+    buttonText: "Explore Parents Blessings",
+    link: "/family-blessings/blessings-parents",
+    icon: UserRound,
+  },
+  {
+    label: "BROTHERS AND SISTERS",
+    title: "Love and Unity Among Brothers and Sisters",
+    description:
+      "Praying for understanding, forgiveness, unity and lifelong support among brothers and sisters.",
+    buttonText: "Explore Brothers and Sisters",
+    link: "/family-blessings/brothers-and-sisters",
+    icon: Users,
+  },
+  {
+    label: "JOB AND BUSINESS",
+    title: "God's Guidance for Job and Business",
+    description:
+      "Seeking God's wisdom, honest opportunities, growth, stability and success in employment and business.",
+    buttonText: "Explore Job and Business",
+    link: "/family-blessings/job-and-business",
+    icon: BriefcaseBusiness,
+  },
+  {
+    label: "BRIGHT FUTURE AND LIFE PARTNER",
+    title: "A Bright Future Guided by God",
+    description:
+      "Praying for education, career decisions, personal development and the choice of a suitable life partner.",
+    buttonText: "Explore Bright Future",
+    link: "/family-blessings/bright-future-and-life-partner",
+    icon: GraduationCap,
+  },
+  {
+    label: "MIRACLE OF GOD",
+    title: "Believe in the Miracle-Working Power of God",
+    description:
+      "Bring your family needs and difficult circumstances before the Lord in faith and prayer.",
+    buttonText: "Explore Miracle of God",
+    link: "/family-blessings/miracle-of-god",
+    icon: ShieldCheck,
+  },
+];
+
+function FamilyBlessingsHero() {
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveSlide(
+        (prev) => (prev + 1) % familyBlessingSlides.length
+      );
+    }, 5500);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  const currentSlide = familyBlessingSlides[activeSlide];
+  const SlideIcon = currentSlide.icon;
+
+  const previousSlide = () => {
+    setActiveSlide(
+      (prev) =>
+        (prev - 1 + familyBlessingSlides.length) %
+        familyBlessingSlides.length
+    );
+  };
+
+  const nextSlide = () => {
+    setActiveSlide(
+      (prev) => (prev + 1) % familyBlessingSlides.length
+    );
+  };
+
+  return (
+    <section className="fb-hero">
+      <div className="fb-hero-pattern" />
+
+      <div className="fb-hero-inner">
+        <div className="fb-hero-content" key={activeSlide}>
+          <span className="fb-hero-eyebrow">
+            INTERNATIONAL PRAYER LINE – GOD'S FAMILY
+          </span>
+
+          <span className="fb-hero-label">
+            <SlideIcon size={18} />
+            {currentSlide.label}
+          </span>
+
+          <h1>{currentSlide.title}</h1>
+
+          <div className="fb-hero-divider">
+            <span />
+            <Heart size={21} />
+            <span />
+          </div>
+
+          <p>{currentSlide.description}</p>
+
+          <Link
+            to={currentSlide.link}
+            className="fb-hero-button"
+          >
+            {currentSlide.buttonText}
+            <ArrowUpRight size={18} />
+          </Link>
+        </div>
+      </div>
+
+      <div className="fb-hero-controls">
+        <button
+          type="button"
+          className="fb-hero-arrow"
+          onClick={previousSlide}
+          aria-label="Previous slide"
+        >
+          <ChevronLeft size={21} />
+        </button>
+
+        <div className="fb-hero-dots">
+          {familyBlessingSlides.map((slide, index) => (
+            <button
+              key={slide.title}
+              type="button"
+              className={`fb-hero-dot ${
+                activeSlide === index ? "active" : ""
+              }`}
+              onClick={() => setActiveSlide(index)}
+              aria-label={`Go to slide ${index + 1}`}
+              aria-current={activeSlide === index ? "true" : undefined}
+            />
+          ))}
+        </div>
+
+        <button
+          type="button"
+          className="fb-hero-arrow"
+          onClick={nextSlide}
+          aria-label="Next slide"
+        >
+          <ChevronRight size={21} />
+        </button>
+      </div>
+    </section>
+  );
+}
+
 
 function VideoGrid({ videos, label }) {
   return (
@@ -405,33 +571,7 @@ function FamilyBlessingsPrayer() {
 export default function FamilyBlessingsPage() {
   return (
     <main className="fb-page">
-      <section className="fb-hero">
-        <div className="fb-hero-pattern" />
-
-        <div className="fb-hero-content">
-          <span className="fb-hero-label">
-           FAMILY BLESSINGS
-          </span>
-
-          <div className="fb-hero-divider">
-            <span />
-            <HeartHandshake size={23} />
-            <span />
-          </div>
-
-          <h1>INTERNATIONAL PRAYER LINE – GOD’S FAMILY</h1>
-
-          <p className="fb-hero-tagline">
-            WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE PEOPLE AND
-            FAMILIES OF THE WORLD.
-          </p>
-
-          <div className="fb-hero-bottom">
-            <Heart size={20} />
-            <h2>God's Blessings for Every Family</h2>
-          </div>
-        </div>
-      </section>
+      <FamilyBlessingsHero />
 
       <section className="fb-intro-section">
         <div className="fb-intro-copy">

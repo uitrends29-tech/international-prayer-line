@@ -1581,3 +1581,267 @@
     flex-direction: column;
   }
 }
+
+/* ==========================================
+   DONATION HERO SLIDER
+========================================== */
+
+.don-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 350px;
+  padding: 55px 20px 75px;
+  overflow: hidden;
+  isolation: isolate;
+  color: #ffffff;
+  text-align: center;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(244, 115, 42, 0.22), transparent 35%),
+    radial-gradient(circle at 85% 80%, rgba(244, 115, 42, 0.16), transparent 32%),
+    linear-gradient(120deg, #030164, #010736);
+}
+
+.don-hero-pattern {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0.12;
+  background-image:
+    linear-gradient(rgba(255,255,255,.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.12) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.don-hero .don-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.don-hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 850px;
+  margin: 0 auto;
+  animation: donHeroEnter 0.45s ease both;
+}
+
+@keyframes donHeroEnter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.don-hero-kicker {
+  margin-bottom: 15px;
+  color: #ffd4bb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.don-hero-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 13px;
+  color: #ffffff;
+  background: #F4732A;
+  border-radius: 50%;
+  box-shadow: 0 7px 22px rgba(244, 115, 42, 0.3);
+}
+
+.don-hero-label {
+  margin-bottom: 10px;
+  color: #ffb98f;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.don-hero-content h1 {
+  max-width: 800px;
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(27px, 4vw, 43px);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.don-hero-divider {
+  width: 65px;
+  height: 3px;
+  margin: 19px auto;
+  border-radius: 5px;
+  background: #F4732A;
+}
+
+.don-hero-content > p {
+  max-width: 690px;
+  margin: 0;
+  color: rgba(255,255,255,.86);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.don-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 45px;
+  margin-top: 23px;
+  padding: 11px 22px;
+  color: #ffffff;
+  background: #F4732A;
+  border: 1px solid #F4732A;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background .25s ease, transform .25s ease;
+}
+
+.don-hero-button:hover {
+  color: #ffffff;
+  background: #D95B19;
+  border-color: #D95B19;
+  transform: translateY(-2px);
+}
+
+.don-hero-ministry {
+  margin-top: 19px;
+  color: rgba(255,255,255,.65);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.7px;
+}
+
+/* SLIDER CONTROLS */
+
+.don-hero-controls {
+  position: absolute;
+  right: max(25px, calc((100% - 1180px) / 2));
+  bottom: 22px;
+  z-index: 3;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.don-hero-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  color: #ffffff;
+  background: rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,.35);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all .25s ease;
+}
+
+.don-hero-arrow:hover {
+  color: #ffffff;
+  background: #F4732A;
+  border-color: #F4732A;
+}
+
+.don-hero-dots {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 7px;
+}
+
+.don-hero-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  background: rgba(255,255,255,.45);
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all .25s ease;
+}
+
+.don-hero-dot.active {
+  width: 23px;
+  background: #F4732A;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .don-hero {
+    min-height: 330px;
+    padding: 45px 20px 75px;
+  }
+
+  .don-hero-content h1 {
+    font-size: clamp(25px, 6vw, 34px);
+  }
+
+  .don-hero-content > p {
+    font-size: 14px;
+  }
+
+  .don-hero-controls {
+    right: 18px;
+    bottom: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .don-hero {
+    min-height: 320px;
+    padding: 38px 17px 75px;
+  }
+
+  .don-hero-kicker {
+    font-size: 10px;
+    letter-spacing: 1.2px;
+  }
+
+  .don-hero-content h1 {
+    font-size: 26px;
+  }
+
+  .don-hero-label {
+    font-size: 11px;
+  }
+
+  .don-hero-content > p {
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .don-hero-button {
+    min-height: 42px;
+    padding: 10px 17px;
+    font-size: 13px;
+  }
+
+  .don-hero-ministry {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+}

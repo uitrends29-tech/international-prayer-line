@@ -1,4 +1,7 @@
-import { useState } from "react";
+
+import { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
+
 import {
   BookOpen,
   Cross,
@@ -12,8 +15,13 @@ import {
   Compass,
   Gift,
   CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
+  ArrowUpRight,
 } from "lucide-react";
+
 import "../../styles/pages/anointing/AnointingPage.css";
+
 
 const contacts = [
   "+918754054789",
@@ -160,6 +168,137 @@ const reasons = [
   "To become faithful witnesses of Jesus Christ.",
 ];
 
+const anointingSlides = [
+  {
+    label: "BAPTISM OF THE HOLY SPIRIT",
+    title: "Receive the Promise of the Holy Spirit",
+    description:
+      "Discover the biblical teaching about the baptism of the Holy Spirit and His work in the lives of believers.",
+    buttonText: "Explore Baptism of the Holy Spirit",
+    link: "/anointing/baptism-of-the-holy-spirit",
+    icon: Flame,
+  },
+  {
+    label: "RECEIVE ANOINTING",
+    title: "Be Strengthened and Empowered by God",
+    description:
+      "Seek the presence, empowerment and strengthening of the Holy Spirit for faithful Christian living and service.",
+    buttonText: "Explore Receive Anointing",
+    link: "/anointing/receive-anointing",
+    icon: HandHeart,
+  },
+  {
+    label: "GIFTS OF THE HOLY SPIRIT",
+    title: "Discover and Use Your Spiritual Gifts",
+    description:
+      "Learn about the spiritual gifts given by the Holy Spirit for building up the Church and serving others.",
+    buttonText: "Explore Gifts of the Holy Spirit",
+    link: "/anointing/gifts-of-the-holy-spirit",
+    icon: Gift,
+  },
+  {
+    label: "GUIDANCE OF THE HOLY SPIRIT",
+    title: "Walk in the Guidance of the Holy Spirit",
+    description:
+      "Understand how the Holy Spirit teaches, guides, comforts and strengthens believers throughout their lives.",
+    buttonText: "Explore Guidance of the Holy Spirit",
+    link: "/anointing/guidance-of-the-holy-spirit",
+    icon: Compass,
+  },
+];
+
+function AnointingHero() {
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveSlide((prev) => (prev + 1) % anointingSlides.length);
+    }, 5500);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  const currentSlide = anointingSlides[activeSlide];
+  const SlideIcon = currentSlide.icon;
+
+  const previousSlide = () => {
+    setActiveSlide(
+      (prev) =>
+        (prev - 1 + anointingSlides.length) % anointingSlides.length
+    );
+  };
+
+  const nextSlide = () => {
+    setActiveSlide((prev) => (prev + 1) % anointingSlides.length);
+  };
+
+  return (
+    <section className="anoint-hero">
+      <div className="anoint-hero-decoration anoint-decoration-one" />
+      <div className="anoint-hero-decoration anoint-decoration-two" />
+
+      <div className="anoint-hero-inner">
+        <div className="anoint-hero-content" key={activeSlide}>
+          <span className="anoint-ministry-name">
+            INTERNATIONAL PRAYER LINE – GOD’S FAMILY
+          </span>
+
+          <span className="anoint-slide-category">
+            <SlideIcon size={18} />
+            {currentSlide.label}
+          </span>
+
+          <h1>{currentSlide.title}</h1>
+
+          <div className="anoint-hero-line" />
+
+          <p>{currentSlide.description}</p>
+
+          <Link to={currentSlide.link} className="anoint-hero-button">
+            {currentSlide.buttonText}
+            <ArrowUpRight size={17} />
+          </Link>
+        </div>
+      </div>
+
+      <div className="anoint-hero-controls">
+        <button
+          type="button"
+          className="anoint-hero-arrow"
+          onClick={previousSlide}
+          aria-label="Previous slide"
+        >
+          <ChevronLeft size={21} />
+        </button>
+
+        <div className="anoint-hero-dots">
+          {anointingSlides.map((slide, index) => (
+            <button
+              key={slide.title}
+              type="button"
+              className={`anoint-hero-dot ${
+                activeSlide === index ? "active" : ""
+              }`}
+              onClick={() => setActiveSlide(index)}
+              aria-label={`Go to slide ${index + 1}`}
+              aria-current={activeSlide === index ? "true" : undefined}
+            />
+          ))}
+        </div>
+
+        <button
+          type="button"
+          className="anoint-hero-arrow"
+          onClick={nextSlide}
+          aria-label="Next slide"
+        >
+          <ChevronRight size={21} />
+        </button>
+      </div>
+    </section>
+  );
+}
+
 function VideoGrid({ videos }) {
   return (
     <div className="anoint-video-grid">
@@ -281,7 +420,7 @@ function PrayerContactSection() {
 export default function AnointingPage() {
   return (
     <main className="anoint-page">
-      <section className="anoint-hero">
+      {/* <section className="anoint-hero">
         <div className="anoint-hero-decoration anoint-decoration-one" />
         <div className="anoint-hero-decoration anoint-decoration-two" />
 
@@ -298,8 +437,8 @@ export default function AnointingPage() {
             lives of God's people.
           </p>
         </div>
-      </section>
-
+      </section> */}
+<AnointingHero />
       <section className="anoint-section anoint-introduction">
         <div className="anoint-intro-icon">
           <Cross />

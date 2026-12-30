@@ -1317,3 +1317,288 @@
     padding: 11px 16px;
   }
 }
+
+/* ==========================================
+   PRAYER TOWER HERO - ABOUT PAGE STYLE
+========================================== */
+
+.pt-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 430px;
+  padding: 55px 0;
+  overflow: hidden;
+  background: linear-gradient(115deg, #030164, #11105d);
+  color: #fff;
+  text-align: left;
+}
+
+.pt-hero-decoration {
+  position: absolute;
+  width: 310px;
+  height: 310px;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.pt-hero-decoration-one {
+  top: -205px;
+  left: -95px;
+}
+
+.pt-hero-decoration-two {
+  right: -130px;
+  bottom: -235px;
+  width: 390px;
+  height: 390px;
+}
+
+/* LEFT CONTENT */
+.pt-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: min(1180px, calc(100% - 100px));
+  min-height: 320px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: left;
+}
+
+.pt-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 16px;
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 30px;
+  color: #ffe0ca;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.pt-hero h1 {
+  max-width: 780px;
+  margin: 19px 0 13px;
+  color: #fff;
+  font-size: clamp(30px, 4vw, 45px);
+  font-weight: 850;
+  line-height: 1.2;
+}
+
+.pt-hero-line {
+  width: 65px;
+  height: 4px;
+  margin: 0 0 17px;
+  border-radius: 5px;
+  background: var(--primary-color);
+}
+
+.pt-hero-inner > p {
+  max-width: 720px;
+  margin: 0 0 24px;
+  color: #f1efff;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* CTA */
+.pt-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 20px;
+  border: 1px solid var(--primary-color);
+  border-radius: 7px;
+  background: var(--primary-color);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: .25s ease;
+}
+
+.pt-hero-button:hover {
+  border-color: var(--primary-dark);
+  background: var(--primary-dark);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* RIGHT SIDE SLIDER ARROWS */
+.pt-hero-controls {
+  position: absolute;
+  top: 50%;
+  right: max(30px, calc((100% - 1180px) / 2));
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  transform: translateY(-50%);
+}
+
+.pt-hero-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 43px;
+  height: 43px;
+  padding: 0;
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 50%;
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.pt-hero-arrow:hover {
+  border-color: var(--primary-color);
+  background: var(--primary-color);
+}
+
+/* SLIDER DOTS */
+.pt-hero-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+
+.pt-hero-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: rgba(255,255,255,.4);
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.pt-hero-dot.active {
+  width: 23px;
+  background: var(--primary-color);
+}
+
+/* TABLET */
+@media (max-width: 800px) {
+  .pt-hero {
+    min-height: 390px;
+  }
+
+  .pt-hero-inner {
+    width: calc(100% - 100px);
+    min-height: 300px;
+  }
+
+  .pt-hero h1 {
+    font-size: 32px;
+  }
+
+  .pt-hero-controls {
+    right: 18px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 540px) {
+  .pt-hero {
+    min-height: 390px;
+    padding: 35px 0 65px;
+  }
+
+  .pt-hero-inner {
+    width: calc(100% - 40px);
+    min-height: 290px;
+  }
+
+  .pt-hero-label {
+    padding: 7px 11px;
+    font-size: 9px;
+  }
+
+  .pt-hero h1 {
+    font-size: 27px;
+  }
+
+  .pt-hero-inner > p {
+    font-size: 13px;
+  }
+
+  .pt-hero-controls {
+    top: auto;
+    right: 20px;
+    bottom: 15px;
+    flex-direction: row;
+    transform: none;
+  }
+
+  .pt-hero-arrow {
+    width: 36px;
+    height: 36px;
+  }
+}
+
+.pt-hero-controls {
+  position: absolute;
+  right: 35px;
+  bottom: 25px;
+  top: auto;
+  z-index: 5;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  transform: none;
+}
+
+.pt-hero-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: 1px solid rgba(255,255,255,.45);
+  border-radius: 50%;
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.pt-hero-arrow:hover {
+  border-color: var(--primary-color);
+  background: var(--primary-color);
+}
+
+.pt-hero-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+@media (max-width: 540px) {
+  .pt-hero-controls {
+    right: 18px;
+    bottom: 15px;
+  }
+
+  .pt-hero-arrow {
+    width: 34px;
+    height: 34px;
+  }
+}

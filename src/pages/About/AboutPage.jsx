@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import {
   HeartHandshake,
   Cross,
@@ -11,8 +11,12 @@ import {
   Phone,
   Quote,
   Mail,
-  ArrowUpRight,
   UserRound,
+   ChevronLeft,
+  ChevronRight,
+  ArrowUpRight,
+  Target,
+  Compass,
 } from "lucide-react";
 
 import pastorPhoto from "../../assets/images/founder/pastor-pr-pani.png";
@@ -33,7 +37,66 @@ const secondVideos = [
   "1xCYrGa3XGs",
   "MT31HLkQ2Kw",
 ];
+/* ==========================================
+   ABOUT US HERO SLIDES
+========================================== */
 
+const aboutHeroSlides = [
+  {
+    eyebrow: "EVANGELISM AND SOUL WINNING",
+    title: "SHARING THE GOSPEL, WINNING SOULS",
+    description:
+      "Proclaiming the Good News of Jesus Christ, sharing God's everlasting love and encouraging people to receive the message of salvation.",
+    buttonText: "Explore Evangelism",
+    link: "/about/evangelism-and-soul-winning",
+    icon: Cross,
+  },
+  {
+    eyebrow: "MISSION AND VISION",
+    title: "A VISION TO REACH PEOPLE AND FAMILIES",
+    description:
+      "Serving people throughout the world through prayer, faith, compassion and the love of our Lord Jesus Christ.",
+    buttonText: "Discover Our Vision",
+    link: "/about/mission-and-vision",
+    icon: Globe2,
+  },
+  {
+    eyebrow: "MISSION STATEMENT",
+    title: "SHARING GOD'S LOVE THROUGH SERVICE",
+    description:
+      "Our mission is to proclaim the Gospel, pray for individuals and families, encourage the suffering and serve others with Christ-like love.",
+    buttonText: "Read Our Mission",
+    link: "/about/mission-statement",
+    icon: HeartHandshake,
+  },
+  {
+    eyebrow: "MISSION FAITH AND BELIEF",
+    title: "ROOTED IN THE WORD OF GOD",
+    description:
+      "Our faith and beliefs are founded upon the Holy Bible and the teachings of our Lord and Saviour Jesus Christ.",
+    buttonText: "Explore Our Beliefs",
+    link: "/about/mission-faith-and-belief",
+    icon: BookOpen,
+  },
+  {
+    eyebrow: "OUR GOAL",
+    title: "REACHING HEARTS, STRENGTHENING FAMILIES",
+    description:
+      "Encouraging people to grow in faith, experience God's love and become faithful witnesses of Jesus Christ.",
+    buttonText: "Discover Our Goals",
+    link: "/about/our-goal",
+    icon: Target,
+  },
+  {
+    eyebrow: "CONTACT US",
+    title: "WE ARE HERE TO PRAY WITH YOU",
+    description:
+      "Connect with INTERNATIONAL PRAYER LINE – GOD'S FAMILY for prayer, spiritual encouragement and support.",
+    buttonText: "Get in Touch",
+    link: "/about/contact-us",
+    icon: MessageCircle,
+  },
+];
 const oldTestamentVerses = [
   {
     reference: "Genesis 12:3",
@@ -137,7 +200,93 @@ const phoneNumbers = [
   "+918124013328",
   "+918754685724",
 ];
+function AboutHero() {
+  const [activeSlide, setActiveSlide] = useState(0);
 
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setActiveSlide((current) => (current + 1) % aboutHeroSlides.length);
+    }, 5500);
+
+    return () => clearInterval(timer);
+  }, []);
+
+  const nextSlide = () => {
+    setActiveSlide((current) => (current + 1) % aboutHeroSlides.length);
+  };
+
+  const previousSlide = () => {
+    setActiveSlide(
+      (current) =>
+        (current - 1 + aboutHeroSlides.length) % aboutHeroSlides.length
+    );
+  };
+
+  const slide = aboutHeroSlides[activeSlide];
+  const SlideIcon = slide.icon;
+
+  return (
+    <section className="about-hero">
+      <div className="about-hero-image" aria-hidden="true" />
+      <div className="about-hero-overlay" />
+
+      <div className="container about-hero-content">
+        <div className="about-hero-text" key={activeSlide}>
+          <span className="about-hero-label">
+            <SlideIcon size={18} />
+            {slide.eyebrow}
+          </span>
+
+          <h1>{slide.title}</h1>
+
+          <p>{slide.description}</p>
+
+          <a href={slide.link} className="about-hero-button">
+            {slide.buttonText}
+            <ArrowUpRight size={19} />
+          </a>
+
+          <div className="about-hero-brand">
+            INTERNATIONAL PRAYER LINE – GOD’S FAMILY
+          </div>
+        </div>
+      </div>
+
+      <div className="about-hero-controls">
+        <button
+          type="button"
+          onClick={previousSlide}
+          aria-label="Previous slide"
+          className="about-hero-arrow"
+        >
+          <ChevronLeft size={22} />
+        </button>
+
+        <div className="about-hero-dots">
+          {aboutHeroSlides.map((item, index) => (
+            <button
+              key={item.eyebrow}
+              type="button"
+              onClick={() => setActiveSlide(index)}
+              className={activeSlide === index ? "active" : ""}
+              aria-label={`Go to slide ${index + 1}`}
+              aria-current={activeSlide === index ? "true" : undefined}
+            />
+          ))}
+        </div>
+
+        <button
+          type="button"
+          onClick={nextSlide}
+          aria-label="Next slide"
+          className="about-hero-arrow"
+        >
+          <ChevronRight size={22} />
+        </button>
+      </div>
+    </section>
+  );
+} 
 function SectionHeading({ eyebrow, title, description }) {
   return (
     <div className="about-section-heading">
@@ -419,24 +568,7 @@ function AboutPage() {
     <main className="about-page">
 
       {/* HERO */}
-      <section className="about-hero">
-        <div className="about-hero-image" aria-hidden="true" />
-        <div className="about-hero-overlay" />
-
-        <div className="container about-hero-content">
-          <span className="about-hero-label">
-            <HeartHandshake size={17} />
-            ABOUT US
-          </span>
-
-          <h1>ABOUT US</h1>
-
-          <p>
-            Sharing the Love of Jesus Christ, Proclaiming the Gospel,
-            Winning Souls and Serving People Through Prayer, Faith and Compassion.
-          </p>
-        </div>
-      </section>
+      <AboutHero />
 
       <div className="container about-page-container">
 

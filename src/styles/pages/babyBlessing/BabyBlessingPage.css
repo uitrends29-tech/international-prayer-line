@@ -76,7 +76,6 @@
   gap: 10px;
   padding: 9px 17px;
   color: var(--navy-color, #030164);
-  background: rgba(255, 255, 255, 0.88);
   border: 1px solid rgba(244, 115, 42, 0.22);
   border-radius: 30px;
   font-size: 12px;
@@ -945,5 +944,278 @@
   .bb-feature-copy p,
   .bb-desire p {
     text-align: left;
+  }
+}
+
+/* ==========================================
+   BABY BLESSING HERO SLIDER
+   Orange + Navy + White Theme
+========================================== */
+
+.bb-hero {
+  position: relative;
+  width: 100%;
+  min-height: 340px;
+  padding: 55px 0 65px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(244, 115, 42, 0.13), transparent 30%),
+    linear-gradient(115deg, #030164 0%, #010736 100%);
+  color: #ffffff;
+}
+
+.bb-hero-inner {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.bb-hero-content {
+  max-width: 760px;
+  animation: bbHeroFade 0.45s ease;
+}
+
+@keyframes bbHeroFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.bb-kicker {
+  display: block;
+  margin-bottom: 16px;
+  color: #ffd1b5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.bb-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  color: #ffb17f;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.bb-hero-label svg {
+  color: #f4732a;
+}
+
+.bb-hero-content h1 {
+  max-width: 720px;
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.bb-hero-rule {
+  width: 65px;
+  height: 4px;
+  margin: 20px 0;
+  border-radius: 10px;
+  background: #f4732a;
+}
+
+.bb-hero-content p {
+  max-width: 680px;
+  margin: 0 0 25px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.bb-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 12px 22px;
+  border: 1px solid #f4732a;
+  border-radius: 5px;
+  background: #f4732a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.25s ease, border-color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.bb-hero-button:hover {
+  background: #d95b19;
+  border-color: #d95b19;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.bb-hero-decoration {
+  position: absolute;
+  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+}
+
+.bb-hero-decoration-one {
+  width: 360px;
+  height: 360px;
+  top: -190px;
+  right: 8%;
+}
+
+.bb-hero-decoration-two {
+  width: 230px;
+  height: 230px;
+  right: 22%;
+  bottom: -160px;
+  border-color: rgba(244, 115, 42, 0.2);
+}
+
+/* Slider controls - bottom right, horizontal */
+
+.bb-hero-controls {
+  position: absolute;
+  right: max(30px, calc((100% - 1180px) / 2));
+  bottom: 22px;
+  z-index: 5;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.bb-hero-arrow {
+  width: 35px;
+  height: 35px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.bb-hero-arrow:hover {
+  background: #f4732a;
+  border-color: #f4732a;
+}
+
+.bb-hero-dots {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 7px;
+}
+
+.bb-hero-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: none;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.bb-hero-dot.active {
+  width: 23px;
+  background: #f4732a;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+  .bb-hero {
+    min-height: 330px;
+    padding: 45px 0 75px;
+  }
+
+  .bb-hero-inner {
+    width: calc(100% - 36px);
+  }
+
+  .bb-hero-content {
+    max-width: 100%;
+  }
+
+  .bb-hero-content h1 {
+    font-size: clamp(28px, 6vw, 38px);
+  }
+
+  .bb-hero-content p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .bb-hero-controls {
+    right: 18px;
+    bottom: 15px;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bb-hero {
+    min-height: 350px;
+    padding: 38px 0 78px;
+  }
+
+  .bb-kicker {
+    font-size: 10px;
+    letter-spacing: 1.3px;
+  }
+
+  .bb-hero-label {
+    font-size: 11px;
+  }
+
+  .bb-hero-content h1 {
+    font-size: 29px;
+  }
+
+  .bb-hero-content p {
+    font-size: 13px;
+  }
+
+  .bb-hero-button {
+    min-height: 42px;
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+
+  .bb-hero-arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .bb-hero-dot {
+    width: 7px;
+    height: 7px;
+  }
+
+  .bb-hero-dot.active {
+    width: 19px;
   }
 }

@@ -1291,3 +1291,268 @@
     transform: none;
   }
 }
+
+/* ==========================================
+   ABOUT US HERO SLIDER
+========================================== */
+
+.about-hero {
+  position: relative;
+  width: 100%;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  background: #010736;
+  color: #ffffff;
+}
+
+.about-hero-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image: url("/images/about-hero.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.about-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(1, 7, 54, 0.94) 0%,
+    rgba(1, 7, 54, 0.83) 48%,
+    rgba(1, 7, 54, 0.38) 100%
+  );
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding-top: 55px;
+  padding-bottom: 75px;
+}
+
+.about-hero-text {
+  max-width: 760px;
+  animation: aboutHeroFade 0.65s ease both;
+}
+
+@keyframes aboutHeroFade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 15px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 5px;
+  background: rgba(244, 115, 42, 0.16);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.about-hero-label svg {
+  color: #ff9a62;
+}
+
+.about-hero h1 {
+  max-width: 750px;
+  margin: 0 0 18px;
+  color: #ffffff;
+  font-size: clamp(30px, 4.2vw, 49px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: 0.3px;
+}
+
+.about-hero-content p {
+  max-width: 680px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.about-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 46px;
+  padding: 0 21px;
+  margin-top: 25px;
+  border: 1px solid var(--primary-color, #F4732A);
+  border-radius: 5px;
+  background: var(--primary-color, #F4732A);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.about-hero-button:hover {
+  background: var(--primary-dark, #D95B19);
+  transform: translateY(-2px);
+}
+
+.about-hero-brand {
+  margin-top: 24px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.8px;
+}
+
+/* SLIDER CONTROLS */
+
+.about-hero-controls {
+  position: absolute;
+  z-index: 3;
+  right: max(30px, calc((100% - 1180px) / 2));
+  bottom: 24px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.about-hero-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 37px;
+  height: 37px;
+  padding: 0;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.about-hero-arrow:hover {
+  border-color: var(--primary-color, #F4732A);
+  background: var(--primary-color, #F4732A);
+}
+
+.about-hero-dots {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.about-hero-dots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.about-hero-dots button.active {
+  width: 25px;
+  background: var(--primary-color, #F4732A);
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+  .about-hero {
+    min-height: 390px;
+  }
+
+  .about-hero-content {
+    padding-top: 45px;
+    padding-bottom: 85px;
+  }
+
+  .about-hero h1 {
+    font-size: clamp(27px, 5.5vw, 38px);
+  }
+
+  .about-hero-content p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .about-hero-controls {
+    right: 20px;
+    bottom: 20px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+  .about-hero {
+    min-height: 370px;
+  }
+
+  .about-hero-content {
+    padding-top: 35px;
+    padding-bottom: 85px;
+  }
+
+  .about-hero-label {
+    gap: 7px;
+    padding: 8px 10px;
+    margin-bottom: 16px;
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .about-hero h1 {
+    font-size: 27px;
+    line-height: 1.2;
+  }
+
+  .about-hero-content p {
+    font-size: 13px;
+  }
+
+  .about-hero-button {
+    min-height: 42px;
+    padding: 0 15px;
+    margin-top: 20px;
+    font-size: 13px;
+  }
+
+  .about-hero-brand {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .about-hero-controls {
+    right: 15px;
+    bottom: 17px;
+    gap: 9px;
+  }
+
+  .about-hero-arrow {
+    width: 33px;
+    height: 33px;
+  }
+}

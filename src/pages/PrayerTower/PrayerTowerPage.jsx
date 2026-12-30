@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState , useEffect} from "react";
 import { Link } from "react-router-dom";
 import {
   HeartHandshake,
@@ -18,6 +18,8 @@ import {
   Heart,
   CheckCircle2,
   UserRound,
+   ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
 
 import "../../styles/pages/prayerTower/PrayerTowerPage.css";
@@ -191,6 +193,170 @@ const testimonies = [
     path: "/founder/founders-wife-testimony",
   },
 ];
+
+
+/* ==========================================
+   PRAYER TOWER HERO SLIDES
+========================================== */
+
+const prayerTowerSlides = [
+  {
+    eyebrow: "ONLINE PRAYER TOWER",
+    title: "A HOUSE OF PRAYER FOR ALL PEOPLE",
+    description:
+      "Bring your burdens, needs and concerns before Almighty God. Connect with INTERNATIONAL PRAYER LINE – GOD'S FAMILY for prayer and spiritual encouragement.",
+    buttonText: "Visit Online Prayer Tower",
+    link: "/prayer-tower/online-prayer-tower",
+    icon: HeartHandshake,
+  },
+  {
+    eyebrow: "PRAYER AND COUNSELING",
+    title: "YOU ARE NOT ALONE IN YOUR STRUGGLES",
+    description:
+      "Receive prayer, biblical encouragement and spiritual guidance as you walk through difficult circumstances and seek God's wisdom.",
+    buttonText: "Prayer and Counseling",
+    link: "/prayer-tower/prayer-and-counseling",
+    icon: HandHeart,
+  },
+  {
+    eyebrow: "ONLINE PRAYER MEETINGS",
+    title: "UNITED TOGETHER IN FAITH AND PRAYER",
+    description:
+      "Come together with fellow believers through online prayer meetings to worship God, study His Word and pray for individuals and families.",
+    buttonText: "Explore Prayer Meetings",
+    link: "/prayer-tower/online-prayer-meetings",
+    icon: Users,
+  },
+  {
+    eyebrow: "FORGIVENESS OF SINS",
+    title: "FIND FORGIVENESS THROUGH JESUS CHRIST",
+    description:
+      "Discover the biblical message of repentance, God's mercy and the forgiveness available through our Lord and Saviour Jesus Christ.",
+    buttonText: "Discover God's Forgiveness",
+    link: "/prayer-tower/forgiveness-of-sins",
+    icon: Heart,
+  },
+  {
+    eyebrow: "SALVATION",
+    title: "RECEIVE THE GIFT OF ETERNAL LIFE",
+    description:
+      "Learn about the Good News of salvation through Jesus Christ and the invitation to believe in Him and follow His way.",
+    buttonText: "Learn About Salvation",
+    link: "/prayer-tower/salvation",
+    icon: Cross,
+  },
+  {
+    eyebrow: "FOR SPIRITUAL GROWTH",
+    title: "GROW STRONGER IN YOUR WALK WITH GOD",
+    description:
+      "Build your spiritual life through Bible reading, prayer, faith, fellowship and obedience to the Word of God.",
+    buttonText: "Explore Spiritual Growth",
+    link: "/prayer-tower/for-spiritual-growth",
+    icon: BookOpen,
+  },
+  {
+    eyebrow: "FAITH TILL END",
+    title: "REMAIN FAITHFUL UNTIL THE END",
+    description:
+      "Be encouraged to remain steadfast in faith, trust God's promises and continue following Jesus Christ through every season of life.",
+    buttonText: "Strengthen Your Faith",
+    link: "/prayer-tower/faith-till-end",
+    icon: ShieldCheck,
+  },
+];
+
+
+function PrayerTowerHero() {
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveSlide((prev) => (prev + 1) % prayerTowerSlides.length);
+    }, 5500);
+
+    return () => clearInterval(interval);
+  }, []);
+
+  const currentSlide = prayerTowerSlides[activeSlide];
+  const SlideIcon = currentSlide.icon;
+
+  const previousSlide = () => {
+    setActiveSlide(
+      (prev) =>
+        (prev - 1 + prayerTowerSlides.length) % prayerTowerSlides.length
+    );
+  };
+
+  const nextSlide = () => {
+    setActiveSlide((prev) => (prev + 1) % prayerTowerSlides.length);
+  };
+
+  return (
+    <section className="pt-hero">
+      <div className="pt-hero-decoration pt-hero-decoration-one" />
+      <div className="pt-hero-decoration pt-hero-decoration-two" />
+
+      {/* LEFT SIDE CONTENT */}
+      <div className="pt-hero-inner">
+        <div className="pt-hero-content" key={activeSlide}>
+          <span className="pt-hero-label">
+            <SlideIcon size={16} />
+            INTERNATIONAL PRAYER LINE – GOD'S FAMILY
+          </span>
+
+          <h1>{currentSlide.title}</h1>
+
+          <div className="pt-hero-line" />
+
+          <p>{currentSlide.description}</p>
+
+          <Link to={currentSlide.link} className="pt-hero-button">
+            {currentSlide.buttonText}
+            <ArrowUpRight size={17} />
+          </Link>
+        </div>
+      </div>
+
+      {/* RIGHT SIDE SLIDER CONTROLS */}
+      <div className="pt-hero-controls">
+        <button
+          type="button"
+          className="pt-hero-arrow"
+          onClick={previousSlide}
+          aria-label="Previous slide"
+        >
+          <ChevronLeft size={22} />
+        </button>
+
+        <div className="pt-hero-dots">
+          {prayerTowerSlides.map((slide, index) => (
+            <button
+              key={slide.title}
+              type="button"
+              className={`pt-hero-dot ${
+                activeSlide === index ? "active" : ""
+              }`}
+              onClick={() => setActiveSlide(index)}
+              aria-label={`Go to slide ${index + 1}`}
+              aria-current={activeSlide === index ? "true" : undefined}
+            />
+          ))}
+        </div>
+
+        <button
+          type="button"
+          className="pt-hero-arrow"
+          onClick={nextSlide}
+          aria-label="Next slide"
+        >
+          <ChevronRight size={22} />
+        </button>
+      </div>
+    </section>
+  );
+}
+
+
 
 function VideoGallery({ group }) {
   return (
@@ -441,31 +607,7 @@ export default function PrayerTowerPage() {
   return (
     <main className="pt-page">
       {/* HERO */}
-      <section className="pt-hero">
-        <div className="pt-hero-decoration pt-hero-decoration-one" />
-        <div className="pt-hero-decoration pt-hero-decoration-two" />
-
-        <div className="container pt-hero-inner">
-          <span className="pt-hero-label">
-            <Church size={17} />
-            INTERNATIONAL PRAYER LINE – GOD’S FAMILY
-          </span>
-
-          <h1>PRAYER TOWER MINISTRY</h1>
-
-          <div className="pt-hero-line" />
-
-          <p>
-            A House of Prayer for All People – Bringing Hearts and Families
-            Before the Throne of Grace.
-          </p>
-
-          <Link to="/prayer-request" className="pt-hero-button">
-            <HeartHandshake size={18} />
-            Share Your Prayer Request
-          </Link>
-        </div>
-      </section>
+      <PrayerTowerHero />
 
       <div className="container pt-main-container">
         {/* INTRODUCTION */}
