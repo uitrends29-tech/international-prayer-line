@@ -1,0 +1,867 @@
+
+/* =========================================
+   CHILDREN BLESSING PAGE
+   Orange • Navy • White
+========================================= */
+
+.cb-page {
+  color: var(--text-color, #010736);
+  background: #fff;
+  overflow: hidden;
+}
+
+.cb-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* =========================================
+   HERO BANNER
+========================================= */
+
+.cb-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 82px 0 76px;
+  background:
+    radial-gradient(circle at 85% 20%, rgba(244, 115, 42, 0.19), transparent 23%),
+    radial-gradient(circle at 8% 95%, rgba(3, 1, 100, 0.08), transparent 30%),
+    linear-gradient(120deg, #fff5ef 0%, #fff 52%, #fff0e7 100%);
+  border-bottom: 1px solid #f1dfd5;
+}
+
+.cb-hero::before,
+.cb-hero::after {
+  position: absolute;
+  z-index: -1;
+  content: "";
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.cb-hero::before {
+  width: 330px;
+  height: 330px;
+  top: -180px;
+  right: 5%;
+  box-shadow:
+    0 0 0 25px rgba(244, 115, 42, 0.035),
+    0 0 0 55px rgba(244, 115, 42, 0.025);
+}
+
+.cb-hero::after {
+  width: 180px;
+  height: 180px;
+  bottom: -120px;
+  left: 12%;
+  box-shadow: 0 0 0 25px rgba(3, 1, 100, 0.025);
+}
+
+.cb-hero .cb-container {
+  position: relative;
+}
+
+.cb-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 9px 16px;
+  color: var(--primary-dark, #d95b19);
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(244, 115, 42, 0.25);
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+  box-shadow: 0 5px 18px rgba(3, 1, 100, 0.04);
+}
+
+.cb-hero-label::before {
+  width: 8px;
+  height: 8px;
+  content: "";
+  background: var(--primary-color, #f4732a);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(244, 115, 42, 0.13);
+}
+
+.cb-hero h1 {
+  max-width: 950px;
+  margin: 0;
+  color: var(--navy-color, #030164);
+  font-size: clamp(30px, 4.2vw, 47px);
+  line-height: 1.25;
+  font-weight: 850;
+  letter-spacing: -0.7px;
+}
+
+.cb-hero-line {
+  position: relative;
+  width: 105px;
+  height: 5px;
+  margin-top: 27px;
+  background: var(--primary-color, #f4732a);
+  border-radius: 10px;
+}
+
+.cb-hero-line::after {
+  position: absolute;
+  top: 0;
+  left: 115px;
+  width: 28px;
+  height: 5px;
+  content: "";
+  background: var(--navy-color, #030164);
+  border-radius: 10px;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.cb-intro-section {
+  position: relative;
+  padding-top: 58px;
+  padding-bottom: 35px;
+}
+
+.cb-intro-section::before {
+  position: absolute;
+  top: 60px;
+  left: -18px;
+  width: 5px;
+  height: 75px;
+  content: "";
+  background: linear-gradient(
+    to bottom,
+    var(--primary-color, #f4732a),
+    transparent
+  );
+  border-radius: 10px;
+}
+
+.cb-intro-section p {
+  margin: 0 0 18px;
+  color: var(--text-secondary, #555b75);
+  font-size: 16px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.cb-intro-section p:first-child {
+  color: var(--dark-navy, #010736);
+  font-size: 17px;
+  font-weight: 500;
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.cb-section-heading {
+  position: relative;
+  margin-bottom: 34px;
+  text-align: center;
+}
+
+.cb-section-heading > span {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 7px 15px;
+  color: var(--primary-dark, #d95b19);
+  background: var(--primary-light, #fff0e7);
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.cb-section-heading h2 {
+  position: relative;
+  margin: 0;
+  color: var(--navy-color, #030164);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.35;
+  font-weight: 800;
+}
+
+.cb-section-heading h2::after {
+  display: block;
+  width: 65px;
+  height: 4px;
+  margin: 15px auto 0;
+  content: "";
+  background: var(--primary-color, #f4732a);
+  border-radius: 10px;
+}
+
+/* =========================================
+   SPECIAL PRAYER CARDS
+========================================= */
+
+.cb-prayer-section {
+  position: relative;
+  padding: 55px 0 60px;
+  background:
+    radial-gradient(circle at 0 50%, rgba(244, 115, 42, 0.06), transparent 25%),
+    var(--light-background, #f8f9fc);
+}
+
+.cb-prayer-section::before,
+.cb-prayer-section::after {
+  position: absolute;
+  width: 85px;
+  height: 85px;
+  content: "";
+  border: 1px solid rgba(244, 115, 42, 0.13);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.cb-prayer-section::before {
+  top: 35px;
+  right: -35px;
+}
+
+.cb-prayer-section::after {
+  bottom: 35px;
+  left: -35px;
+}
+
+.cb-prayer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.cb-prayer-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  overflow: hidden;
+  padding: 24px;
+  background: #fff;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(3, 1, 100, 0.035);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.cb-prayer-card::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  content: "";
+  background: var(--primary-color, #f4732a);
+  transform: scaleY(0.3);
+  transform-origin: top;
+  transition: transform 0.3s ease;
+}
+
+.cb-prayer-card::after {
+  position: absolute;
+  right: -32px;
+  bottom: -40px;
+  width: 100px;
+  height: 100px;
+  content: "";
+  background: rgba(244, 115, 42, 0.045);
+  border-radius: 50%;
+}
+
+.cb-prayer-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(244, 115, 42, 0.4);
+  box-shadow: 0 12px 28px rgba(3, 1, 100, 0.09);
+}
+
+.cb-prayer-card:hover::before {
+  transform: scaleY(1);
+}
+
+.cb-prayer-icon {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 0 0 52px;
+  width: 52px;
+  height: 52px;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-dark, #d95b19);
+  background: linear-gradient(145deg, #fff0e7, #ffe1ce);
+  border: 1px solid rgba(244, 115, 42, 0.16);
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+
+.cb-prayer-card:hover .cb-prayer-icon {
+  transform: rotate(-6deg) scale(1.06);
+}
+
+.cb-prayer-content {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+.cb-prayer-index {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--primary-dark, #d95b19);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.cb-prayer-content h3 {
+  margin: 0 0 9px;
+  color: var(--navy-color, #030164);
+  font-size: 17px;
+  line-height: 1.4;
+  font-weight: 800;
+}
+
+.cb-prayer-content p {
+  margin: 0;
+  color: var(--text-secondary, #555b75);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   VIDEO SECTIONS
+========================================= */
+
+.cb-video-section {
+  position: relative;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
+.cb-video-section + .cb-video-section {
+  border-top: 1px dashed rgba(3, 1, 100, 0.14);
+}
+
+.cb-video-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.cb-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  padding: 17px;
+  background: linear-gradient(145deg, #fff5ef, #f8f9fc);
+  border: 1px solid rgba(244, 115, 42, 0.18);
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(3, 1, 100, 0.07);
+}
+
+.cb-video-card {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #080808;
+  border: 3px solid #fff;
+  border-radius: 11px;
+  box-shadow: 0 4px 12px rgba(3, 1, 100, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cb-video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 20px rgba(3, 1, 100, 0.17);
+}
+
+.cb-video-card iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.cb-video-copy {
+  position: relative;
+  padding: 26px 28px;
+  background: linear-gradient(135deg, #fff5ef, #fff);
+  border: 1px solid rgba(244, 115, 42, 0.17);
+  border-radius: 14px;
+}
+
+.cb-video-copy::before {
+  position: absolute;
+  top: 22px;
+  left: 0;
+  width: 4px;
+  height: 42px;
+  content: "";
+  background: var(--primary-color, #f4732a);
+  border-radius: 0 5px 5px 0;
+}
+
+.cb-video-copy p {
+  margin: 0 0 17px;
+  color: var(--text-secondary, #555b75);
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.cb-video-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.cb-video-copy strong {
+  color: var(--navy-color, #030164);
+  font-weight: 750;
+}
+
+/* =========================================
+   EMERGENCY CONTACT SECTION
+========================================= */
+
+.cb-contact-section {
+  position: relative;
+  overflow: hidden;
+  margin-top: 22px;
+  padding: 48px 20px;
+  background:
+    radial-gradient(circle at 95% 0%, rgba(244, 115, 42, 0.15), transparent 25%),
+    linear-gradient(135deg, #fff5ef, #fff 75%);
+  border-top: 1px solid rgba(244, 115, 42, 0.15);
+  border-bottom: 1px solid rgba(244, 115, 42, 0.15);
+}
+
+.cb-contact-section::before {
+  position: absolute;
+  bottom: -100px;
+  left: -60px;
+  width: 220px;
+  height: 220px;
+  content: "";
+  border: 1px solid rgba(3, 1, 100, 0.07);
+  border-radius: 50%;
+  box-shadow: 0 0 0 22px rgba(3, 1, 100, 0.025);
+}
+
+.cb-contact-inner {
+  position: relative;
+  width: min(900px, 100%);
+  margin: 0 auto;
+}
+
+.cb-contact-headings {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.cb-contact-headings h3 {
+  margin: 0 0 9px;
+  color: var(--navy-color, #030164);
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 800;
+}
+
+.cb-contact-headings strong {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 18px;
+  color: var(--primary-dark, #d95b19);
+  background: #fff;
+  border: 1px solid rgba(244, 115, 42, 0.22);
+  border-radius: 30px;
+  font-size: 14px;
+}
+
+.cb-contact-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.cb-contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 17px;
+  background: #fff;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(3, 1, 100, 0.045);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.cb-contact-item:hover {
+  transform: translateY(-3px);
+  border-color: rgba(244, 115, 42, 0.5);
+}
+
+.cb-contact-item > span {
+  color: var(--dark-navy, #010736);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.cb-contact-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.cb-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 12px;
+  color: var(--navy-color, #030164);
+  background: #f8f9fc;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.cb-contact-actions a:hover {
+  color: #fff;
+  background: var(--primary-color, #f4732a);
+  border-color: var(--primary-color, #f4732a);
+}
+
+/* =========================================
+   BIBLE VERSES
+========================================= */
+
+.cb-bible-section {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding-top: 65px;
+  padding-bottom: 55px;
+}
+
+.cb-testament-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 13px;
+  margin-bottom: 30px;
+}
+
+.cb-testament-tabs button {
+  position: relative;
+  overflow: hidden;
+  padding: 13px 23px;
+  color: var(--navy-color, #030164);
+  background: #fff;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 9px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.cb-testament-tabs button:hover,
+.cb-testament-tabs button.active {
+  color: #fff;
+  background: var(--navy-color, #030164);
+  border-color: var(--navy-color, #030164);
+  box-shadow: 0 5px 15px rgba(3, 1, 100, 0.16);
+}
+
+.cb-testament-tabs button.active::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  content: "";
+  background: var(--primary-color, #f4732a);
+}
+
+.cb-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.cb-verse-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  overflow: hidden;
+  padding: 21px;
+  background: #fff;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(3, 1, 100, 0.035);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cb-verse-card::after {
+  position: absolute;
+  right: 12px;
+  bottom: -20px;
+  content: "”";
+  color: rgba(244, 115, 42, 0.1);
+  font-family: Georgia, serif;
+  font-size: 100px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.cb-verse-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px rgba(3, 1, 100, 0.08);
+}
+
+.cb-verse-number {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: linear-gradient(
+    145deg,
+    var(--primary-color, #f4732a),
+    var(--primary-dark, #d95b19)
+  );
+  border-radius: 11px;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 4px 10px rgba(244, 115, 42, 0.2);
+}
+
+.cb-verse-card h3 {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 8px;
+  color: var(--navy-color, #030164);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.cb-verse-card p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: var(--text-secondary, #555b75);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   HEARTFELT PRAYER
+========================================= */
+
+.cb-prayer-ending {
+  padding-top: 30px;
+  padding-bottom: 75px;
+}
+
+.cb-prayer-box {
+  position: relative;
+  overflow: hidden;
+  padding: 38px 42px;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(244, 115, 42, 0.11), transparent 30%),
+    linear-gradient(135deg, #fff5ef, #fff);
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-left: 5px solid var(--primary-color, #f4732a);
+  border-radius: 16px;
+  box-shadow: 0 10px 28px rgba(3, 1, 100, 0.055);
+}
+
+.cb-prayer-box::after {
+  position: absolute;
+  right: 22px;
+  bottom: -30px;
+  content: "✝";
+  color: rgba(3, 1, 100, 0.045);
+  font-size: 145px;
+  font-weight: 800;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.cb-prayer-box p {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 17px;
+  color: var(--text-secondary, #555b75);
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.cb-prayer-box p:last-child {
+  margin-bottom: 0;
+}
+
+.cb-prayer-box .cb-prayer-final {
+  margin-top: 23px;
+  padding-top: 19px;
+  color: var(--navy-color, #030164);
+  border-top: 1px solid rgba(244, 115, 42, 0.25);
+  font-weight: 800;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+  .cb-video-layout {
+    gap: 25px;
+  }
+
+  .cb-prayer-card {
+    padding: 19px;
+  }
+
+  .cb-contact-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 700px) {
+  .cb-container,
+  .cb-bible-section {
+    width: min(100% - 30px, 560px);
+  }
+
+  .cb-hero {
+    padding: 52px 0;
+  }
+
+  .cb-hero h1 {
+    font-size: 30px;
+  }
+
+  .cb-intro-section {
+    padding-top: 38px;
+  }
+
+  .cb-prayer-section {
+    padding: 42px 0;
+  }
+
+  .cb-prayer-grid,
+  .cb-video-layout,
+  .cb-verses-grid,
+  .cb-contact-list {
+    grid-template-columns: 1fr;
+  }
+
+  .cb-video-layout {
+    gap: 20px;
+  }
+
+  .cb-video-section {
+    padding-top: 28px;
+    padding-bottom: 28px;
+  }
+
+  .cb-video-layout-reverse .cb-video-copy {
+    order: 1;
+  }
+
+  .cb-video-layout-reverse .cb-video-grid {
+    order: 2;
+  }
+
+  .cb-video-copy {
+    padding: 22px;
+  }
+
+  .cb-testament-tabs {
+    flex-direction: column;
+  }
+
+  .cb-testament-tabs button {
+    width: 100%;
+  }
+
+  .cb-contact-section {
+    padding: 38px 15px;
+  }
+
+  .cb-contact-item {
+    align-items: center;
+    flex-direction: row;
+  }
+
+  .cb-prayer-box {
+    padding: 25px 22px;
+  }
+
+  .cb-intro-section p,
+  .cb-video-copy p,
+  .cb-prayer-box p {
+    text-align: left;
+  }
+}
+
+@media (max-width: 440px) {
+  .cb-hero h1 {
+    font-size: 26px;
+  }
+
+  .cb-hero-label {
+    font-size: 10px;
+    letter-spacing: 0.8px;
+  }
+
+  .cb-video-grid {
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .cb-prayer-card {
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .cb-prayer-icon {
+    flex-basis: 43px;
+    width: 43px;
+    height: 43px;
+  }
+
+  .cb-contact-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .cb-contact-actions {
+    width: 100%;
+  }
+
+  .cb-contact-actions a {
+    flex: 1;
+  }
+
+  .cb-verse-card {
+    padding: 16px;
+  }
+}

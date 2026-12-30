@@ -1,0 +1,588 @@
+.fte-page {
+  color: var(--text-color);
+  background: var(--background-color);
+  overflow: hidden;
+}
+
+.fte-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* Hero */
+
+.fte-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 62px 0;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(120deg, #030164 0%, #10105d 65%, #242078 100%);
+}
+
+.fte-hero::before,
+.fte-hero::after {
+  position: absolute;
+  content: "";
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(244, 115, 42, 0.3);
+  border-radius: 50%;
+}
+
+.fte-hero::before {
+  top: -120px;
+  left: -65px;
+}
+
+.fte-hero::after {
+  right: -70px;
+  bottom: -150px;
+}
+
+.fte-hero-decoration {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--primary-color);
+}
+
+.fte-decoration-one {
+  top: 25%;
+  left: 15%;
+  width: 9px;
+  height: 9px;
+}
+
+.fte-decoration-two {
+  right: 17%;
+  bottom: 25%;
+  width: 12px;
+  height: 12px;
+}
+
+.fte-decoration-three {
+  top: 22%;
+  right: 30%;
+  width: 6px;
+  height: 6px;
+}
+
+.fte-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.fte-hero-label {
+  display: inline-block;
+  padding: 8px 15px;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.fte-hero h1 {
+  margin: 18px 0 12px;
+  font-size: clamp(34px, 5.5vw, 54px);
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.fte-hero-line {
+  width: 75px;
+  height: 4px;
+  margin: 0 auto 20px;
+  border-radius: 5px;
+  background: var(--primary-color);
+}
+
+.fte-hero h2 {
+  margin: 0 0 12px;
+  font-size: clamp(17px, 2.5vw, 23px);
+}
+
+.fte-hero-content > p {
+  margin: 0;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Video sections */
+
+.fte-video-section {
+  padding: 42px 0 30px;
+}
+
+.fte-video-row {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 38px;
+  padding: 22px 0 32px;
+}
+
+.fte-video-row + .fte-video-row {
+  padding-top: 32px;
+  border-top: 1px solid var(--border-color);
+}
+
+.fte-video-side {
+  min-width: 0;
+}
+
+.fte-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.fte-video-card {
+  display: block;
+  overflow: hidden;
+  color: var(--heading-color);
+  border: 1px solid var(--border-color);
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.fte-video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.fte-video-thumbnail {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #e9e9ef;
+}
+
+.fte-video-thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.fte-video-card:hover .fte-video-thumbnail img {
+  transform: scale(1.05);
+}
+
+.fte-play-icon {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.fte-video-label {
+  display: block;
+  padding: 9px 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.fte-video-content {
+  padding: 12px 4px;
+}
+
+.fte-video-content p {
+  margin: 0 0 17px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.fte-video-content p:last-child {
+  margin-bottom: 0;
+}
+
+.fte-video-content strong {
+  color: var(--heading-color);
+}
+
+/* Eight faith steps */
+
+.fte-steps-section {
+  padding: 45px 0 55px;
+  border-top: 1px solid var(--border-color);
+}
+
+.fte-section-heading {
+  margin-bottom: 27px;
+  text-align: center;
+}
+
+.fte-eyebrow {
+  display: inline-block;
+  color: var(--primary-color);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.fte-section-heading h2 {
+  margin: 9px 0;
+  color: var(--heading-color);
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.35;
+}
+
+.fte-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.fte-step-card {
+  position: relative;
+  overflow: hidden;
+  padding: 23px 23px 23px 25px;
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--primary-color);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.fte-step-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+.fte-step-number {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  color: rgba(244, 115, 42, 0.16);
+  font-size: 35px;
+  font-weight: 800;
+}
+
+.fte-step-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 47px;
+  height: 47px;
+  margin-bottom: 13px;
+  color: var(--primary-color);
+  border-radius: 12px;
+  background: var(--primary-light);
+}
+
+.fte-step-card h3 {
+  position: relative;
+  margin: 0 0 9px;
+  color: var(--heading-color);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.fte-step-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Contact section */
+
+.fte-contact-section {
+  padding: 45px 0 55px;
+  border-top: 1px solid var(--border-color);
+}
+
+.fte-contact-headings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.fte-contact-heading-card {
+  padding: 22px;
+  text-align: center;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--light-background);
+}
+
+.fte-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 12px;
+  color: var(--primary-color);
+  border-radius: 13px;
+  background: var(--primary-light);
+}
+
+.fte-contact-heading-card h3 {
+  margin: 0 0 8px;
+  color: var(--heading-color);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.fte-contact-heading-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.fte-contact-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.fte-contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.fte-contact-number {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--heading-color);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.fte-contact-number svg {
+  color: var(--primary-color);
+}
+
+.fte-contact-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.fte-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 11px;
+  color: #fff;
+  border-radius: 7px;
+  background: var(--navy-color);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.fte-contact-actions a:hover {
+  background: var(--primary-dark);
+}
+
+/* Bible verses */
+
+.fte-bible-section {
+  padding: 45px 0 60px;
+  border-top: 1px solid var(--border-color);
+}
+
+.fte-testament-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.fte-testament-tabs button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 18px;
+  color: var(--heading-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.fte-testament-tabs button:hover,
+.fte-testament-tabs button.active {
+  color: #fff;
+  border-color: var(--navy-color);
+  background: var(--navy-color);
+}
+
+.fte-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.fte-verse-card {
+  display: grid;
+  grid-template-columns: 37px 1fr;
+  align-items: start;
+  gap: 13px;
+  padding: 19px;
+  border: 1px solid var(--border-color);
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 3px 13px rgba(3, 1, 100, 0.045);
+}
+
+.fte-verse-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  color: #fff;
+  border-radius: 9px;
+  background: var(--primary-color);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.fte-verse-card h3 {
+  margin: 2px 0 8px;
+  color: var(--heading-color);
+  font-size: 16px;
+}
+
+.fte-verse-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .fte-video-row {
+    gap: 24px;
+  }
+
+  .fte-contact-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 700px) {
+  .fte-container {
+    width: min(100% - 30px, 560px);
+  }
+
+  .fte-hero {
+    padding: 48px 0;
+  }
+
+  .fte-hero-content > p {
+    font-size: 16px;
+  }
+
+  .fte-video-row,
+  .fte-video-row-reverse {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .fte-video-row-reverse .fte-video-content {
+    order: 2;
+  }
+
+  .fte-video-row-reverse .fte-video-side {
+    order: 1;
+  }
+
+  .fte-video-content {
+    padding: 8px 2px;
+  }
+
+  .fte-steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fte-contact-headings,
+  .fte-contact-list,
+  .fte-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fte-testament-tabs {
+    flex-direction: column;
+  }
+
+  .fte-testament-tabs button {
+    width: 100%;
+  }
+
+  .fte-contact-item {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+@media (max-width: 420px) {
+  .fte-hero h1 {
+    font-size: 32px;
+  }
+
+  .fte-video-grid {
+    gap: 9px;
+  }
+
+  .fte-video-label {
+    padding: 8px 5px;
+    font-size: 11px;
+  }
+
+  .fte-contact-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .fte-contact-actions {
+    width: 100%;
+  }
+
+  .fte-contact-actions a {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .fte-verse-card {
+    padding: 14px;
+  }
+}

@@ -1,0 +1,726 @@
+
+.lonely-page {
+  --lonely-orange: #F4732A;
+  --lonely-orange-dark: #D95B19;
+  --lonely-orange-light: #FFF0E7;
+  --lonely-navy: #030164;
+  --lonely-dark: #010736;
+  --lonely-text: #30364F;
+  --lonely-muted: #626981;
+  --lonely-border: #E5E7EF;
+  color: var(--lonely-dark);
+  background: #fff;
+  overflow: hidden;
+}
+
+.lonely-page * {
+  box-sizing: border-box;
+}
+
+.lonely-page p {
+  margin: 0 0 15px;
+  color: var(--lonely-text);
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.lonely-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 76px 24px 70px;
+  background:
+    radial-gradient(circle at 90% 15%, rgba(244, 115, 42, .2), transparent 28%),
+    linear-gradient(125deg, #030164 0%, #08094e 58%, #17135e 100%);
+}
+
+.lonely-hero-content {
+  position: relative;
+  z-index: 2;
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  color: #fff;
+}
+
+.lonely-hero .lonely-kicker,
+.lonely-hero .lonely-ministry-name,
+.lonely-hero p {
+  color: rgba(255, 255, 255, .9);
+}
+
+.lonely-kicker {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: var(--lonely-orange-dark);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+  line-height: 1.6;
+}
+
+.lonely-submenu {
+  display: block;
+  margin: 4px 0 18px;
+  color: #ffd6bf;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.lonely-ministry-name {
+  margin-bottom: 14px !important;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.lonely-hero h1 {
+  max-width: 900px;
+  margin: 0 0 20px;
+  color: #fff;
+  font-size: clamp(30px, 4.5vw, 52px);
+  font-weight: 850;
+  line-height: 1.17;
+}
+
+.lonely-hero p {
+  max-width: 950px;
+}
+
+.lonely-hero-shape {
+  position: absolute;
+  z-index: 1;
+  border: 1px solid rgba(255, 255, 255, .12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.lonely-shape-one {
+  width: 380px;
+  height: 380px;
+  top: -210px;
+  right: -70px;
+}
+
+.lonely-shape-two {
+  width: 240px;
+  height: 240px;
+  bottom: -170px;
+  right: 19%;
+  border-color: rgba(244, 115, 42, .35);
+}
+
+.lonely-section {
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 58px 0;
+}
+
+.lonely-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 25px;
+}
+
+.lonely-section-heading h2,
+.lonely-contact-heading h2 {
+  margin: 0;
+  color: var(--lonely-navy);
+  font-size: clamp(23px, 3vw, 31px);
+  font-weight: 850;
+  line-height: 1.3;
+}
+
+.lonely-icon-circle {
+  display: inline-flex;
+  flex: 0 0 54px;
+  width: 54px;
+  height: 54px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(244, 115, 42, .3);
+  border-radius: 16px;
+  background: var(--lonely-orange-light);
+  color: var(--lonely-orange-dark);
+}
+
+.lonely-icon-circle svg {
+  width: 26px;
+  height: 26px;
+}
+
+.lonely-copy {
+  max-width: 1050px;
+}
+
+.lonely-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.lonely-suicidal-section {
+  position: relative;
+  padding-top: 48px;
+  padding-bottom: 52px;
+  border-top: 1px solid var(--lonely-border);
+  border-bottom: 1px solid var(--lonely-border);
+}
+
+.lonely-please-card {
+  display: inline-flex;
+  margin: 27px 0;
+  padding: 17px 24px;
+  border-left: 5px solid var(--lonely-orange);
+  border-radius: 0 12px 12px 0;
+  background: var(--lonely-orange-light);
+  color: var(--lonely-navy);
+  font-size: clamp(17px, 2.2vw, 22px);
+  line-height: 1.5;
+}
+
+.lonely-urgent-support {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  width: min(1120px, calc(100% - 40px));
+  margin: 36px auto 0;
+  padding: 28px;
+  border: 1px solid #f0b28f;
+  border-left: 6px solid var(--lonely-orange-dark);
+  border-radius: 16px;
+  background: #fff8f3;
+  box-shadow: 0 8px 24px rgba(3, 1, 100, .06);
+}
+
+.lonely-urgent-icon {
+  display: flex;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: var(--lonely-orange-light);
+  color: var(--lonely-orange-dark);
+}
+
+.lonely-urgent-icon svg {
+  width: 25px;
+  height: 25px;
+}
+
+.lonely-urgent-support h2 {
+  margin: 0 0 9px;
+  color: var(--lonely-navy);
+  font-size: 21px;
+  font-weight: 850;
+}
+
+.lonely-urgent-support p {
+  margin-bottom: 15px;
+}
+
+.lonely-urgent-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.lonely-urgent-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border-radius: 9px;
+  background: var(--lonely-navy);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.lonely-urgent-actions a:hover {
+  background: var(--lonely-orange-dark);
+  transform: translateY(-2px);
+}
+
+.lonely-urgent-support small {
+  display: block;
+  color: var(--lonely-muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.lonely-comfort-section {
+  padding-bottom: 42px;
+}
+
+.lonely-reminder {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+  padding: 20px 22px;
+  border: 1px solid rgba(244, 115, 42, .25);
+  border-radius: 13px;
+  background: linear-gradient(100deg, #fff5ef, #fff);
+  color: var(--lonely-navy);
+  line-height: 1.65;
+}
+
+.lonely-reminder svg {
+  flex: 0 0 25px;
+  color: var(--lonely-orange-dark);
+}
+
+.lonely-contact-section {
+  padding: 56px 20px;
+  background: #f8f9fc;
+}
+
+.lonely-contact-heading {
+  width: min(1120px, 100%);
+  margin: 0 auto 25px;
+  text-align: center;
+}
+
+.lonely-contact-heading .lonely-icon-circle {
+  margin: 0 auto 15px;
+}
+
+.lonely-contact-heading h3 {
+  margin: 15px 0 0;
+  color: var(--lonely-orange-dark);
+  font-size: clamp(18px, 2.4vw, 24px);
+  font-weight: 850;
+}
+
+.lonely-contact-section > .lonely-copy {
+  width: min(1000px, 100%);
+  margin: 0 auto;
+}
+
+.lonely-life-message {
+  width: min(1000px, 100%);
+  margin: 28px auto 18px;
+  padding: 19px;
+  border-radius: 12px;
+  background: var(--lonely-navy);
+  color: #fff;
+  font-size: clamp(17px, 2.3vw, 23px);
+  font-weight: 850;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.lonely-blessing {
+  width: min(1000px, 100%);
+  margin: 0 auto 28px !important;
+  color: var(--lonely-navy) !important;
+  font-weight: 650;
+  text-align: center;
+}
+
+.lonely-contact-card {
+  width: min(850px, 100%);
+  margin: 0 auto;
+  padding: 27px;
+  border: 1px solid var(--lonely-border);
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(3, 1, 100, .07);
+}
+
+.lonely-contact-card h3,
+.lonely-final-contact h2 {
+  margin: 0 0 7px;
+  color: var(--lonely-navy);
+  font-size: 19px;
+  font-weight: 850;
+  text-align: center;
+}
+
+.lonely-contact-card > p,
+.lonely-second-contact-heading p {
+  margin: 0 0 18px;
+  color: var(--lonely-orange-dark);
+  font-weight: 750;
+  text-align: center;
+}
+
+.lonely-contact-numbers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.lonely-contact-number {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px;
+  border: 1px solid var(--lonely-border);
+  border-radius: 11px;
+  background: #fbfbfe;
+}
+
+.lonely-contact-number strong {
+  color: var(--lonely-dark);
+  font-size: 15px;
+  letter-spacing: .3px;
+}
+
+.lonely-contact-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.lonely-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 9px;
+  border-radius: 7px;
+  background: var(--lonely-orange-light);
+  color: var(--lonely-navy);
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+  transition: .2s ease;
+}
+
+.lonely-contact-actions a:hover {
+  background: var(--lonely-orange);
+  color: #fff;
+}
+
+.lonely-second-contact-heading {
+  margin-top: 30px;
+  padding-top: 24px;
+  border-top: 1px solid var(--lonely-border);
+}
+
+.lonely-video-section {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 36px;
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 62px 0;
+}
+
+.lonely-video-section + .lonely-video-section {
+  border-top: 1px solid var(--lonely-border);
+}
+
+.lonely-video-copy {
+  padding: 10px 0;
+}
+
+.lonely-video-copy h2 {
+  margin: 0 0 18px;
+  color: var(--lonely-navy);
+  font-size: clamp(22px, 2.7vw, 30px);
+  font-weight: 850;
+  line-height: 1.35;
+}
+
+.lonely-video-copy p {
+  font-size: 15px;
+}
+
+.lonely-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.lonely-video {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--lonely-border);
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 7px 20px rgba(3, 1, 100, .08);
+  text-decoration: none;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.lonely-video:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(3, 1, 100, .14);
+}
+
+.lonely-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #080827;
+}
+
+.lonely-video-open {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 11px;
+  color: var(--lonely-navy);
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.lonely-video-reverse {
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+}
+
+.lonely-bible-section {
+  border-top: 1px solid var(--lonely-border);
+}
+
+.lonely-bible-section .lonely-section-heading {
+  display: block;
+  text-align: center;
+}
+
+.lonely-bible-section .lonely-kicker {
+  margin-bottom: 10px;
+}
+
+.lonely-bible-section h2 {
+  max-width: 900px;
+  margin: 0 auto;
+  color: var(--lonely-navy);
+  font-size: clamp(23px, 3vw, 31px);
+  line-height: 1.35;
+}
+
+.lonely-testament-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 28px 0;
+}
+
+.lonely-testament-tabs button {
+  padding: 12px 24px;
+  border: 1px solid var(--lonely-border);
+  border-radius: 9px;
+  background: #fff;
+  color: var(--lonely-navy);
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 800;
+  transition: .2s ease;
+}
+
+.lonely-testament-tabs button:hover,
+.lonely-testament-tabs button.active {
+  border-color: var(--lonely-navy);
+  background: var(--lonely-navy);
+  color: #fff;
+}
+
+.lonely-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.lonely-verse-card {
+  position: relative;
+  padding: 22px 22px 20px 60px;
+  border: 1px solid var(--lonely-border);
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 5px 17px rgba(3, 1, 100, .045);
+  transition: transform .2s ease, border-color .2s ease;
+}
+
+.lonely-verse-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(244, 115, 42, .6);
+}
+
+.lonely-verse-number {
+  position: absolute;
+  top: 20px;
+  left: 18px;
+  display: flex;
+  width: 29px;
+  height: 29px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9px;
+  background: var(--lonely-orange-light);
+  color: var(--lonely-orange-dark);
+  font-size: 13px;
+  font-weight: 850;
+}
+
+.lonely-verse-card h3 {
+  margin: 0 0 10px;
+  color: var(--lonely-navy);
+  font-size: 17px;
+  font-weight: 850;
+}
+
+.lonely-verse-card p {
+  margin: 0;
+  color: var(--lonely-text);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+.lonely-final-contact {
+  padding: 42px 20px 48px;
+  background: var(--lonely-orange-light);
+  text-align: center;
+}
+
+.lonely-final-contact h2 {
+  margin-bottom: 9px;
+}
+
+.lonely-final-contact > p {
+  margin: 0 0 12px;
+  color: var(--lonely-text);
+}
+
+.lonely-final-contact-note {
+  font-size: 13px;
+}
+
+.lonely-final-contact > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  color: var(--lonely-navy);
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .lonely-video-section,
+  .lonely-video-reverse {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .lonely-video-reverse .lonely-video-grid {
+    order: 2;
+  }
+
+  .lonely-video-reverse .lonely-video-copy {
+    order: 1;
+  }
+}
+
+@media (max-width: 640px) {
+  .lonely-hero {
+    padding: 55px 20px 48px;
+  }
+
+  .lonely-section {
+    width: min(100% - 34px, 1120px);
+    padding: 42px 0;
+  }
+
+  .lonely-section-heading {
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .lonely-icon-circle {
+    flex-basis: 44px;
+    width: 44px;
+    height: 44px;
+    border-radius: 13px;
+  }
+
+  .lonely-icon-circle svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .lonely-page p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .lonely-urgent-support {
+    width: calc(100% - 34px);
+    gap: 13px;
+    padding: 19px 16px;
+  }
+
+  .lonely-urgent-icon {
+    flex-basis: 38px;
+    width: 38px;
+    height: 38px;
+  }
+
+  .lonely-urgent-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .lonely-urgent-actions a {
+    justify-content: center;
+  }
+
+  .lonely-contact-section {
+    padding: 42px 17px;
+  }
+
+  .lonely-contact-card {
+    padding: 20px 14px;
+  }
+
+  .lonely-contact-numbers {
+    grid-template-columns: 1fr;
+  }
+
+  .lonely-contact-number {
+    align-items: center;
+  }
+
+  .lonely-video-section {
+    width: calc(100% - 34px);
+    padding: 43px 0;
+  }
+
+  .lonely-video-grid {
+    gap: 9px;
+  }
+
+  .lonely-video-open {
+    padding: 8px;
+    font-size: 11px;
+  }
+
+  .lonely-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lonely-verse-card {
+    padding: 19px 16px 18px 54px;
+  }
+
+  .lonely-verse-number {
+    top: 17px;
+    left: 14px;
+  }
+
+  .lonely-testament-tabs button {
+    flex: 1;
+    padding: 11px 12px;
+  }
+}

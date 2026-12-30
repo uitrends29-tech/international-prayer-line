@@ -1,0 +1,580 @@
+
+/* =========================================
+   FOUNDER'S WIFE TESTIMONY
+========================================= */
+
+.fwt-page {
+  width: 100%;
+  overflow: hidden;
+  color: #010736;
+  background: #ffffff;
+}
+
+.fwt-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* HERO */
+
+.fwt-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 65px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #fff5ef, #ffffff 65%, #fff0e7);
+  border-bottom: 1px solid #e5e7ef;
+}
+
+.fwt-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.fwt-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 17px;
+  margin-bottom: 20px;
+  color: #d95b19;
+  background: #ffffff;
+  border: 1px solid #f4732a40;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.fwt-hero h1 {
+  margin: 0 auto;
+  color: #030164;
+  font-size: clamp(32px, 5vw, 50px);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.fwt-hero-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 22px 0;
+  color: #f4732a;
+}
+
+.fwt-hero-divider span {
+  width: 55px;
+  height: 2px;
+  background: #f4732a;
+}
+
+.fwt-hero h2 {
+  max-width: 850px;
+  margin: 0 auto 17px;
+  color: #d95b19;
+  font-size: clamp(18px, 2.5vw, 25px);
+  line-height: 1.5;
+}
+
+.fwt-hero-content > p {
+  margin: 0 0 5px;
+  color: #030164;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+.fwt-hero-content > small {
+  color: #555b75;
+  font-size: 14px;
+}
+
+.fwt-hero-decoration {
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border: 25px solid rgba(244, 115, 42, 0.07);
+  border-radius: 50%;
+}
+
+.fwt-hero-decoration-one {
+  top: -100px;
+  left: -75px;
+}
+
+.fwt-hero-decoration-two {
+  right: -90px;
+  bottom: -115px;
+}
+
+/* INTRODUCTION */
+
+.fwt-intro-section {
+  padding: 42px 0 20px;
+}
+
+.fwt-intro-card {
+  padding: 30px 35px;
+  background: #fff5ef;
+  border: 1px solid #f4732a35;
+  border-left: 5px solid #f4732a;
+  border-radius: 12px;
+}
+
+.fwt-intro-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  color: #ffffff;
+  background: #f4732a;
+  border-radius: 50%;
+}
+
+.fwt-intro-card h2 {
+  margin: 0 0 13px;
+  color: #030164;
+  font-size: 21px;
+}
+
+.fwt-intro-card p {
+  margin: 0;
+  color: #414760;
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+/* SECTION HEADING */
+
+.fwt-testimony-section {
+  padding: 35px 0 45px;
+}
+
+.fwt-section-heading {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.fwt-section-heading > span {
+  color: #d95b19;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.fwt-section-heading h2 {
+  margin: 9px 0;
+  color: #030164;
+  font-size: clamp(25px, 3vw, 34px);
+}
+
+/* STORY CARDS */
+
+.fwt-story-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.fwt-story-card {
+  display: grid;
+  grid-template-columns: 55px 1fr;
+  gap: 20px;
+  padding: 27px 28px;
+  background: #ffffff;
+  border: 1px solid #e5e7ef;
+  border-radius: 12px;
+  box-shadow: 0 4px 17px rgba(3, 1, 100, 0.045);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.fwt-story-card:hover {
+  border-color: #f4732a70;
+  box-shadow: 0 7px 22px rgba(3, 1, 100, 0.08);
+}
+
+.fwt-story-number {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  background: #f4732a;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.fwt-story-body h2 {
+  margin: 4px 0 18px;
+  padding-bottom: 13px;
+  color: #030164;
+  font-size: 21px;
+  line-height: 1.4;
+  border-bottom: 2px solid #fff0e7;
+}
+
+.fwt-story-body > p {
+  margin: 0 0 15px;
+  color: #414760;
+  font-size: 14.5px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.fwt-story-body > p:last-child {
+  margin-bottom: 0;
+}
+
+/* BIBLE VERSES */
+
+.fwt-scripture {
+  margin: 22px 0;
+  padding: 23px 25px 23px 28px;
+  background: #fff5ef;
+  border-left: 4px solid #f4732a;
+  border-radius: 9px;
+}
+
+.fwt-scripture-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  color: #ffffff;
+  background: #f4732a;
+  border-radius: 10px;
+}
+
+.fwt-scripture h3 {
+  margin: 0 0 10px;
+  color: #030164;
+  font-size: 16px;
+}
+
+.fwt-scripture p {
+  margin: 0;
+  color: #414760;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.85;
+}
+
+/* FINAL GLORY */
+
+.fwt-glory-section {
+  padding: 5px 0 42px;
+}
+
+.fwt-glory-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 25px;
+  color: #d95b19;
+  background: #fff5ef;
+  border: 1px solid #f4732a45;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.fwt-glory-card h2 {
+  margin: 0;
+  color: #030164;
+  font-size: clamp(16px, 2.2vw, 22px);
+  line-height: 1.5;
+}
+
+/* CONTACTS */
+
+.fwt-contact-section {
+  padding: 42px 0;
+  background: #f8f9fc;
+}
+
+.fwt-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.fwt-contact-card {
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e5e7ef;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(3, 1, 100, 0.05);
+}
+
+.fwt-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 17px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #e5e7ef;
+}
+
+.fwt-contact-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #ffffff;
+  background: #f4732a;
+  border-radius: 10px;
+}
+
+.fwt-contact-heading h3 {
+  margin: 0;
+  color: #030164;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.fwt-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fwt-contact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px;
+  background: #f8f9fc;
+  border-radius: 8px;
+}
+
+.fwt-contact-row > span {
+  color: #010736;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.fwt-contact-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.fwt-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 10px;
+  color: #ffffff;
+  background: #030164;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.fwt-contact-actions a:hover {
+  background: #f4732a;
+}
+
+/* SIGNATURE */
+
+.fwt-signature-section {
+  padding: 45px 0;
+  background: #ffffff;
+}
+
+.fwt-signature-card {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  align-items: center;
+  gap: 35px;
+  padding: 30px;
+  background: #fff5ef;
+  border: 1px solid #f4732a40;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(3, 1, 100, 0.08);
+}
+
+.fwt-signature-image {
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+  border: 4px solid #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(3, 1, 100, 0.12);
+}
+
+.fwt-signature-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.fwt-signature-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.fwt-signature-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  color: #ffffff;
+  background: #f4732a;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.fwt-signature-icon svg {
+  stroke: #ffffff;
+}
+
+.fwt-signature-content p {
+  margin: 0;
+  color: #555b75;
+  font-size: 14px;
+}
+
+.fwt-signature-content h2 {
+  margin: 0;
+  color: #030164;
+  font-size: 25px;
+}
+
+.fwt-signature-content strong {
+  color: #030164;
+  font-size: 15px;
+}
+
+.fwt-signature-line {
+  width: 100%;
+  max-width: 300px;
+  height: 2px;
+  margin: 12px 0;
+  background: #f4732a;
+}
+
+.fwt-signature-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d95b19;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .fwt-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fwt-signature-card {
+    grid-template-columns: 240px 1fr;
+    gap: 25px;
+  }
+
+  .fwt-signature-image {
+    height: 290px;
+  }
+}
+
+@media (max-width: 600px) {
+  .fwt-container {
+    width: min(100% - 28px, 1180px);
+  }
+
+  .fwt-hero {
+    padding: 48px 14px;
+  }
+
+  .fwt-intro-card {
+    padding: 23px 20px;
+  }
+
+  .fwt-intro-card p,
+  .fwt-story-body > p {
+    text-align: left;
+  }
+
+  .fwt-story-card {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 20px;
+  }
+
+  .fwt-story-number {
+    width: 42px;
+    height: 42px;
+  }
+
+  .fwt-story-body h2 {
+    font-size: 19px;
+  }
+
+  .fwt-scripture {
+    padding: 19px;
+  }
+
+  .fwt-glory-card {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .fwt-contact-card {
+    padding: 17px;
+  }
+
+  .fwt-contact-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .fwt-signature-card {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 20px;
+  }
+
+  .fwt-signature-image {
+    width: 100%;
+    max-width: 260px;
+    height: 280px;
+    margin: 0 auto;
+  }
+
+  .fwt-signature-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .fwt-signature-line {
+    margin: 12px auto;
+  }
+
+  .fwt-signature-brand {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,882 @@
+
+/* ==========================================
+   LETTER FROM THE FOUNDER
+========================================== */
+
+.lff-page {
+  background: var(--background-color, #ffffff);
+  color: var(--text-color, #010736);
+  overflow: hidden;
+}
+
+.lff-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.lff-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 68px 20px 64px;
+  text-align: center;
+  color: #ffffff;
+  background: linear-gradient(120deg, #030164 0%, #080b53 65%, #17105d 100%);
+}
+
+.lff-hero::before {
+  position: absolute;
+  content: "";
+  width: 330px;
+  height: 330px;
+  top: -210px;
+  left: -90px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+}
+
+.lff-hero::after {
+  position: absolute;
+  content: "";
+  width: 390px;
+  height: 390px;
+  right: -170px;
+  bottom: -290px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+}
+
+.lff-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.lff-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 17px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 30px;
+  color: #ffe0ca;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.1px;
+}
+
+.lff-hero h1 {
+  margin: 20px 0 14px;
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.lff-hero-line {
+  width: 75px;
+  height: 4px;
+  margin: 0 auto 17px;
+  border-radius: 10px;
+  background: var(--primary-color, #f4732a);
+}
+
+.lff-hero-content > p {
+  max-width: 680px;
+  margin: 0 auto 25px;
+  color: #f1efff;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.7;
+  letter-spacing: 0.4px;
+}
+
+.lff-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 22px;
+  border-radius: 7px;
+  background: var(--primary-color, #f4732a);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.lff-hero-button:hover {
+  background: var(--primary-dark, #d95b19);
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   COMMON SECTION
+========================================== */
+
+.lff-section {
+  padding: 48px 0;
+}
+
+.lff-section-heading {
+  max-width: 850px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.lff-section-kicker {
+  display: inline-block;
+  margin-bottom: 9px;
+  color: var(--primary-dark, #d95b19);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.lff-section-heading h2 {
+  margin: 0 0 13px;
+  color: var(--navy-color, #030164);
+  font-size: clamp(23px, 3vw, 32px);
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.lff-section-heading > p {
+  margin: 0;
+  color: var(--text-secondary, #555b75);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.lff-main-invitation {
+  padding: 17px 20px;
+  border-left: 4px solid var(--primary-color, #f4732a);
+  border-radius: 7px;
+  background: var(--orange-background, #fff5ef);
+  color: var(--dark-navy, #010736) !important;
+  font-size: 14px !important;
+  font-weight: 700;
+  line-height: 1.85 !important;
+  text-align: left;
+}
+
+/* ==========================================
+   BLESSING CARDS
+========================================== */
+
+.lff-blessing-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.lff-blessing-card {
+  position: relative;
+  min-width: 0;
+  padding: 19px 17px 18px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 11px;
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgba(3, 1, 100, 0.045);
+  transition: 0.25s ease;
+}
+
+.lff-blessing-card:hover {
+  border-color: rgba(244, 115, 42, 0.5);
+  box-shadow: var(--shadow-hover, 0 10px 28px rgba(3, 1, 100, 0.13));
+  transform: translateY(-3px);
+}
+
+.lff-blessing-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 13px;
+}
+
+.lff-blessing-number {
+  color: #d7d9e8;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.lff-blessing-icon {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--primary-light, #fff0e7);
+  color: var(--primary-dark, #d95b19);
+}
+
+.lff-blessing-card h3 {
+  margin: 0 0 12px;
+  color: var(--navy-color, #030164);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.lff-blessing-card ul {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lff-blessing-card li {
+  position: relative;
+  padding-left: 15px;
+  color: var(--text-secondary, #555b75);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+
+.lff-blessing-card li::before {
+  position: absolute;
+  top: 7px;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary-color, #f4732a);
+  content: "";
+}
+
+/* ==========================================
+   FOUNDER LETTER PAPER
+========================================== */
+
+.lff-letter-section {
+  padding-top: 30px;
+}
+
+.lff-letter-paper {
+  position: relative;
+  padding: 34px 42px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 13px;
+  background: #ffffff;
+  box-shadow: var(--shadow, 0 5px 20px rgba(3, 1, 100, 0.08));
+}
+
+.lff-letter-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 26px;
+  padding-bottom: 17px;
+  border-bottom: 1px solid var(--border-color, #e5e7ef);
+  color: var(--navy-color, #030164);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.lff-letter-mark {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  flex: 0 0 43px;
+  place-items: center;
+  border-radius: 10px;
+  background: var(--primary-light, #fff0e7);
+  color: var(--primary-dark, #d95b19);
+}
+
+.lff-letter-paper > h3 {
+  margin: 0 0 15px;
+  color: var(--navy-color, #030164);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.lff-letter-paper > p {
+  margin: 0 0 17px;
+  color: var(--text-secondary, #555b75);
+  font-size: 14px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.lff-letter-paper strong {
+  color: var(--dark-navy, #010736);
+}
+
+/* ==========================================
+   MINISTRY LIST
+========================================== */
+
+.lff-ministry-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+  margin: 18px 0 28px;
+}
+
+.lff-ministry-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px 14px;
+  border: 1px solid #f2e5dc;
+  border-radius: 8px;
+  background: var(--orange-background, #fff5ef);
+}
+
+.lff-ministry-bullet {
+  display: grid;
+  width: 25px;
+  height: 25px;
+  flex: 0 0 25px;
+  place-items: center;
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--primary-dark, #d95b19);
+}
+
+.lff-ministry-item p {
+  margin: 1px 0 0;
+  color: var(--text-secondary, #555b75);
+  font-size: 12.5px;
+  line-height: 1.7;
+}
+
+.lff-ministry-item strong {
+  color: var(--navy-color, #030164);
+}
+
+/* ==========================================
+   LETTER SUBHEADING
+========================================== */
+
+.lff-letter-subheading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 30px 0 19px;
+  padding: 13px 16px;
+  border-left: 4px solid var(--primary-color, #f4732a);
+  border-radius: 7px;
+  background: var(--light-background, #f8f9fc);
+}
+
+.lff-subheading-icon {
+  display: grid;
+  width: 39px;
+  height: 39px;
+  flex: 0 0 39px;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--primary-light, #fff0e7);
+  color: var(--primary-dark, #d95b19);
+}
+
+.lff-letter-subheading h3 {
+  margin: 0;
+  color: var(--navy-color, #030164);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+/* ==========================================
+   MOTTO
+========================================== */
+
+.lff-motto {
+  position: relative;
+  margin: 27px 0;
+  padding: 23px 25px;
+  border-radius: 10px;
+  background: linear-gradient(115deg, #030164, #10105b);
+  text-align: center;
+}
+
+.lff-motto .lff-section-kicker {
+  color: #ffb17f;
+}
+
+.lff-motto p {
+  margin: 3px 0 0;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   FOUNDER SIGNATURE
+========================================== */
+
+.lff-letter-regards {
+  margin-top: 24px !important;
+}
+
+.lff-founder-signature {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-top: 21px;
+  padding: 20px;
+  border: 1px solid #f2dfd3;
+  border-radius: 10px;
+  background: var(--orange-background, #fff5ef);
+}
+
+.lff-signature-icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  flex: 0 0 58px;
+  place-items: center;
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--primary-dark, #d95b19);
+}
+
+.lff-founder-signature h3 {
+  margin: 0 0 4px;
+  color: var(--navy-color, #030164);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.lff-founder-signature p {
+  margin: 0 0 5px;
+  color: var(--text-secondary, #555b75);
+  font-size: 13px;
+}
+
+.lff-founder-signature strong,
+.lff-founder-signature span {
+  display: block;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.lff-founder-signature span {
+  margin-top: 3px;
+  color: var(--text-secondary, #555b75);
+}
+
+/* ==========================================
+   CONTACT SECTION
+========================================== */
+
+.lff-contact-section {
+  padding: 12px 0 48px;
+}
+
+.lff-contact-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 23px 25px;
+  border-radius: 11px;
+  background: linear-gradient(110deg, #030164, #10105b);
+  color: #ffffff;
+  text-align: left;
+}
+
+.lff-contact-banner-icon {
+  display: grid;
+  width: 55px;
+  height: 55px;
+  flex: 0 0 55px;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(244, 115, 42, 0.18);
+  color: #ffad78;
+}
+
+.lff-contact-banner h2 {
+  margin: 0 0 5px;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.lff-contact-banner p {
+  margin: 0;
+  color: #ffe0ca;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.lff-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 19px;
+}
+
+.lff-contact-card {
+  padding: 20px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(3, 1, 100, 0.045);
+}
+
+.lff-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding-bottom: 13px;
+  border-bottom: 1px solid var(--border-color, #e5e7ef);
+}
+
+.lff-contact-icon {
+  display: grid;
+  width: 39px;
+  height: 39px;
+  flex: 0 0 39px;
+  place-items: center;
+  border-radius: 9px;
+  background: var(--primary-light, #fff0e7);
+  color: var(--primary-dark, #d95b19);
+}
+
+.lff-contact-heading h3 {
+  margin: 0;
+  color: var(--navy-color, #030164);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.lff-whatsapp-label {
+  margin: 13px 0 8px;
+  color: var(--text-secondary, #555b75);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.lff-contact-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.lff-contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  min-width: 0;
+  padding: 9px;
+  border-radius: 7px;
+  background: var(--light-background, #f8f9fc);
+}
+
+.lff-contact-number {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: var(--navy-color, #030164);
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.lff-contact-number svg {
+  flex: 0 0 auto;
+  color: var(--primary-dark, #d95b19);
+}
+
+.lff-whatsapp-link {
+  display: grid;
+  width: 29px;
+  height: 29px;
+  flex: 0 0 29px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e9f7ed;
+  color: #218838;
+  transition: 0.2s ease;
+}
+
+.lff-whatsapp-link:hover {
+  background: #218838;
+  color: #ffffff;
+}
+
+/* ==========================================
+   BIBLE VERSES
+========================================== */
+
+.lff-verses-section {
+  padding-top: 28px;
+}
+
+.lff-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.lff-verse-card {
+  padding: 19px 20px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 3px 13px rgba(3, 1, 100, 0.04);
+  transition: 0.2s ease;
+}
+
+.lff-verse-card:hover {
+  border-color: rgba(244, 115, 42, 0.5);
+  transform: translateY(-2px);
+}
+
+.lff-verse-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  color: var(--primary-dark, #d95b19);
+}
+
+.lff-verse-number {
+  color: #d9dbea;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.lff-verse-card h3 {
+  margin: 0 0 11px;
+  color: var(--navy-color, #030164);
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.lff-verse-card blockquote {
+  margin: 0;
+  padding: 12px 14px;
+  border-left: 3px solid var(--primary-color, #f4732a);
+  border-radius: 5px;
+  background: var(--orange-background, #fff5ef);
+  color: var(--text-secondary, #555b75);
+  font-size: 13px;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+/* ==========================================
+   FINAL WORD
+========================================== */
+
+.lff-final-word {
+  position: relative;
+  margin: 10px 0 55px;
+  padding: 34px 35px;
+  overflow: hidden;
+  border: 1px solid #f1dfd3;
+  border-radius: 13px;
+  background: var(--orange-background, #fff5ef);
+  text-align: center;
+}
+
+.lff-final-word::before,
+.lff-final-word::after {
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  border: 1px solid rgba(244, 115, 42, 0.13);
+  border-radius: 50%;
+  content: "";
+}
+
+.lff-final-word::before {
+  top: -85px;
+  left: -55px;
+}
+
+.lff-final-word::after {
+  right: -55px;
+  bottom: -90px;
+}
+
+.lff-final-icon {
+  display: grid;
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 14px;
+  place-items: center;
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--primary-dark, #d95b19);
+}
+
+.lff-final-word > .lff-section-kicker {
+  margin-bottom: 12px;
+}
+
+.lff-final-word > p {
+  max-width: 850px;
+  margin: 0 auto 20px;
+  color: var(--text-secondary, #555b75);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.lff-final-word > h2 {
+  max-width: 900px;
+  margin: 0 auto;
+  color: var(--navy-color, #030164);
+  font-size: clamp(17px, 2.2vw, 22px);
+  font-weight: 800;
+  line-height: 1.7;
+}
+
+.lff-final-signature {
+  margin-top: 25px;
+  padding-top: 19px;
+  border-top: 1px solid #efd8c8;
+}
+
+.lff-final-signature span {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--text-secondary, #555b75);
+  font-size: 12px;
+}
+
+.lff-final-signature strong {
+  display: block;
+  color: var(--navy-color, #030164);
+  font-size: 19px;
+}
+
+.lff-final-signature p {
+  margin: 6px 0 0;
+  color: var(--primary-dark, #d95b19);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 1000px) {
+  .lff-blessing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lff-container {
+    width: min(100% - 32px, 1180px);
+  }
+}
+
+@media (max-width: 700px) {
+  .lff-hero {
+    padding: 50px 15px;
+  }
+
+  .lff-hero h1 {
+    font-size: 30px;
+  }
+
+  .lff-section {
+    padding: 36px 0;
+  }
+
+  .lff-section-heading h2 {
+    font-size: 23px;
+  }
+
+  .lff-blessing-grid {
+    gap: 12px;
+  }
+
+  .lff-blessing-card {
+    padding: 15px 13px;
+  }
+
+  .lff-letter-paper {
+    padding: 23px 19px;
+  }
+
+  .lff-letter-paper > p {
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .lff-ministry-list {
+    grid-template-columns: 1fr;
+  }
+
+  .lff-contact-grid,
+  .lff-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lff-contact-banner {
+    align-items: flex-start;
+    padding: 19px;
+  }
+
+  .lff-contact-banner h2 {
+    font-size: 17px;
+  }
+
+  .lff-final-word {
+    padding: 28px 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .lff-container {
+    width: calc(100% - 26px);
+  }
+
+  .lff-eyebrow {
+    font-size: 10px;
+  }
+
+  .lff-hero h1 {
+    font-size: 26px;
+  }
+
+  .lff-blessing-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lff-blessing-card {
+    padding: 17px;
+  }
+
+  .lff-contact-list {
+    grid-template-columns: 1fr;
+  }
+
+  .lff-letter-top {
+    align-items: flex-start;
+    font-size: 9px;
+  }
+
+  .lff-founder-signature {
+    align-items: flex-start;
+    padding: 15px;
+  }
+
+  .lff-founder-signature strong {
+    font-size: 10px;
+  }
+
+  .lff-motto {
+    padding: 20px 16px;
+  }
+
+  .lff-motto p {
+    font-size: 14px;
+  }
+}

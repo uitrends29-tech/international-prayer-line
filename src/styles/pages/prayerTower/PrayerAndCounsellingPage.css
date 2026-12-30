@@ -1,0 +1,714 @@
+
+.pac-page {
+  color: var(--text-color);
+  background: var(--background-color);
+  overflow: hidden;
+}
+
+.pac-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.pac-hero {
+  position: relative;
+  min-height: 290px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 55px 20px;
+  overflow: hidden;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(120deg, #030164, #010736);
+}
+
+.pac-hero::before,
+.pac-hero::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(244, 115, 42, 0.25);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.pac-hero::before {
+  width: 390px;
+  height: 390px;
+  top: -230px;
+  left: -100px;
+}
+
+.pac-hero::after {
+  width: 330px;
+  height: 330px;
+  bottom: -220px;
+  right: -60px;
+}
+
+.pac-hero-decoration {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  box-shadow: 0 0 0 9px rgba(244, 115, 42, 0.12);
+}
+
+.pac-decoration-one {
+  top: 70px;
+  right: 17%;
+}
+
+.pac-decoration-two {
+  bottom: 65px;
+  left: 15%;
+}
+
+.pac-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+}
+
+.pac-hero-label,
+.pac-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary-color);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.pac-hero-label {
+  color: #ffb17f;
+  margin-bottom: 17px;
+}
+
+.pac-hero h1 {
+  margin: 0 auto 15px;
+  color: #fff;
+  font-size: clamp(28px, 4vw, 43px);
+  line-height: 1.2;
+}
+
+.pac-hero p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.pac-welcome {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 24px;
+  padding-top: 65px;
+  padding-bottom: 60px;
+}
+
+.pac-welcome-icon,
+.pac-area-icon,
+.pac-contact-icon,
+.pac-prayer-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--primary-color);
+  background: var(--primary-light);
+  border-radius: 14px;
+}
+
+.pac-welcome-icon {
+  width: 64px;
+  height: 64px;
+}
+
+.pac-welcome h2,
+.pac-section-heading h2,
+.pac-content-column h2,
+.pac-prayer-inner h2 {
+  color: var(--dark-navy);
+  font-size: clamp(23px, 3vw, 31px);
+  line-height: 1.3;
+  margin: 10px 0 18px;
+}
+
+.pac-welcome p,
+.pac-content-column p {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.85;
+  margin: 0 0 13px;
+}
+
+.pac-welcome strong {
+  color: var(--dark-navy);
+}
+
+.pac-counselling-section {
+  padding-top: 48px;
+  padding-bottom: 65px;
+  border-top: 1px solid var(--border-color);
+}
+
+.pac-section-heading {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 30px;
+}
+
+.pac-section-heading h2 {
+  margin: 10px 0;
+}
+
+.pac-section-heading > p {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.pac-areas-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.pac-area-card {
+  position: relative;
+  min-height: 205px;
+  padding: 23px 20px;
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 13px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.pac-area-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary-color);
+}
+
+.pac-area-icon {
+  width: 46px;
+  height: 46px;
+  margin-bottom: 15px;
+}
+
+.pac-area-number {
+  position: absolute;
+  top: 20px;
+  right: 19px;
+  color: rgba(244, 115, 42, 0.28);
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.pac-area-card h3 {
+  color: var(--dark-navy);
+  font-size: 16px;
+  margin: 0 0 9px;
+}
+
+.pac-area-card p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* Alternating video and content sections */
+
+.pac-video-content-row {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 48px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 42px;
+  border-top: 1px solid var(--border-color);
+}
+
+.pac-video-column,
+.pac-content-column {
+  min-width: 0;
+}
+
+.pac-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.pac-video-card {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #eee;
+  box-shadow: var(--shadow);
+}
+
+.pac-video-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.pac-video-card:hover img {
+  transform: scale(1.06);
+}
+
+.pac-video-play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: rgba(3, 1, 100, 0.12);
+}
+
+.pac-video-play svg {
+  width: 48px;
+  height: 48px;
+  padding: 12px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  filter: drop-shadow(0 3px 7px rgba(0, 0, 0, 0.2));
+}
+
+.pac-content-column h2 {
+  margin-top: 10px;
+}
+
+.pac-info-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  margin-top: 20px;
+  color: var(--dark-navy);
+  background: var(--orange-background);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pac-info-note svg {
+  flex-shrink: 0;
+  color: var(--primary-color);
+}
+
+.pac-reverse .pac-content-column {
+  order: 1;
+}
+
+.pac-reverse .pac-video-column {
+  order: 2;
+}
+
+.pac-prayer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 12px;
+  padding: 12px 19px;
+  color: #fff;
+  background: var(--primary-color);
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.pac-prayer-link:hover {
+  color: #fff;
+  background: var(--primary-dark);
+}
+
+/* Contact section */
+
+.pac-contact-section {
+  padding: 62px 20px;
+  background: var(--light-background);
+}
+
+.pac-contact-section .pac-section-heading {
+  margin-bottom: 25px;
+}
+
+.pac-contact-topics {
+  width: min(760px, 100%);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 0 auto 23px;
+}
+
+.pac-contact-topic {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 12px;
+  color: var(--dark-navy);
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+}
+
+.pac-contact-topic svg {
+  color: var(--primary-color);
+  flex-shrink: 0;
+}
+
+.pac-contact-topic h3 {
+  font-size: 14px;
+  margin: 0;
+}
+
+.pac-contact-grid {
+  width: min(900px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.pac-contact-card {
+  padding: 21px 12px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.pac-contact-icon {
+  width: 42px;
+  height: 42px;
+  margin: 0 auto 12px;
+}
+
+.pac-contact-card strong {
+  display: block;
+  color: var(--dark-navy);
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.pac-contact-card > span {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.pac-contact-actions {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 15px;
+}
+
+.pac-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 8px 10px;
+  color: var(--dark-navy);
+  background: var(--primary-light);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.pac-contact-actions a:hover {
+  color: #fff;
+  background: var(--primary-color);
+}
+
+/* Bible verses */
+
+.pac-bible-section {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 65px 0;
+}
+
+.pac-testament-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 13px;
+  margin: 28px 0;
+}
+
+.pac-testament-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 19px;
+  color: var(--dark-navy);
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.pac-testament-tabs button svg {
+  color: var(--primary-color);
+}
+
+.pac-testament-tabs button span {
+  padding: 4px 7px;
+  color: var(--text-secondary);
+  background: var(--light-background);
+  border-radius: 5px;
+  font-size: 11px;
+}
+
+.pac-testament-tabs button.active {
+  color: #fff;
+  background: var(--navy-color);
+  border-color: var(--navy-color);
+}
+
+.pac-testament-tabs button.active svg,
+.pac-testament-tabs button.active span {
+  color: #fff;
+}
+
+.pac-testament-tabs button.active span {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.pac-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.pac-verse-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 11px;
+  box-shadow: var(--shadow);
+}
+
+.pac-verse-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  color: #fff;
+  background: var(--primary-color);
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.pac-verse-card h3 {
+  margin: 2px 0 8px;
+  color: var(--dark-navy);
+  font-size: 15px;
+}
+
+.pac-verse-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.75;
+  white-space: pre-line;
+}
+
+/* Closing prayer */
+
+.pac-prayer-section {
+  position: relative;
+  padding: 65px 20px;
+  background: linear-gradient(125deg, #030164, #010736);
+  overflow: hidden;
+}
+
+.pac-prayer-section::before {
+  content: "";
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  top: -220px;
+  right: -80px;
+  border: 1px solid rgba(244, 115, 42, 0.25);
+  border-radius: 50%;
+}
+
+.pac-prayer-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.pac-prayer-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 18px;
+  color: #fff;
+  background: var(--primary-color);
+}
+
+.pac-prayer-inner h2 {
+  color: #fff;
+  margin: 12px 0 25px;
+}
+
+.pac-prayer-text {
+  padding: 28px 32px;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 13px;
+}
+
+.pac-prayer-text p {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 15px;
+  line-height: 1.85;
+  margin: 0 0 15px;
+}
+
+.pac-prayer-text strong {
+  display: block;
+  margin-top: 22px;
+  color: #ffad79;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .pac-areas-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pac-contact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pac-video-content-row {
+    gap: 25px;
+  }
+}
+
+@media (max-width: 650px) {
+  .pac-hero {
+    min-height: 250px;
+    padding: 45px 20px;
+  }
+
+  .pac-hero p {
+    font-size: 15px;
+  }
+
+  .pac-welcome {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding-top: 42px;
+    padding-bottom: 42px;
+  }
+
+  .pac-areas-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .pac-area-card {
+    min-height: auto;
+  }
+
+  .pac-video-content-row {
+    grid-template-columns: 1fr;
+    gap: 23px;
+    padding: 38px 0;
+  }
+
+  .pac-video-column,
+  .pac-content-column,
+  .pac-reverse .pac-content-column,
+  .pac-reverse .pac-video-column {
+    order: initial;
+  }
+
+  .pac-video-grid {
+    gap: 9px;
+  }
+
+  .pac-contact-topics {
+    grid-template-columns: 1fr;
+  }
+
+  .pac-contact-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .pac-contact-card {
+    padding: 17px 8px;
+  }
+
+  .pac-contact-card strong {
+    font-size: 12px;
+  }
+
+  .pac-contact-actions {
+    flex-direction: column;
+  }
+
+  .pac-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pac-testament-tabs {
+    flex-direction: column;
+  }
+
+  .pac-testament-tabs button {
+    justify-content: center;
+  }
+
+  .pac-prayer-text {
+    padding: 21px 18px;
+  }
+
+  .pac-prayer-text p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+  .pac-contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

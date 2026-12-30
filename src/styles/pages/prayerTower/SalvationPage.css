@@ -1,0 +1,763 @@
+.sal-page {
+  color: var(--text-color);
+  background: var(--background-color);
+  overflow: hidden;
+}
+
+.sal-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* Hero */
+
+.sal-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 65px 0 62px;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(120deg, #030164 0%, #10105d 65%, #242078 100%);
+}
+
+.sal-hero::before,
+.sal-hero::after {
+  position: absolute;
+  content: "";
+  width: 240px;
+  height: 240px;
+  border: 1px solid rgba(244, 115, 42, 0.3);
+  border-radius: 50%;
+}
+
+.sal-hero::before {
+  top: -125px;
+  left: -65px;
+}
+
+.sal-hero::after {
+  right: -75px;
+  bottom: -155px;
+}
+
+.sal-hero-decoration {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--primary-color);
+}
+
+.sal-hero-decoration-one {
+  top: 25%;
+  left: 15%;
+}
+
+.sal-hero-decoration-two {
+  right: 17%;
+  bottom: 25%;
+}
+
+.sal-hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.sal-hero-label,
+.sal-eyebrow {
+  display: inline-block;
+  color: var(--primary-color);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.sal-hero-label {
+  padding: 8px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 30px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.sal-hero h1 {
+  margin: 17px 0 10px;
+  font-size: clamp(36px, 6vw, 58px);
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.sal-hero-line {
+  width: 75px;
+  height: 4px;
+  margin: 0 auto 19px;
+  border-radius: 5px;
+  background: var(--primary-color);
+}
+
+.sal-hero h2 {
+  margin: 0 0 12px;
+  font-size: clamp(17px, 2.5vw, 23px);
+}
+
+.sal-hero-motto {
+  max-width: 760px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.8;
+  letter-spacing: 0.5px;
+}
+
+.sal-hero-subtitle {
+  margin: 23px 0 0;
+  color: #fff;
+  font-size: 19px;
+  font-weight: 600;
+}
+
+/* Common headings */
+
+.sal-section-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.sal-section-heading h2 {
+  margin: 9px 0;
+  color: var(--heading-color);
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.3;
+}
+
+.sal-section-heading p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+/* Introduction */
+
+.sal-intro-section {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 22px;
+  padding: 55px 0 40px;
+}
+
+.sal-intro-icon,
+.sal-area-icon,
+.sal-contact-icon,
+.sal-invitation-icon,
+.sal-final-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+  background: var(--primary-light);
+  border-radius: 15px;
+}
+
+.sal-intro-icon {
+  width: 62px;
+  height: 62px;
+}
+
+.sal-intro-copy h2 {
+  margin: 8px 0 17px;
+  color: var(--heading-color);
+  font-size: 27px;
+}
+
+.sal-intro-copy p,
+.sal-invitation-copy p {
+  margin: 0 0 15px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.sal-intro-copy strong {
+  color: var(--heading-color);
+}
+
+/* Three areas */
+
+.sal-areas-section {
+  padding: 40px 0 55px;
+}
+
+.sal-areas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.sal-area-card {
+  position: relative;
+  overflow: hidden;
+  padding: 27px 23px;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.sal-area-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+}
+
+.sal-area-number {
+  position: absolute;
+  top: 12px;
+  right: 17px;
+  color: rgba(244, 115, 42, 0.15);
+  font-size: 35px;
+  font-weight: 800;
+}
+
+.sal-area-icon {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 17px;
+}
+
+.sal-area-card h3 {
+  margin: 0 0 11px;
+  color: var(--heading-color);
+  font-size: 19px;
+}
+
+.sal-area-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Invitation */
+
+.sal-invitation-section {
+  margin: 10px 0 50px;
+  padding: 30px;
+  border: 1px solid #f5d6c4;
+  border-left: 5px solid var(--primary-color);
+  border-radius: 13px;
+  background: var(--orange-background);
+}
+
+.sal-invitation-heading {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 20px;
+}
+
+.sal-invitation-icon {
+  width: 58px;
+  height: 58px;
+}
+
+.sal-invitation-heading h2 {
+  margin: 5px 0 0;
+  color: var(--heading-color);
+  font-size: 25px;
+}
+
+.sal-invitation-copy p:last-child {
+  margin-bottom: 0;
+}
+
+/* Videos */
+
+.sal-video-section {
+  padding: 15px 0 55px;
+}
+
+.sal-video-row {
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  align-items: center;
+  gap: 40px;
+  padding: 28px 0;
+}
+
+.sal-video-row + .sal-video-row {
+  margin-top: 20px;
+  border-top: 1px solid var(--border-color);
+}
+
+.sal-video-side {
+  min-width: 0;
+}
+
+.sal-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.sal-video-card {
+  display: block;
+  overflow: hidden;
+  color: var(--heading-color);
+  text-decoration: none;
+  border: 1px solid var(--border-color);
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.sal-video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.sal-video-thumbnail {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #e9e9ef;
+}
+
+.sal-video-thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.sal-video-card:hover img {
+  transform: scale(1.05);
+}
+
+.sal-play-icon {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.sal-video-label {
+  display: block;
+  padding: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.sal-video-content {
+  padding: 20px 5px;
+}
+
+.sal-video-content h2 {
+  margin: 9px 0 13px;
+  color: var(--heading-color);
+  font-size: 27px;
+  line-height: 1.35;
+}
+
+.sal-video-content p {
+  margin: 0 0 18px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.sal-video-accent {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 14px;
+  color: var(--dark-navy);
+  border-radius: 9px;
+  background: var(--primary-light);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.sal-video-accent svg {
+  flex-shrink: 0;
+  color: var(--primary-color);
+}
+
+.sal-video-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 19px;
+  color: var(--primary-dark);
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.sal-video-link:hover {
+  color: var(--navy-color);
+}
+
+/* Contact */
+
+.sal-contact-section {
+  padding: 45px 0 55px;
+  border-top: 1px solid var(--border-color);
+}
+
+.sal-contact-panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.sal-contact-panel {
+  padding: 22px;
+  text-align: center;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--light-background);
+}
+
+.sal-contact-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 12px;
+}
+
+.sal-contact-panel h3 {
+  margin: 0 0 7px;
+  color: var(--heading-color);
+  font-size: 16px;
+}
+
+.sal-contact-panel p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.sal-contact-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.sal-contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.sal-contact-number {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--heading-color);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.sal-contact-number svg {
+  color: var(--primary-color);
+}
+
+.sal-contact-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.sal-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 11px;
+  color: #fff;
+  border-radius: 7px;
+  background: var(--navy-color);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.sal-contact-actions a:hover {
+  background: var(--primary-dark);
+}
+
+/* Bible verses */
+
+.sal-bible-section {
+  padding: 45px 0 55px;
+  border-top: 1px solid var(--border-color);
+}
+
+.sal-testament-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.sal-testament-tabs button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 18px;
+  color: var(--heading-color);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: #fff;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sal-testament-tabs button:hover,
+.sal-testament-tabs button.active {
+  color: #fff;
+  border-color: var(--navy-color);
+  background: var(--navy-color);
+}
+
+.sal-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.sal-verse-card {
+  display: grid;
+  grid-template-columns: 37px 1fr;
+  gap: 13px;
+  padding: 19px;
+  border: 1px solid var(--border-color);
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 3px 13px rgba(3, 1, 100, 0.045);
+}
+
+.sal-verse-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  color: #fff;
+  border-radius: 9px;
+  background: var(--primary-color);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.sal-verse-card h3 {
+  margin: 2px 0 8px;
+  color: var(--heading-color);
+  font-size: 16px;
+}
+
+.sal-verse-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.8;
+  white-space: pre-line;
+}
+
+/* Closing note */
+
+.sal-final-note {
+  margin: 5px 0 55px;
+  padding: 30px;
+  text-align: center;
+  border-radius: 13px;
+  background: var(--orange-background);
+}
+
+.sal-final-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 13px;
+}
+
+.sal-final-note h2 {
+  margin: 0 0 10px;
+  color: var(--heading-color);
+  font-size: 24px;
+}
+
+.sal-final-note p {
+  max-width: 750px;
+  margin: 0 auto 15px;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.sal-final-note span {
+  color: var(--primary-dark);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .sal-video-row {
+    grid-template-columns: 1fr 0.9fr;
+    gap: 24px;
+  }
+
+  .sal-areas-grid {
+    gap: 13px;
+  }
+
+  .sal-area-card {
+    padding: 22px 17px;
+  }
+
+  .sal-contact-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 700px) {
+  .sal-container {
+    width: min(100% - 30px, 560px);
+  }
+
+  .sal-hero {
+    padding: 48px 0;
+  }
+
+  .sal-intro-section {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding-top: 38px;
+  }
+
+  .sal-intro-copy h2 {
+    font-size: 23px;
+  }
+
+  .sal-areas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sal-area-card {
+    padding: 22px;
+  }
+
+  .sal-invitation-section {
+    padding: 22px 18px;
+  }
+
+  .sal-invitation-heading {
+    align-items: flex-start;
+  }
+
+  .sal-invitation-heading h2 {
+    font-size: 21px;
+  }
+
+  .sal-video-row,
+  .sal-video-row-reverse {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .sal-video-row-reverse .sal-video-content {
+    order: 2;
+  }
+
+  .sal-video-row-reverse .sal-video-side {
+    order: 1;
+  }
+
+  .sal-video-content {
+    padding: 10px 2px;
+  }
+
+  .sal-video-content h2 {
+    font-size: 23px;
+  }
+
+  .sal-contact-panels,
+  .sal-contact-list,
+  .sal-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sal-contact-item {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .sal-testament-tabs {
+    flex-direction: column;
+  }
+
+  .sal-testament-tabs button {
+    width: 100%;
+  }
+
+  .sal-final-note {
+    padding: 25px 18px;
+  }
+}
+
+@media (max-width: 420px) {
+  .sal-hero-motto {
+    font-size: 11px;
+  }
+
+  .sal-video-grid {
+    gap: 9px;
+  }
+
+  .sal-video-label {
+    padding: 8px 5px;
+    font-size: 11px;
+  }
+
+  .sal-contact-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .sal-contact-actions {
+    width: 100%;
+  }
+
+  .sal-contact-actions a {
+    justify-content: center;
+    flex: 1;
+  }
+
+  .sal-verse-card {
+    padding: 14px;
+  }
+}

@@ -1,0 +1,1293 @@
+
+/* ==========================================
+   ABOUT US PAGE
+========================================== */
+
+.about-page {
+  background: var(--white);
+  color: var(--text-color);
+}
+
+.about-page-container {
+  padding-top: 48px;
+  padding-bottom: 65px;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+.about-hero {
+  min-height: 390px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--dark-navy);
+}
+
+.about-hero-image {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    110deg,
+    rgba(1, 7, 54, 0.96),
+    rgba(3, 1, 100, 0.62)
+  );
+  background-size: cover;
+  background-position: center;
+}
+
+.about-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(244, 115, 42, 0.2),
+      transparent 30%
+    ),
+    linear-gradient(
+      90deg,
+      rgba(1, 7, 54, 0.2),
+      transparent
+    );
+}
+
+.about-hero-content {
+  position: relative;
+  z-index: 1;
+  padding-top: 65px;
+  padding-bottom: 65px;
+  color: var(--white);
+}
+
+.about-hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 18px;
+  color: #FFD1B5;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+}
+
+.about-hero-label svg {
+  color: var(--primary-color);
+}
+
+.about-hero-content h1 {
+  max-width: 800px;
+  margin: 0 0 17px;
+  color: var(--white);
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 800;
+  line-height: 1.12;
+}
+
+.about-hero-content > p {
+  max-width: 760px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   COMMON SECTION HEADING
+========================================== */
+
+.about-section-heading {
+  max-width: 800px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.about-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--primary-dark);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.about-section-heading h2,
+.about-intro-heading h2,
+.about-commitment-heading h2,
+.about-activities-section h2,
+.about-invitation-section h2,
+.about-visitor-prayer h2 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: clamp(23px, 3vw, 32px);
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.about-section-heading > p {
+  margin: 12px 0 0;
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.about-heading-line {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 11px;
+  margin-top: 19px;
+  color: var(--primary-color);
+}
+
+.about-heading-line span {
+  width: 45px;
+  height: 2px;
+  background: var(--primary-color);
+}
+
+/* ==========================================
+   INTRODUCTION
+========================================== */
+
+.about-introduction {
+  display: grid;
+  grid-template-columns: 0.65fr 1.7fr;
+  gap: 45px;
+  align-items: start;
+  padding-bottom: 45px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.about-intro-heading {
+  position: sticky;
+  top: 110px;
+}
+
+.about-intro-heading h2 {
+  font-size: 29px;
+}
+
+.about-intro-copy p {
+  margin: 0 0 17px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.about-intro-copy p:last-child {
+  margin-bottom: 0;
+}
+
+/* ==========================================
+   COMMITMENT
+========================================== */
+
+.about-commitment-section {
+  margin-top: 45px;
+  padding: 32px;
+  border-radius: 15px;
+  background: var(--light-background);
+}
+
+.about-commitment-heading {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.about-feature-icon,
+.about-activity-icon,
+.about-invitation-icon,
+.about-prayer-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--primary-color);
+}
+
+.about-feature-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 13px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.about-commitment-heading h2 {
+  font-size: 25px;
+}
+
+.about-commitment-heading p {
+  margin: 5px 0 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.about-commitment-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.about-commitment-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 16px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+}
+
+.about-commitment-item > span {
+  flex-shrink: 0;
+  color: var(--primary-dark);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.about-commitment-item p {
+  margin: 0;
+  color: var(--text-color);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* ==========================================
+   MINISTRY ACTIVITIES
+========================================== */
+
+.about-activities-section {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  align-items: start;
+  margin-top: 45px;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.about-activity-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 13px;
+  background: var(--primary-light);
+}
+
+.about-activities-section h2 {
+  margin-bottom: 14px;
+}
+
+.about-activities-section p,
+.about-invitation-section p {
+  margin: 0 0 13px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.about-activities-section p:last-child,
+.about-invitation-section p:last-child {
+  margin-bottom: 0;
+}
+
+/* ==========================================
+   MOTTO
+========================================== */
+
+.about-motto-section {
+  position: relative;
+  margin-top: 42px;
+  padding: 38px 35px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--dark-navy);
+  text-align: center;
+}
+
+.about-motto-section > svg {
+  margin: 0 auto 13px;
+  color: var(--primary-color);
+}
+
+.about-motto-section .about-eyebrow {
+  color: #FFD1B5;
+}
+
+.about-motto-section h2 {
+  max-width: 900px;
+  margin: 0 auto 18px;
+  color: var(--white);
+  font-size: clamp(19px, 2.6vw, 27px);
+  font-weight: 800;
+  line-height: 1.65;
+}
+
+.about-motto-section > p {
+  margin: 0;
+  color: #FFD1B5;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* ==========================================
+   INVITATION
+========================================== */
+
+.about-invitation-section {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 20px;
+  align-items: start;
+  margin-top: 38px;
+  padding: 28px;
+  border: 1px solid #F8D5C1;
+  border-radius: 13px;
+  background: var(--orange-background);
+}
+
+.about-invitation-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 12px;
+  background: var(--white);
+}
+
+.about-invitation-section h2 {
+  margin-bottom: 12px;
+}
+
+/* ==========================================
+   PRAYER CONTACT STRIP
+========================================== */
+
+.about-contact-strip {
+  display: grid;
+  grid-template-columns: 55px 190px 1fr;
+  gap: 17px;
+  align-items: center;
+  margin-top: 22px;
+  padding: 20px 23px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.about-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+.about-contact-copy span,
+.about-contact-copy strong {
+  display: block;
+}
+
+.about-contact-copy span {
+  margin-bottom: 5px;
+  color: var(--dark-navy);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.about-contact-copy strong {
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.about-contact-numbers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px 20px;
+}
+
+.about-contact-numbers a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-color);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.about-contact-numbers a svg {
+  color: var(--primary-color);
+}
+
+.about-contact-numbers a:hover {
+  color: var(--primary-dark);
+}
+
+/* ==========================================
+   VIDEO GALLERY
+========================================== */
+
+.about-video-section {
+  margin-top: 45px;
+  padding: 30px;
+  border-radius: 14px;
+  background: var(--light-background);
+}
+
+.about-video-heading {
+  margin-bottom: 22px;
+}
+
+.about-video-heading > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 7px;
+  color: var(--primary-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.about-video-heading h3 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.about-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.about-video-card {
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.about-video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: var(--dark-navy);
+}
+
+.about-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ==========================================
+   LEFT-RIGHT VIDEO AND CONTENT LAYOUT
+========================================== */
+
+.about-feature-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+  margin-bottom: 45px;
+}
+
+.about-feature-video {
+  min-width: 0;
+}
+
+.about-feature-video .about-video-section {
+  margin-top: 0;
+  padding: 22px;
+}
+
+.about-feature-video .about-video-grid {
+  gap: 12px;
+}
+
+.about-feature-video .about-video-heading h3 {
+  font-size: 20px;
+}
+
+.about-feature-content {
+  min-width: 0;
+}
+
+.about-feature-content h2 {
+  margin: 0 0 16px;
+  color: var(--dark-navy);
+  font-size: clamp(24px, 3vw, 31px);
+  font-weight: 800;
+}
+
+.about-feature-content > p {
+  margin: 0 0 13px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.about-feature-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 17px;
+  margin-top: 22px;
+  padding-top: 17px;
+  border-top: 1px solid var(--border-color);
+}
+
+.about-feature-highlights span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--dark-navy);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.about-feature-highlights svg {
+  color: var(--primary-color);
+}
+
+.about-feature-row-reverse {
+  margin-top: 45px;
+}
+
+/* ==========================================
+   TESTIMONIAL SECTION
+========================================== */
+
+.about-testimonial-section {
+  margin: 48px 0;
+  padding: 32px;
+  border-radius: 15px;
+  background: var(--light-background);
+}
+
+.about-testimonial-heading {
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.about-testimonial-heading h2 {
+  margin: 0 0 8px;
+  color: var(--dark-navy);
+  font-size: clamp(23px, 3vw, 30px);
+  font-weight: 800;
+}
+
+.about-testimonial-heading p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.about-testimonial-content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.about-testimonial-card {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+  transition: 0.25s ease;
+}
+
+.about-testimonial-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--primary-color);
+}
+
+.about-testimonial-photo {
+  height: 165px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--primary-light);
+}
+
+.about-testimonial-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.about-testimonial-info h3 {
+  margin: 0 0 7px;
+  color: var(--dark-navy);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.about-testimonial-info > p {
+  margin: 0 0 17px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.about-testimonial-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border-radius: 7px;
+  background: var(--dark-navy);
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.about-testimonial-link:hover {
+  background: var(--primary-color);
+}
+
+/* ==========================================
+   BIBLE TESTAMENT TABS
+========================================== */
+
+.about-bible-section {
+  margin-top: 55px;
+  padding: 45px 25px;
+  border-radius: 15px;
+  background: var(--light-background);
+}
+
+.about-bible-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 28px auto 30px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.about-bible-tabs button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 25px;
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.about-bible-tabs button span {
+  padding: 4px 9px;
+  border-radius: 20px;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.about-bible-tabs button:hover,
+.about-bible-tabs button.active {
+  color: var(--primary-dark);
+}
+
+.about-bible-tabs button.active::after {
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 3px;
+  border-radius: 5px 5px 0 0;
+  background: var(--primary-color);
+  content: "";
+}
+
+.about-verse-group {
+  max-width: var(--container-width);
+  margin: 0 auto;
+}
+
+.about-verse-group > h3 {
+  margin-bottom: 20px;
+  color: var(--navy-color);
+  font-size: 17px;
+  text-align: center;
+}
+
+.about-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.about-verse-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 18px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  background: var(--white);
+  box-shadow: var(--shadow);
+  transition: 0.25s ease;
+}
+
+.about-verse-card:hover {
+  border-color: var(--primary-color);
+  transform: translateY(-3px);
+}
+
+.about-verse-number {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.about-verse-card h4 {
+  margin: 2px 0 7px;
+  color: var(--navy-color);
+  font-size: 14px;
+}
+
+.about-verse-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   LEFT-RIGHT CONTACT SECTION
+========================================== */
+
+.about-contact-section {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 28px;
+  align-items: stretch;
+  margin: 48px 0;
+}
+
+.about-contact-details {
+  padding: 28px;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.about-contact-details h2 {
+  margin: 0 0 10px;
+  color: var(--dark-navy);
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.about-contact-description {
+  margin: 0 0 22px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-contact-number-list {
+  display: grid;
+  gap: 11px;
+}
+
+.about-contact-number {
+  display: grid;
+  grid-template-columns: 42px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  background: var(--light-background);
+}
+
+.about-contact-number-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+.about-contact-number-info span {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--text-secondary);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.about-contact-number-info strong {
+  color: var(--dark-navy);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.about-contact-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.about-contact-actions a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 35px;
+  height: 35px;
+  border-radius: 8px;
+  background: var(--white);
+  color: var(--primary-dark);
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.about-contact-actions a:hover {
+  background: var(--primary-color);
+  color: var(--white);
+}
+
+.about-contact-email {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 18px;
+  color: var(--primary-dark);
+}
+
+.about-contact-email a {
+  color: var(--dark-navy);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.about-contact-message {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  min-height: 100%;
+  padding: 34px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--dark-navy);
+  color: var(--white);
+}
+
+.about-contact-message-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 23px;
+  border-radius: 13px;
+  background: rgba(244, 115, 42, 0.16);
+  color: var(--primary-color);
+}
+
+.about-contact-message > span {
+  margin-bottom: 9px;
+  color: #FFD1B5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.about-contact-message h3 {
+  max-width: 350px;
+  margin: 0 0 13px;
+  color: var(--white);
+  font-size: 27px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.about-contact-message > p {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 24px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-contact-cta {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 19px;
+  border-radius: 8px;
+  background: var(--primary-color);
+  color: var(--white);
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.about-contact-cta:hover {
+  background: var(--primary-dark);
+}
+
+.about-contact-message-decoration {
+  position: absolute;
+  right: -18px;
+  bottom: -20px;
+  color: rgba(244, 115, 42, 0.12);
+  transform: rotate(-12deg);
+}
+
+/* ==========================================
+   VISITOR PRAYER
+========================================== */
+
+.about-visitor-prayer {
+  position: relative;
+  margin-top: 55px;
+  padding: 40px;
+  overflow: hidden;
+  border-radius: 15px;
+  background: var(--dark-navy);
+}
+
+.about-visitor-prayer::after {
+  content: "";
+  position: absolute;
+  right: -75px;
+  bottom: -100px;
+  width: 230px;
+  height: 230px;
+  border: 30px solid rgba(244, 115, 42, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.about-prayer-icon {
+  width: 57px;
+  height: 57px;
+  margin-bottom: 18px;
+  border-radius: 13px;
+  background: rgba(244, 115, 42, 0.15);
+  color: var(--primary-color);
+}
+
+.about-visitor-prayer .about-eyebrow {
+  color: #FFD1B5;
+}
+
+.about-visitor-prayer h2 {
+  max-width: 800px;
+  margin-bottom: 23px;
+  color: var(--white);
+}
+
+.about-prayer-copy {
+  position: relative;
+  z-index: 1;
+}
+
+.about-prayer-copy p {
+  margin: 0 0 15px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.about-prayer-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.about-prayer-copy strong {
+  color: #FFD1B5;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 950px) {
+  .about-introduction {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .about-intro-heading {
+    position: static;
+  }
+
+  .about-contact-strip {
+    grid-template-columns: 50px 1fr;
+  }
+
+  .about-contact-numbers {
+    grid-column: 1 / -1;
+  }
+
+  .about-feature-row {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .about-feature-row-reverse .about-feature-content {
+    order: 1;
+  }
+
+  .about-feature-row-reverse .about-feature-video {
+    order: 2;
+  }
+
+  .about-contact-section {
+    grid-template-columns: 1fr;
+  }
+
+  .about-contact-message {
+    min-height: 300px;
+  }
+
+  .about-testimonial-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .about-hero {
+    min-height: 330px;
+  }
+
+  .about-hero-content {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+
+  .about-hero-content > p {
+    font-size: 14px;
+  }
+
+  .about-page-container {
+    padding-top: 32px;
+    padding-bottom: 40px;
+  }
+
+  .about-commitment-section {
+    padding: 22px 17px;
+  }
+
+  .about-commitment-grid,
+  .about-video-grid,
+  .about-verse-list {
+    grid-template-columns: 1fr;
+  }
+
+  .about-commitment-heading {
+    align-items: flex-start;
+  }
+
+  .about-activities-section,
+  .about-invitation-section {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .about-motto-section {
+    padding: 30px 20px;
+  }
+
+  .about-contact-strip {
+    padding: 17px;
+  }
+
+  .about-contact-numbers {
+    grid-template-columns: 1fr;
+  }
+
+  .about-video-section {
+    padding: 20px 15px;
+  }
+
+  .about-visitor-prayer {
+    padding: 28px 20px;
+  }
+
+  .about-verse-card {
+    padding: 14px;
+  }
+
+  .about-feature-video .about-video-section {
+    padding: 17px 13px;
+  }
+
+  .about-feature-video .about-video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-feature-content > p {
+    font-size: 14px;
+  }
+
+  .about-testimonial-section {
+    padding: 22px 14px;
+  }
+
+  .about-testimonial-card {
+    grid-template-columns: 110px 1fr;
+    gap: 14px;
+    padding: 14px;
+  }
+
+  .about-testimonial-photo {
+    height: 140px;
+  }
+
+  .about-testimonial-info h3 {
+    font-size: 16px;
+  }
+
+  .about-testimonial-info > p {
+    font-size: 12px;
+  }
+
+  .about-bible-section {
+    padding: 30px 12px;
+  }
+
+  .about-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-bible-tabs {
+    gap: 0;
+  }
+
+  .about-bible-tabs button {
+    gap: 6px;
+    padding: 13px 12px;
+    font-size: 12px;
+  }
+
+  .about-bible-tabs button span {
+    font-size: 10px;
+  }
+
+  .about-contact-details {
+    padding: 20px 15px;
+  }
+
+  .about-contact-details h2 {
+    font-size: 23px;
+  }
+
+  .about-contact-number {
+    grid-template-columns: 38px 1fr auto;
+    gap: 8px;
+    padding: 10px 8px;
+  }
+
+  .about-contact-number-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .about-contact-number-info strong {
+    font-size: 12px;
+  }
+
+  .about-contact-actions {
+    gap: 4px;
+  }
+
+  .about-contact-actions a {
+    width: 31px;
+    height: 31px;
+  }
+
+  .about-contact-message {
+    min-height: 280px;
+    padding: 25px 20px;
+  }
+
+  .about-contact-message h3 {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 420px) {
+  .about-testimonial-card {
+    grid-template-columns: 1fr;
+  }
+
+  .about-testimonial-photo {
+    width: 150px;
+    height: 160px;
+    margin: 0 auto;
+  }
+
+  .about-testimonial-info {
+    text-align: center;
+  }
+
+  .about-testimonial-link {
+    justify-content: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .about-verse-card,
+  .about-testimonial-card {
+    transition: none;
+  }
+
+  .about-verse-card:hover,
+  .about-testimonial-card:hover {
+    transform: none;
+  }
+}
