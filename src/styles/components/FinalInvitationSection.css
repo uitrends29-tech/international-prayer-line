@@ -1,4 +1,4 @@
-﻿
+
 /* ==========================================
    FINAL INVITATION SECTION
 ========================================== */
@@ -218,7 +218,7 @@
 }
 
 .final-invitation-reminders p::before {
-  content: "âœ¦";
+  content: "\2726";
   position: absolute;
   left: 0;
   top: 0;
@@ -252,7 +252,7 @@
 
 .final-invitation-blessing::before,
 .final-invitation-blessing::after {
-  content: "âœ¦";
+  content: "\2726"; /* ✦ */
   position: absolute;
   color: var(--primary-color);
   opacity: 0.55;

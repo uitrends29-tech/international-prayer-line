@@ -1,7 +1,7 @@
-﻿
+
 /* =========================================
    CHILDREN BLESSING PAGE
-   Orange â€¢ Navy â€¢ White
+   Orange • Navy • White
 ========================================= */
 
 .cb-page {
@@ -695,7 +695,7 @@
   position: absolute;
   right: 22px;
   bottom: -30px;
-  content: "âœ";
+  content: "\2726";
   color: rgba(3, 1, 100, 0.045);
   font-size: 163.12px;
   font-weight: 800;
