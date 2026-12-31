@@ -1,4 +1,4 @@
-
+﻿
 .divine-peace-page {
   color: var(--text-color, #010736);
   background: #fff;
@@ -44,7 +44,7 @@
 .divine-peace-small-label {
   display: inline-block;
   color: var(--primary-color, #f4732a);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -76,7 +76,7 @@
 .divine-peace-hero-content > p {
   margin: 0 0 10px;
   color: #fff;
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -86,7 +86,7 @@
   max-width: 780px;
   margin: 0 auto;
   color: rgba(255, 255, 255, 0.85);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.8;
   letter-spacing: 0.5px;
 }
@@ -105,7 +105,7 @@
 
 .divine-peace-section-heading > span {
   color: var(--primary-color, #f4732a);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -131,7 +131,7 @@
 .divine-peace-intro-copy p {
   margin: 0 0 17px;
   color: var(--text-secondary, #555b75);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -196,7 +196,7 @@
 
 .divine-peace-area-number {
   color: rgba(3, 1, 100, 0.2);
-  font-size: 24px;
+  font-size: 27px;
   font-weight: 800;
 }
 
@@ -215,7 +215,7 @@
   z-index: 1;
   margin: 0 0 10px;
   color: var(--navy-color, #030164);
-  font-size: 17px;
+  font-size: 19.12px;
 }
 
 .divine-peace-area-card p {
@@ -223,7 +223,7 @@
   z-index: 1;
   margin: 0;
   color: var(--text-secondary, #555b75);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.75;
 }
 
@@ -265,13 +265,13 @@
 .divine-peace-contact-heading h2 {
   margin: 0 0 3px;
   color: #fff;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
 }
 
 .divine-peace-contact-heading span {
   color: rgba(255, 255, 255, 0.75);
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .divine-peace-contact-list {
@@ -293,7 +293,7 @@
 
 .divine-peace-contact-number {
   color: var(--dark-navy, #010736);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   white-space: nowrap;
 }
@@ -315,7 +315,7 @@
   border: 1px solid var(--border-color, #e5e7ef);
   border-radius: 7px;
   background: #fff;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   text-decoration: none;
   transition: all 0.2s ease;
@@ -408,7 +408,7 @@
 .divine-peace-video-copy p {
   margin: 0 0 13px;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.85;
   text-align: justify;
 }
@@ -437,7 +437,7 @@
   border: 1px solid var(--border-color, #e5e7ef);
   border-radius: 8px;
   background: #fff;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 700;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -482,20 +482,20 @@
   color: var(--primary-dark, #d95b19);
   border-radius: 8px;
   background: var(--primary-light, #fff0e7);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
 .divine-peace-verse-card h3 {
   margin: 2px 0 7px;
   color: var(--navy-color, #030164);
-  font-size: 15px;
+  font-size: 16.88px;
 }
 
 .divine-peace-verse-card p {
   margin: 0;
   color: var(--text-secondary, #555b75);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.75;
   white-space: pre-line;
 }
@@ -545,7 +545,7 @@
 .divine-peace-prayer-copy p {
   margin: 0 0 16px;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -598,7 +598,7 @@
   }
 
   .divine-peace-intro-copy p {
-    font-size: 14px;
+    font-size: 15.75px;
     line-height: 1.8;
     text-align: left;
   }
@@ -617,11 +617,11 @@
   }
 
   .divine-peace-area-card h3 {
-    font-size: 15px;
+    font-size: 16.88px;
   }
 
   .divine-peace-area-card p {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .divine-peace-contact-list {
@@ -649,11 +649,11 @@
   }
 
   .divine-peace-video-copy h2 {
-    font-size: 24px;
+    font-size: 27px;
   }
 
   .divine-peace-video-copy p {
-    font-size: 13px;
+    font-size: 14.62px;
     text-align: left;
   }
 
@@ -670,7 +670,7 @@
   }
 
   .divine-peace-prayer-copy p {
-    font-size: 13px;
+    font-size: 14.62px;
     text-align: left;
   }
 }
@@ -767,7 +767,7 @@
   display: inline-block;
   margin-bottom: 15px;
   color: #ffb17e;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -783,7 +783,7 @@
   border-radius: 30px;
   background: rgba(255, 255, 255, 0.08);
   color: #ffffff;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   letter-spacing: 1.2px;
 }
@@ -813,7 +813,7 @@
   max-width: 720px;
   margin: 0;
   color: rgba(255, 255, 255, 0.86);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.8;
 }
 
@@ -828,7 +828,7 @@
   border-radius: 5px;
   background: #f4732a;
   color: #ffffff;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   text-decoration: none;
   transition: 0.25s ease;
@@ -909,11 +909,11 @@
   }
 
   .divine-peace-hero-content h1 {
-    font-size: 32px;
+    font-size: 36px;
   }
 
   .divine-peace-hero-content p {
-    font-size: 14px;
+    font-size: 15.75px;
   }
 
   .divine-peace-hero-controls {
@@ -929,16 +929,16 @@
   }
 
   .divine-peace-eyebrow {
-    font-size: 10px;
+    font-size: 11.25px;
     letter-spacing: 1.3px;
   }
 
   .divine-peace-slide-label {
-    font-size: 10px;
+    font-size: 11.25px;
   }
 
   .divine-peace-hero-content h1 {
-    font-size: 27px;
+    font-size: 30.38px;
   }
 
   .divine-peace-hero-line {
@@ -948,7 +948,7 @@
   .divine-peace-hero-button {
     margin-top: 20px;
     padding: 11px 17px;
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .divine-peace-hero-controls {
@@ -962,3 +962,4 @@
     height: 31px;
   }
 }
+

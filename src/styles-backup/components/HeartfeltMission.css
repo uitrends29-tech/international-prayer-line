@@ -1,0 +1,376 @@
+
+/* ==========================================
+   HEARTFELT MISSION SECTION
+========================================== */
+
+.heartfelt-mission-section {
+  padding: 42px 0 48px;
+  background: var(--light-background);
+  color: var(--dark-navy);
+}
+
+.heartfelt-mission-container {
+  width: min(var(--container-width), calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.mission-heading {
+  max-width: 780px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.mission-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: var(--primary-color);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.mission-heading h2 {
+  margin: 0 0 13px;
+  color: var(--heading-color);
+  font-size: clamp(27px, 3.5vw, 39px);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.mission-heading h2 span {
+  display: block;
+  color: var(--primary-color);
+}
+
+.mission-intro {
+  max-width: 740px;
+  margin: 0 auto;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.mission-intro-secondary {
+  margin-top: 9px;
+}
+
+/* ==========================================
+   MISSION SUBHEADING
+========================================== */
+
+.mission-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.mission-list-heading h3 {
+  margin: 0;
+  flex-shrink: 0;
+  color: var(--navy-color);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.mission-list-line {
+  width: 55px;
+  height: 1px;
+  background: var(--border-color);
+}
+
+/* ==========================================
+   PRAYER GROUP GRID
+========================================== */
+
+.mission-prayer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.mission-prayer-card {
+  position: relative;
+  overflow: hidden;
+  min-height: 165px;
+  padding: 17px 18px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.mission-prayer-card::after {
+  content: "";
+  position: absolute;
+  right: -27px;
+  bottom: -34px;
+  width: 85px;
+  height: 85px;
+  border: 1px solid var(--primary-light);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.mission-prayer-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary-color);
+  box-shadow: var(--shadow-hover);
+}
+
+/* CARD TOP */
+
+.mission-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.mission-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  color: var(--primary-color);
+  background: var(--primary-light);
+  border-radius: 11px;
+  transition: 0.25s ease;
+}
+
+.mission-prayer-card:hover .mission-card-icon {
+  color: var(--white);
+  background: var(--primary-color);
+}
+
+.mission-card-number {
+  color: var(--text-secondary);
+  opacity: 0.55;
+  font-size: 19px;
+  font-weight: 800;
+}
+
+/* CARD CONTENT */
+
+.mission-prayer-card h3 {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 7px;
+  color: var(--heading-color);
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 750;
+}
+
+.mission-prayer-card p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+/* ==========================================
+   CLOSING MESSAGE
+========================================== */
+
+.mission-closing {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 23px;
+  padding: 19px 21px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--primary-color);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.mission-closing-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 12px;
+}
+
+.mission-closing-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.mission-closing-content h3 {
+  margin: 0 0 6px;
+  color: var(--heading-color);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.mission-closing-content p {
+  margin: 0 0 5px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.mission-closing-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* CONTACT LINK */
+
+.mission-contact-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  flex-shrink: 0;
+  padding: 11px 15px;
+  color: var(--white);
+  background: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 750;
+  transition: 0.25s ease;
+}
+
+.mission-contact-link:hover {
+  color: var(--white);
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+  .mission-prayer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .mission-closing {
+    flex-wrap: wrap;
+  }
+
+  .mission-contact-link {
+    margin-left: 68px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 560px) {
+  .heartfelt-mission-section {
+    padding: 30px 0 35px;
+  }
+
+  .heartfelt-mission-container {
+    width: calc(100% - 28px);
+  }
+
+  .mission-heading {
+    margin-bottom: 23px;
+  }
+
+  .mission-heading h2 {
+    font-size: 27px;
+  }
+
+  .mission-intro {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .mission-list-heading {
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+
+  .mission-list-heading h3 {
+    font-size: 15px;
+  }
+
+  .mission-list-line {
+    width: 25px;
+  }
+
+  .mission-prayer-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .mission-prayer-card {
+    min-height: auto;
+    padding: 14px 15px;
+  }
+
+  .mission-card-top {
+    margin-bottom: 9px;
+  }
+
+  .mission-card-icon {
+    width: 38px;
+    height: 38px;
+  }
+
+  .mission-prayer-card h3 {
+    font-size: 14px;
+  }
+
+  .mission-prayer-card p {
+    font-size: 12px;
+  }
+
+  .mission-closing {
+    align-items: flex-start;
+    gap: 12px;
+    padding: 15px;
+  }
+
+  .mission-closing-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .mission-closing-content {
+    flex-basis: calc(100% - 56px);
+  }
+
+  .mission-closing-content h3 {
+    font-size: 14px;
+  }
+
+  .mission-closing-content p {
+    font-size: 12px;
+  }
+
+  .mission-contact-link {
+    width: 100%;
+    margin: 3px 0 0;
+  }
+}

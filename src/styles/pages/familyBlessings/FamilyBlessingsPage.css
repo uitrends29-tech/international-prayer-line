@@ -1,4 +1,4 @@
-
+﻿
 .fb-page {
   color: var(--text-color, #010736);
   background: var(--background-color, #fff);
@@ -125,7 +125,7 @@
 .fb-video-copy p {
   margin: 0 0 15px;
   color: var(--text-secondary, #555B75);
-  font-size: 1rem;
+  font-size: 1.12rem;
   line-height: 1.85;
   text-align: justify;
 }
@@ -204,7 +204,7 @@
 
 .fb-area-number {
   color: rgba(3,1,100,.23);
-  font-size: 1.65rem;
+  font-size: 1.86rem;
   font-weight: 850;
   letter-spacing: 1px;
 }
@@ -222,7 +222,7 @@
 .fb-area-card h3 {
   margin: 0 0 10px;
   color: var(--navy-color, #030164);
-  font-size: 1.12rem;
+  font-size: 1.26rem;
   font-weight: 800;
   line-height: 1.4;
 }
@@ -287,7 +287,7 @@
 .fb-video-heading h2 {
   margin: 0;
   color: var(--navy-color, #030164);
-  font-size: 1.2rem;
+  font-size: 1.35rem;
   font-weight: 800;
 }
 
@@ -329,7 +329,7 @@
 .fb-video-copy h2 {
   margin: 0 0 14px;
   color: var(--navy-color, #030164);
-  font-size: 1.3rem;
+  font-size: 1.46rem;
   line-height: 1.4;
 }
 
@@ -861,7 +861,7 @@
 .fb-hero-eyebrow {
   margin-bottom: 15px;
   color: #ffb17e;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -877,7 +877,7 @@
   border-radius: 30px;
   background: rgba(255,255,255,0.08);
   color: #ffffff;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   letter-spacing: 1.2px;
 }
@@ -914,7 +914,7 @@
   max-width: 720px;
   margin: 0;
   color: rgba(255,255,255,0.86);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.8;
 }
 
@@ -929,7 +929,7 @@
   border-radius: 5px;
   background: #f4732a;
   color: #ffffff;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   text-decoration: none;
   transition: 0.25s ease;
@@ -1010,11 +1010,11 @@
   }
 
   .fb-hero-content h1 {
-    font-size: 32px;
+    font-size: 36px;
   }
 
   .fb-hero-content > p {
-    font-size: 14px;
+    font-size: 15.75px;
   }
 
   .fb-hero-controls {
@@ -1030,16 +1030,16 @@
   }
 
   .fb-hero-eyebrow {
-    font-size: 10px;
+    font-size: 11.25px;
     letter-spacing: 1.3px;
   }
 
   .fb-hero-label {
-    font-size: 10px;
+    font-size: 11.25px;
   }
 
   .fb-hero-content h1 {
-    font-size: 27px;
+    font-size: 30.38px;
   }
 
   .fb-hero-divider {
@@ -1049,7 +1049,7 @@
   .fb-hero-button {
     margin-top: 20px;
     padding: 11px 17px;
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .fb-hero-controls {
@@ -1063,3 +1063,4 @@
     height: 31px;
   }
 }
+

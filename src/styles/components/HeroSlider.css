@@ -1,4 +1,4 @@
-
+﻿
 /* ==========================================
    HERO IMAGE SLIDER
 ========================================== */
@@ -151,7 +151,7 @@
   background: rgba(1, 7, 54, 0.4);
   color: var(--white);
 
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 700;
   letter-spacing: 1px;
 }
@@ -236,3 +236,4 @@
     transition: none;
   }
 }
+

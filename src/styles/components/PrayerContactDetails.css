@@ -1,4 +1,4 @@
-
+﻿
 /* ==========================================
    CONTACT DETAILS SECTION
 ========================================== */
@@ -29,7 +29,7 @@
   gap: 8px;
   margin-bottom: 10px;
   color: var(--primary-color);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1.4px;
 }
@@ -46,7 +46,7 @@
 .contact-section-header p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.7;
 }
 
@@ -105,7 +105,7 @@
   display: block;
   margin-bottom: 5px;
   color: var(--primary-dark);
-  font-size: 9px;
+  font-size: 10.12px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -113,7 +113,7 @@
 .contact-column-heading h3 {
   margin: 0;
   color: var(--heading-color);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.5;
   font-weight: 800;
 }
@@ -140,7 +140,7 @@
 
 .contact-detail-link {
   color: var(--text-color);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
@@ -176,7 +176,7 @@
   justify-content: space-between;
   gap: 5px;
   color: var(--text-color);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 650;
   text-decoration: none;
   overflow-wrap: anywhere;
@@ -205,7 +205,7 @@
 .contact-address-content h4 {
   margin: 0;
   color: var(--navy-color);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.5;
   font-weight: 800;
 }
@@ -213,7 +213,7 @@
 .contact-address-content p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 11.5px;
+  font-size: 12.94px;
   line-height: 1.85;
 }
 
@@ -227,7 +227,7 @@
   margin: 0;
   color: var(--navy-color);
   font-family: "Playfair Display", serif;
-  font-size: 20px;
+  font-size: 22.5px;
   line-height: 1.4;
   font-weight: 700;
 }
@@ -243,7 +243,7 @@
 .contact-founder-content p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 10px;
+  font-size: 11.25px;
   line-height: 1.7;
   font-weight: 750;
 }
@@ -272,7 +272,7 @@
 .contact-availability-note p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 11.5px;
+  font-size: 12.94px;
   line-height: 1.75;
 }
 
@@ -355,19 +355,19 @@
   }
 
   .contact-detail-link {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .contact-email-row {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .contact-address-content p {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .contact-founder-content h4 {
-    font-size: 19px;
+    font-size: 21.38px;
   }
 
   .contact-availability-note {
@@ -375,6 +375,7 @@
   }
 
   .contact-availability-note p {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 }
+

@@ -1,4 +1,4 @@
-
+﻿
 /* ==========================================
    PRAYER REQUEST WELCOME SECTION
 ========================================== */
@@ -28,7 +28,7 @@
   gap: 8px;
   margin-bottom: 10px;
   color: var(--primary-color);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.4px;
 }
@@ -61,7 +61,7 @@
 .prayer-welcome-highlight h3 {
   margin: 0;
   color: var(--dark-navy);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
@@ -89,7 +89,7 @@
   display: inline-block;
   margin-bottom: 15px;
   color: var(--primary-color);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1.4px;
 }
@@ -105,7 +105,7 @@
   margin: 0;
   padding-left: 19px;
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.75;
 }
 
@@ -123,14 +123,14 @@
 .prayer-welcome-hope {
   margin: 0 0 12px;
   color: var(--primary-color);
-  font-size: 17px;
+  font-size: 19.12px;
   font-weight: 800;
 }
 
 .prayer-welcome-invitation {
   margin: 0 0 10px;
   color: var(--dark-navy);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.7;
 }
 
@@ -142,7 +142,7 @@
 .prayer-welcome-description {
   margin: 0 0 9px;
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.75;
 }
 
@@ -206,7 +206,7 @@
   z-index: 1;
   margin-bottom: 10px;
   color: #FFB88F;
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1.4px;
 }
@@ -216,7 +216,7 @@
   z-index: 1;
   margin: 0 0 13px;
   color: var(--white);
-  font-size: 23px;
+  font-size: 25.88px;
   line-height: 1.35;
   font-weight: 800;
 }
@@ -231,7 +231,7 @@
   z-index: 1;
   margin: 0 0 20px;
   color: rgba(255, 255, 255, 0.84);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.75;
 }
 
@@ -248,7 +248,7 @@
   border: 1px solid var(--primary-color);
   border-radius: 7px;
   color: var(--white);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 750;
   text-align: center;
   transition: 0.25s ease;
@@ -281,7 +281,7 @@
 .prayer-support-heading h3 {
   margin: 0;
   color: var(--dark-navy);
-  font-size: 17px;
+  font-size: 19.12px;
   font-weight: 800;
   text-align: center;
 }
@@ -330,7 +330,7 @@
 .prayer-support-item h4 {
   margin: 1px 0 5px;
   color: var(--dark-navy);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.4;
   font-weight: 800;
 }
@@ -338,7 +338,7 @@
 .prayer-support-item p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 11px;
+  font-size: 12.38px;
   line-height: 1.65;
 }
 
@@ -371,14 +371,14 @@
 .prayer-important-note h3 {
   margin: 0 0 5px;
   color: var(--dark-navy);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
 .prayer-important-note p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.7;
 }
 
@@ -430,7 +430,7 @@
   display: block;
   margin-bottom: 4px;
   color: #FFB88F;
-  font-size: 9px;
+  font-size: 10.12px;
   font-weight: 800;
   letter-spacing: 1.2px;
 }
@@ -438,14 +438,14 @@
 .prayer-helpline-heading h3 {
   margin: 0 0 4px;
   color: var(--white);
-  font-size: 19px;
+  font-size: 21.38px;
   font-weight: 800;
 }
 
 .prayer-helpline-heading p {
   margin: 0;
   color: rgba(255, 255, 255, 0.78);
-  font-size: 11px;
+  font-size: 12.38px;
   line-height: 1.6;
 }
 
@@ -471,7 +471,7 @@
   display: block;
   margin-bottom: 10px;
   color: var(--white);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   white-space: nowrap;
 }
@@ -491,7 +491,7 @@
   color: var(--white);
   background: var(--primary-color);
   border-radius: 5px;
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 700;
   transition: 0.2s ease;
 }
@@ -542,7 +542,7 @@
   }
 
   .prayer-welcome-side h3 {
-    font-size: 21px;
+    font-size: 23.62px;
   }
 
   .prayer-support-heading {
@@ -550,7 +550,7 @@
   }
 
   .prayer-support-heading h3 {
-    font-size: 14px;
+    font-size: 15.75px;
   }
 
   .prayer-support-heading span {
@@ -564,7 +564,7 @@
   }
 
   .prayer-welcome-header > h2 {
-    font-size: 27px;
+    font-size: 30.38px;
   }
 
   .prayer-welcome-highlight {
@@ -573,7 +573,7 @@
   }
 
   .prayer-welcome-highlight h3 {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .prayer-support-grid {
@@ -596,7 +596,7 @@
   }
 
   .prayer-helpline-heading h3 {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .prayer-helpline-numbers {
@@ -613,7 +613,7 @@
 
   .prayer-helpline-number > strong {
     margin: 0;
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .prayer-number-actions {
@@ -624,3 +624,4 @@
     padding: 7px;
   }
 }
+

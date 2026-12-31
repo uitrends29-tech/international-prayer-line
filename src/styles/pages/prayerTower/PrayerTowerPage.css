@@ -1,4 +1,4 @@
-
+﻿
 /* ==========================================
    PRAYER TOWER PAGE
    Orange + Navy + White Theme
@@ -61,7 +61,7 @@
   border: 1px solid rgba(255,255,255,.25);
   border-radius: 30px;
   color: #ffe0ca;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   letter-spacing: 1px;
 }
@@ -86,7 +86,7 @@
   max-width: 750px;
   margin: 0 auto 24px;
   color: #f1efff;
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.8;
 }
 
@@ -100,7 +100,7 @@
   border-radius: 7px;
   background: var(--primary-color);
   color: #fff;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   text-decoration: none;
   transition: .25s ease;
@@ -121,7 +121,7 @@
   display: block;
   margin-bottom: 8px;
   color: var(--primary-dark);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.2px;
   line-height: 1.5;
@@ -141,7 +141,7 @@
 .pt-intro-content > p {
   margin: 0 0 13px;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.8;
 }
 
@@ -230,7 +230,7 @@
 .pt-video-heading h3 {
   margin: 0;
   color: var(--heading-color);
-  font-size: 19px;
+  font-size: 21.38px;
   font-weight: 800;
   line-height: 1.35;
 }
@@ -308,7 +308,7 @@
 .pt-video-caption h4 {
   margin: 0;
   color: var(--text-primary);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 750;
   line-height: 1.4;
 }
@@ -321,7 +321,7 @@
   padding-top: 12px;
   border-top: 1px solid var(--border-color);
   color: var(--text-secondary);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 600;
 }
 
@@ -379,14 +379,14 @@
   border-radius: 7px;
   background: var(--primary-light);
   color: var(--primary-dark);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 850;
 }
 
 .pt-purpose-item p {
   margin: 2px 0 0;
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.55;
 }
 
@@ -421,14 +421,14 @@
 .pt-content-highlights h3 {
   margin: 0 0 3px;
   color: var(--heading-color);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
 }
 
 .pt-content-highlights p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 11px;
+  font-size: 12.38px;
   line-height: 1.5;
 }
 
@@ -490,13 +490,13 @@
   display: block;
   margin-bottom: 3px;
   color: var(--navy-color);
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .pt-partner-decoration p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 11px;
+  font-size: 12.38px;
   line-height: 1.5;
 }
 
@@ -511,7 +511,7 @@
   border-radius: 7px;
   background: var(--primary-color);
   color: var(--white);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   text-decoration: none;
   transition: .25s ease;
@@ -578,7 +578,7 @@
 .pt-section-heading > p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.7;
 }
 
@@ -646,13 +646,13 @@
 
 .pt-testimony-option strong {
   color: var(--navy-color);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.4;
 }
 
 .pt-testimony-option small {
   color: var(--text-secondary);
-  font-size: 11px;
+  font-size: 12.38px;
   line-height: 1.4;
 }
 
@@ -688,20 +688,20 @@
 .pt-selected-testimony h3 {
   margin: 0 0 7px;
   color: var(--navy-color);
-  font-size: 21px;
+  font-size: 23.62px;
   font-weight: 850;
 }
 
 .pt-selected-testimony h4 {
   margin: 0 0 11px;
   color: var(--primary-dark);
-  font-size: 13px;
+  font-size: 14.62px;
 }
 
 .pt-selected-testimony > p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.75;
 }
 
@@ -747,14 +747,14 @@
 .pt-contact-card-heading h3 {
   margin: 0 0 4px;
   color: var(--navy-color);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 850;
 }
 
 .pt-contact-card-heading p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 11px;
+  font-size: 12.38px;
 }
 
 .pt-contact-list {
@@ -789,7 +789,7 @@
 }
 
 .pt-contact-number strong {
-  font-size: 12px;
+  font-size: 13.5px;
   white-space: nowrap;
 }
 
@@ -808,7 +808,7 @@
   border-radius: 6px;
   background: var(--primary-light);
   color: var(--primary-dark);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   text-decoration: none;
   transition: .2s ease;
@@ -843,7 +843,7 @@
   border-radius: 20px;
   background: var(--primary-light);
   color: var(--primary-dark);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 750;
 }
 
@@ -868,7 +868,7 @@
   border-radius: 8px;
   background: var(--primary-light);
   color: var(--navy-color);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 850;
 }
 
@@ -900,14 +900,14 @@
   display: inline-block;
   margin-bottom: 7px;
   color: var(--primary-color);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 850;
 }
 
 .pt-verse-card h4 {
   margin: 0 0 8px;
   color: var(--navy-color);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 850;
 }
 
@@ -918,7 +918,7 @@
   border-radius: 5px;
   background: var(--orange-background);
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.75;
 }
 
@@ -973,7 +973,7 @@
 .pt-prayer-body p {
   margin: 0 0 14px;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.9;
 }
 
@@ -981,7 +981,7 @@
   display: inline-block;
   margin-top: 5px;
   color: var(--primary-dark);
-  font-size: 17px;
+  font-size: 19.12px;
   letter-spacing: 1px;
 }
 
@@ -1003,7 +1003,7 @@
   }
 
   .pt-content-panel h2 {
-    font-size: 25px;
+    font-size: 28.12px;
   }
 
   .pt-purpose-item {
@@ -1012,7 +1012,7 @@
   }
 
   .pt-purpose-item p {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .pt-contact-row {
@@ -1058,16 +1058,16 @@
   }
 
   .pt-hero-label {
-    font-size: 9px;
+    font-size: 10.12px;
     letter-spacing: .5px;
   }
 
   .pt-hero h1 {
-    font-size: 27px;
+    font-size: 30.38px;
   }
 
   .pt-hero-inner > p {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .pt-intro-section {
@@ -1083,11 +1083,11 @@
   }
 
   .pt-intro-content h2 {
-    font-size: 23px;
+    font-size: 25.88px;
   }
 
   .pt-intro-content > p {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .pt-feature-row {
@@ -1100,7 +1100,7 @@
   }
 
   .pt-video-heading h3 {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .pt-video-heading-icon {
@@ -1124,23 +1124,23 @@
   }
 
   .pt-video-caption h4 {
-    font-size: 9px;
+    font-size: 10.12px;
   }
 
   .pt-video-footer {
-    font-size: 9px;
+    font-size: 10.12px;
   }
 
   .pt-content-panel h2 {
-    font-size: 24px;
+    font-size: 27px;
   }
 
   .pt-content-panel > p {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .pt-purpose-item p {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .pt-partner-section {
@@ -1160,7 +1160,7 @@
   }
 
   .pt-motto h2 {
-    font-size: 15px;
+    font-size: 16.88px;
   }
 
   .pt-testimony-section,
@@ -1170,7 +1170,7 @@
   }
 
   .pt-section-heading h2 {
-    font-size: 23px;
+    font-size: 25.88px;
   }
 
   .pt-testimony-option {
@@ -1182,7 +1182,7 @@
   }
 
   .pt-selected-testimony h3 {
-    font-size: 19px;
+    font-size: 21.38px;
   }
 
   .pt-contact-card {
@@ -1198,7 +1198,7 @@
   }
 
   .pt-contact-number strong {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .pt-contact-actions {
@@ -1207,7 +1207,7 @@
 
   .pt-contact-actions a {
     padding: 7px;
-    font-size: 9px;
+    font-size: 10.12px;
   }
 
   .pt-verse-grid {
@@ -1227,7 +1227,7 @@
   }
 
   .pt-prayer-body p {
-    font-size: 12px;
+    font-size: 13.5px;
     line-height: 1.8;
   }
 }
@@ -1260,7 +1260,7 @@
   color: var(--navy-color);
   padding: 12px 28px;
   border-radius: 8px;
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 700;
   cursor: pointer;
   transition: all 0.25s ease;
@@ -1298,7 +1298,7 @@
 .pt-verse-card h3 {
   color: var(--navy-color);
   margin: 0 0 10px;
-  font-size: 17px;
+  font-size: 19.12px;
 }
 
 .pt-verse-card p {
@@ -1378,7 +1378,7 @@
   border: 1px solid rgba(255,255,255,.25);
   border-radius: 30px;
   color: #ffe0ca;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   letter-spacing: 1px;
 }
@@ -1404,7 +1404,7 @@
   max-width: 720px;
   margin: 0 0 24px;
   color: #f1efff;
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.8;
 }
 
@@ -1419,7 +1419,7 @@
   border-radius: 7px;
   background: var(--primary-color);
   color: #fff;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   text-decoration: none;
   transition: .25s ease;
@@ -1502,7 +1502,7 @@
   }
 
   .pt-hero h1 {
-    font-size: 32px;
+    font-size: 36px;
   }
 
   .pt-hero-controls {
@@ -1524,15 +1524,15 @@
 
   .pt-hero-label {
     padding: 7px 11px;
-    font-size: 9px;
+    font-size: 10.12px;
   }
 
   .pt-hero h1 {
-    font-size: 27px;
+    font-size: 30.38px;
   }
 
   .pt-hero-inner > p {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .pt-hero-controls {
@@ -1602,3 +1602,4 @@
     height: 34px;
   }
 }
+

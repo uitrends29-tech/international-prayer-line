@@ -1,4 +1,4 @@
-
+﻿
 /* =========================================
    HOME INTRO SECTION
 ========================================= */
@@ -52,7 +52,7 @@
 }
 
 .home-intro-image-placeholder span {
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   letter-spacing: 1.5px;
   text-align: center;
@@ -60,7 +60,7 @@
 
 .home-intro-image-placeholder small {
   color: rgba(255, 255, 255, 0.8);
-  font-size: 11px;
+  font-size: 12.38px;
   letter-spacing: 1px;
 }
 
@@ -85,13 +85,13 @@
 }
 
 .home-intro-image-label span {
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   letter-spacing: 1.2px;
 }
 
 .home-intro-image-label small {
-  font-size: 11px;
+  font-size: 12.38px;
 }
 
 /* =========================================
@@ -107,7 +107,7 @@
 
 .home-intro-eyebrow {
   color: var(--primary-color);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -157,14 +157,14 @@
 .home-intro-statement h3 {
   margin: 1px 0 5px;
   color: var(--navy-color);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
 .home-intro-statement p {
   margin: 0;
   color: var(--dark-navy);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.7;
   font-weight: 600;
 }
@@ -189,7 +189,7 @@
   display: inline-block;
   margin-bottom: 6px;
   color: var(--primary-color);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -211,7 +211,7 @@
 .home-intro-welcome-text p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.85;
   text-align: justify;
 }
@@ -261,7 +261,7 @@
 .home-intro-world-message h3 {
   margin: 0 0 7px;
   color: var(--primary-color);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   letter-spacing: 0.5px;
 }
@@ -269,7 +269,7 @@
 .home-intro-world-message p {
   margin: 0;
   color: var(--white);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.8;
   font-weight: 700;
 }
@@ -288,7 +288,7 @@
   }
 
   .home-intro-content > h2 {
-    font-size: 25px;
+    font-size: 28.12px;
   }
 }
 
@@ -307,7 +307,7 @@
   }
 
   .home-intro-content > h2 {
-    font-size: 25px;
+    font-size: 28.12px;
   }
 
   .home-intro-welcome {
@@ -316,7 +316,7 @@
 
   .home-intro-welcome-text p {
     text-align: left;
-    font-size: 12.5px;
+    font-size: 14.06px;
   }
 
   .home-intro-world-message {
@@ -360,12 +360,12 @@
 
 .home-intro-image-label span {
   color: #FFFFFF;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
   letter-spacing: 1px;
 }
 
 .home-intro-image-label small {
   color: #FFFFFF;
-  font-size: 12px;
+  font-size: 13.5px;
 }

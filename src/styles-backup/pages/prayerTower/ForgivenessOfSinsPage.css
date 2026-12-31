@@ -1,0 +1,712 @@
+
+.fos-page {
+  color: var(--text-color);
+  background: var(--background-color);
+  overflow: hidden;
+}
+
+.fos-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* Hero */
+
+.fos-hero {
+  position: relative;
+  min-height: 290px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 55px 20px;
+  overflow: hidden;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(120deg, #030164, #010736);
+}
+
+.fos-hero::before,
+.fos-hero::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(244, 115, 42, 0.25);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.fos-hero::before {
+  width: 390px;
+  height: 390px;
+  top: -230px;
+  left: -100px;
+}
+
+.fos-hero::after {
+  width: 330px;
+  height: 330px;
+  bottom: -220px;
+  right: -60px;
+}
+
+.fos-hero-decoration {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  box-shadow: 0 0 0 9px rgba(244, 115, 42, 0.12);
+}
+
+.fos-decoration-one {
+  top: 70px;
+  right: 17%;
+}
+
+.fos-decoration-two {
+  bottom: 65px;
+  left: 15%;
+}
+
+.fos-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+}
+
+.fos-hero-label,
+.fos-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary-color);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.fos-hero-label {
+  color: #ffb17f;
+  margin-bottom: 17px;
+}
+
+.fos-hero h1 {
+  margin: 0 auto 15px;
+  color: #fff;
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.2;
+}
+
+.fos-hero p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Welcome */
+
+.fos-welcome {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 24px;
+  padding-top: 65px;
+  padding-bottom: 60px;
+}
+
+.fos-welcome-icon,
+.fos-step-icon,
+.fos-contact-icon,
+.fos-prayer-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--primary-color);
+  background: var(--primary-light);
+  border-radius: 14px;
+}
+
+.fos-welcome-icon {
+  width: 64px;
+  height: 64px;
+}
+
+.fos-welcome h2,
+.fos-section-heading h2,
+.fos-content-column h2,
+.fos-prayer-inner h2 {
+  color: var(--dark-navy);
+  font-size: clamp(23px, 3vw, 31px);
+  line-height: 1.3;
+  margin: 10px 0 18px;
+}
+
+.fos-welcome p,
+.fos-content-column p {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.85;
+  margin: 0 0 14px;
+}
+
+.fos-welcome strong {
+  color: var(--dark-navy);
+}
+
+/* Salvation steps */
+
+.fos-steps-section {
+  padding-top: 48px;
+  padding-bottom: 65px;
+  border-top: 1px solid var(--border-color);
+}
+
+.fos-section-heading {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 30px;
+}
+
+.fos-section-heading h2 {
+  margin: 10px 0;
+}
+
+.fos-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.fos-step-card {
+  position: relative;
+  min-height: 220px;
+  padding: 24px 21px;
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 13px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.fos-step-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary-color);
+}
+
+.fos-step-number {
+  position: absolute;
+  top: 18px;
+  right: 19px;
+  color: rgba(244, 115, 42, 0.28);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.fos-step-icon {
+  width: 49px;
+  height: 49px;
+  margin-bottom: 17px;
+}
+
+.fos-step-card h3 {
+  margin: 0 0 10px;
+  color: var(--dark-navy);
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.fos-step-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* Alternating videos and content */
+
+.fos-video-content-row {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 48px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 42px;
+  border-top: 1px solid var(--border-color);
+}
+
+.fos-video-column,
+.fos-content-column {
+  min-width: 0;
+}
+
+.fos-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.fos-video-card {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #eee;
+  box-shadow: var(--shadow);
+}
+
+.fos-video-card img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.fos-video-card:hover img {
+  transform: scale(1.06);
+}
+
+.fos-video-play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  background: rgba(3, 1, 100, 0.12);
+}
+
+.fos-video-play svg {
+  width: 48px;
+  height: 48px;
+  padding: 12px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  filter: drop-shadow(0 3px 7px rgba(0, 0, 0, 0.2));
+}
+
+.fos-content-column h2 {
+  margin-top: 10px;
+}
+
+.fos-grace-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  margin-top: 20px;
+  color: var(--dark-navy);
+  background: var(--orange-background);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.fos-grace-note svg {
+  flex-shrink: 0;
+  color: var(--primary-color);
+}
+
+.fos-reverse .fos-content-column {
+  order: 1;
+}
+
+.fos-reverse .fos-video-column {
+  order: 2;
+}
+
+.fos-prayer-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 15px;
+  padding: 12px 19px;
+  color: #fff;
+  background: var(--primary-color);
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.fos-prayer-link:hover {
+  color: #fff;
+  background: var(--primary-dark);
+}
+
+/* Contact section */
+
+.fos-contact-section {
+  padding: 62px 20px;
+  background: var(--light-background);
+}
+
+.fos-contact-section .fos-section-heading {
+  margin-bottom: 25px;
+}
+
+.fos-contact-topics {
+  width: min(800px, 100%);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 0 auto 23px;
+}
+
+.fos-contact-topic {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 12px;
+  color: var(--dark-navy);
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+}
+
+.fos-contact-topic svg {
+  color: var(--primary-color);
+  flex-shrink: 0;
+}
+
+.fos-contact-topic h3 {
+  font-size: 13px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.fos-contact-grid {
+  width: min(900px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.fos-contact-card {
+  padding: 21px 12px;
+  text-align: center;
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.fos-contact-icon {
+  width: 42px;
+  height: 42px;
+  margin: 0 auto 12px;
+}
+
+.fos-contact-card strong {
+  display: block;
+  color: var(--dark-navy);
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+.fos-contact-card > span {
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.fos-contact-actions {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+  margin-top: 15px;
+}
+
+.fos-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 8px 10px;
+  color: var(--dark-navy);
+  background: var(--primary-light);
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.fos-contact-actions a:hover {
+  color: #fff;
+  background: var(--primary-color);
+}
+
+/* Bible verses */
+
+.fos-bible-section {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 65px 0;
+}
+
+.fos-testament-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 13px;
+  margin: 28px 0;
+}
+
+.fos-testament-tabs button {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 13px 19px;
+  color: var(--dark-navy);
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.fos-testament-tabs button svg {
+  color: var(--primary-color);
+}
+
+.fos-testament-tabs button span {
+  padding: 4px 7px;
+  color: var(--text-secondary);
+  background: var(--light-background);
+  border-radius: 5px;
+  font-size: 11px;
+}
+
+.fos-testament-tabs button.active {
+  color: #fff;
+  background: var(--navy-color);
+  border-color: var(--navy-color);
+}
+
+.fos-testament-tabs button.active svg,
+.fos-testament-tabs button.active span {
+  color: #fff;
+}
+
+.fos-testament-tabs button.active span {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.fos-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.fos-verse-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px;
+  background: #fff;
+  border: 1px solid var(--border-color);
+  border-radius: 11px;
+  box-shadow: var(--shadow);
+}
+
+.fos-verse-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  color: #fff;
+  background: var(--primary-color);
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.fos-verse-card h3 {
+  margin: 2px 0 8px;
+  color: var(--dark-navy);
+  font-size: 15px;
+}
+
+.fos-verse-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.75;
+  white-space: pre-line;
+}
+
+/* Salvation prayer */
+
+.fos-prayer-section {
+  position: relative;
+  padding: 65px 20px;
+  background: linear-gradient(125deg, #030164, #010736);
+  overflow: hidden;
+}
+
+.fos-prayer-section::before {
+  content: "";
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  top: -220px;
+  right: -80px;
+  border: 1px solid rgba(244, 115, 42, 0.25);
+  border-radius: 50%;
+}
+
+.fos-prayer-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.fos-prayer-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 18px;
+  color: #fff;
+  background: var(--primary-color);
+}
+
+.fos-prayer-inner h2 {
+  color: #fff;
+  margin: 12px 0 25px;
+}
+
+.fos-prayer-text {
+  padding: 28px 32px;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 13px;
+}
+
+.fos-prayer-text p {
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 15px;
+  line-height: 1.85;
+  margin: 0 0 15px;
+}
+
+.fos-prayer-text strong {
+  display: block;
+  margin-top: 22px;
+  color: #ffad79;
+  text-align: center;
+  letter-spacing: 2px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .fos-steps-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .fos-contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .fos-hero {
+    min-height: 250px;
+    padding: 45px 20px;
+  }
+
+  .fos-hero p {
+    font-size: 15px;
+  }
+
+  .fos-welcome {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding-top: 42px;
+    padding-bottom: 42px;
+  }
+
+  .fos-steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fos-step-card {
+    min-height: auto;
+  }
+
+  .fos-video-content-row {
+    grid-template-columns: 1fr;
+    gap: 23px;
+    padding: 38px 0;
+  }
+
+  .fos-video-column,
+  .fos-content-column,
+  .fos-reverse .fos-content-column,
+  .fos-reverse .fos-video-column {
+    order: initial;
+  }
+
+  .fos-video-grid {
+    gap: 9px;
+  }
+
+  .fos-contact-topics {
+    grid-template-columns: 1fr;
+  }
+
+  .fos-contact-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .fos-contact-card {
+    padding: 17px 8px;
+  }
+
+  .fos-contact-card strong {
+    font-size: 12px;
+  }
+
+  .fos-contact-actions {
+    flex-direction: column;
+  }
+
+  .fos-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fos-testament-tabs {
+    flex-direction: column;
+  }
+
+  .fos-testament-tabs button {
+    justify-content: center;
+  }
+
+  .fos-prayer-text {
+    padding: 21px 18px;
+  }
+
+  .fos-prayer-text p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+  .fos-contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

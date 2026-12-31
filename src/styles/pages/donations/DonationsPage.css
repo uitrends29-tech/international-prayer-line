@@ -1,4 +1,4 @@
-
+﻿
 /* =========================================
    DONATIONS PAGE
    INTERNATIONAL PRAYER LINE - GOD'S FAMILY
@@ -55,7 +55,7 @@
 .don-small-label {
   display: inline-block;
   color: var(--don-orange-dark);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.7px;
   line-height: 1.6;
@@ -74,7 +74,7 @@
   max-width: 690px;
   margin: 0 auto;
   color: var(--don-muted);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.8;
 }
 
@@ -120,7 +120,7 @@
   display: inline-block;
   margin-bottom: 15px;
   color: #FFB17D;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -146,7 +146,7 @@
 .don-hero-overline {
   margin: 0;
   color: rgba(255, 255, 255, 0.75);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   letter-spacing: 2px;
 }
@@ -184,7 +184,7 @@
 
 .don-hero-emblem span {
   color: #FFB17D;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   letter-spacing: 2px;
 }
@@ -192,13 +192,13 @@
 .don-hero-emblem strong {
   max-width: 150px;
   color: var(--don-white);
-  font-size: 23px;
+  font-size: 25.88px;
   line-height: 1.2;
 }
 
 .don-hero-emblem small {
   color: rgba(255, 255, 255, 0.7);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 700;
   letter-spacing: 1.5px;
 }
@@ -211,14 +211,14 @@
   gap: 15px;
   border-top: 1px solid rgba(255, 255, 255, 0.15);
   color: var(--don-white);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
 
 .don-hero-footer span {
   color: rgba(255, 255, 255, 0.65);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 600;
 }
 
@@ -259,7 +259,7 @@
 
 .don-intro-aside > span {
   color: var(--don-orange-dark);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -267,7 +267,7 @@
 .don-intro-aside h3 {
   margin: 12px 0 0;
   color: var(--don-navy);
-  font-size: 25px;
+  font-size: 28.12px;
   font-weight: 800;
   line-height: 1.35;
 }
@@ -278,19 +278,19 @@
 }
 
 .don-intro-content .don-heading h2 {
-  font-size: 30px;
+  font-size: 33.75px;
 }
 
 .don-intro-content p {
   margin: 0 0 16px;
   color: var(--don-muted);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.9;
 }
 
 .don-intro-content .don-intro-lead {
   color: var(--don-navy);
-  font-size: 17px;
+  font-size: 19.12px;
   font-weight: 700;
   line-height: 1.7;
 }
@@ -315,7 +315,7 @@
 .don-note p {
   margin: 0;
   color: var(--don-dark-navy);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 600;
   line-height: 1.7;
 }
@@ -351,14 +351,14 @@
 .don-traditional-inner h2 {
   margin: 7px 0;
   color: var(--don-navy);
-  font-size: 22px;
+  font-size: 24.75px;
   line-height: 1.4;
 }
 
 .don-traditional-inner p {
   margin: 0;
   color: var(--don-muted);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.7;
 }
 
@@ -401,7 +401,7 @@
 }
 
 .don-vision-graphic strong {
-  font-size: 20px;
+  font-size: 22.5px;
   letter-spacing: 2px;
 }
 
@@ -411,13 +411,13 @@
 }
 
 .don-vision-layout > div:last-child .don-heading h2 {
-  font-size: 29px;
+  font-size: 32.62px;
 }
 
 .don-vision-layout > div:last-child > p {
   margin: 0 0 14px;
   color: var(--don-muted);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.85;
 }
 
@@ -469,7 +469,7 @@
 .don-contact-card h3 {
   margin: 2px 0 8px;
   color: var(--don-white);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
   line-height: 1.5;
 }
@@ -482,7 +482,7 @@
 .don-contact-card p {
   margin: 0 0 15px;
   color: rgba(255, 255, 255, 0.7);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.6;
 }
 
@@ -505,7 +505,7 @@
 
 .don-contact-number strong {
   color: var(--don-navy);
-  font-size: 13px;
+  font-size: 14.62px;
   letter-spacing: 0.3px;
 }
 
@@ -525,7 +525,7 @@
   border-radius: 5px;
   color: var(--don-white);
   background: var(--don-orange);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   text-decoration: none;
   transition: background 0.2s ease;
@@ -564,7 +564,7 @@
 
 .don-mission-item > span {
   color: #A7A9BC;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
 }
 
@@ -576,7 +576,7 @@
 .don-mission-item p {
   margin: 0;
   color: var(--don-text);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 600;
   line-height: 1.6;
 }
@@ -610,7 +610,7 @@
   top: 15px;
   right: 17px;
   color: #D9DBE7;
-  font-size: 23px;
+  font-size: 25.88px;
   font-weight: 900;
 }
 
@@ -621,14 +621,14 @@
 .don-impact-card h3 {
   margin: 0 0 10px;
   color: var(--don-navy);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
 }
 
 .don-impact-card p {
   margin: 0;
   color: var(--don-muted);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.8;
 }
 
@@ -650,7 +650,7 @@
 .don-impact-message p {
   margin: 0;
   color: var(--don-dark-navy);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 600;
   line-height: 1.7;
 }
@@ -687,7 +687,7 @@
 
 .don-scripture-top span {
   color: var(--don-orange-dark);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 900;
 }
 
@@ -698,7 +698,7 @@
 .don-scripture-card > p {
   margin: 0 0 15px;
   color: var(--don-muted);
-  font-size: 13px;
+  font-size: 14.62px;
   font-style: italic;
   line-height: 1.8;
 }
@@ -708,7 +708,7 @@
   padding-top: 11px;
   border-top: 1px solid var(--don-border);
   color: var(--don-navy);
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 /* =========================================
@@ -739,13 +739,13 @@
 .don-payment-option h3 {
   margin: 7px 0;
   color: var(--don-navy);
-  font-size: 19px;
+  font-size: 21.38px;
 }
 
 .don-payment-option p {
   margin: 0;
   color: var(--don-muted);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.7;
 }
 
@@ -765,7 +765,7 @@
 }
 
 .don-or-divider strong {
-  font-size: 12px;
+  font-size: 13.5px;
   letter-spacing: 1px;
 }
 
@@ -784,7 +784,7 @@
   border-radius: 6px;
   color: var(--don-white);
   background: var(--don-orange);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   text-decoration: none;
   transition: background 0.2s ease;
@@ -798,7 +798,7 @@
   display: block;
   margin-top: 12px;
   color: var(--don-muted);
-  font-size: 11px;
+  font-size: 12.38px;
   line-height: 1.6;
 }
 
@@ -832,7 +832,7 @@
 .don-card-title h3 {
   margin: 5px 0 0;
   color: var(--don-navy);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.5;
 }
 
@@ -857,7 +857,7 @@
 
 .don-bank-detail > span {
   color: var(--don-muted);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 700;
   letter-spacing: 0.5px;
   text-transform: uppercase;
@@ -867,7 +867,7 @@
 .don-bank-detail > a {
   overflow-wrap: anywhere;
   color: var(--don-dark-navy);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   line-height: 1.5;
   text-decoration: none;
@@ -885,7 +885,7 @@
 
 .don-bank-account strong {
   color: var(--don-orange-dark);
-  font-size: 16px;
+  font-size: 18px;
   letter-spacing: 0.5px;
 }
 
@@ -912,7 +912,7 @@
 .don-bank-note p {
   margin: 0;
   color: var(--don-dark-navy);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.8;
 }
 
@@ -944,7 +944,7 @@
 .don-transfer-content h3 {
   margin: 7px 0 12px;
   color: var(--don-navy);
-  font-size: 17px;
+  font-size: 19.12px;
   line-height: 1.4;
 }
 
@@ -952,7 +952,7 @@
   display: block;
   margin-bottom: 13px;
   color: var(--don-dark-navy);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.6;
 }
 
@@ -972,7 +972,7 @@
 .don-address p {
   margin: 0;
   color: var(--don-muted);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.8;
 }
 
@@ -981,7 +981,7 @@
   align-items: center;
   gap: 8px;
   color: var(--don-orange-dark);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   text-decoration: none;
 }
@@ -1033,7 +1033,7 @@
   max-width: 750px;
   margin: 0 auto;
   color: rgba(255, 255, 255, 0.75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.9;
 }
 
@@ -1049,20 +1049,20 @@
   display: block;
   margin-bottom: 8px;
   color: #FFB17D;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 2px;
 }
 
 .don-invitation-motto strong {
   color: var(--don-white);
-  font-size: 17px;
+  font-size: 19.12px;
 }
 
 .don-invitation-motto p {
   margin: 12px 0 0;
   color: rgba(255, 255, 255, 0.8);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   letter-spacing: 1px;
   line-height: 1.8;
@@ -1098,7 +1098,7 @@
 
 .don-leadership > span {
   color: #FFB17D;
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -1106,18 +1106,18 @@
 .don-leadership h3 {
   margin: 12px 0;
   color: var(--don-white);
-  font-size: 21px;
+  font-size: 23.62px;
 }
 
 .don-leadership p {
   margin: 0 0 5px;
   color: rgba(255, 255, 255, 0.7);
-  font-size: 13px;
+  font-size: 14.62px;
 }
 
 .don-leadership > strong {
   color: var(--don-white);
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .don-contact-info {
@@ -1133,7 +1133,7 @@
   gap: 10px;
   margin: 0 0 16px;
   color: var(--don-navy);
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .don-contact-info h3 svg {
@@ -1154,7 +1154,7 @@
   width: fit-content;
   margin: 9px 0;
   color: var(--don-muted);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 600;
   text-decoration: none;
 }
@@ -1192,7 +1192,7 @@
 
 .don-closing-inner > span {
   color: var(--don-orange-dark);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 900;
   letter-spacing: 2px;
 }
@@ -1215,7 +1215,7 @@
 .don-closing-inner > p {
   margin: 0 0 12px;
   color: var(--don-dark-navy);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   letter-spacing: 0.8px;
   line-height: 1.7;
@@ -1223,7 +1223,7 @@
 
 .don-closing-inner > strong {
   color: var(--don-orange-dark);
-  font-size: 13px;
+  font-size: 14.62px;
 }
 
 /* =========================================
@@ -1277,11 +1277,11 @@
   }
 
   .don-heading h2 {
-    font-size: 26px;
+    font-size: 29.25px;
   }
 
   .don-heading p {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .don-hero {
@@ -1300,12 +1300,12 @@
   }
 
   .don-hero-kicker {
-    font-size: 10px;
+    font-size: 11.25px;
     letter-spacing: 1.5px;
   }
 
   .don-hero-content h1 {
-    font-size: 34px;
+    font-size: 38.25px;
   }
 
   .don-hero-divider {
@@ -1313,7 +1313,7 @@
   }
 
   .don-hero-overline {
-    font-size: 10px;
+    font-size: 11.25px;
   }
 
   .don-hero-visual {
@@ -1331,21 +1331,21 @@
   }
 
   .don-hero-emblem strong {
-    font-size: 18px;
+    font-size: 20.25px;
   }
 
   .don-hero-emblem span,
   .don-hero-emblem small {
-    font-size: 9px;
+    font-size: 10.12px;
   }
 
   .don-hero-footer {
     min-height: 45px;
-    font-size: 9px;
+    font-size: 10.12px;
   }
 
   .don-hero-footer span {
-    font-size: 8px;
+    font-size: 9px;
     text-align: right;
   }
 
@@ -1368,15 +1368,15 @@
   }
 
   .don-intro-aside h3 {
-    font-size: 21px;
+    font-size: 23.62px;
   }
 
   .don-intro-content .don-heading h2 {
-    font-size: 25px;
+    font-size: 28.12px;
   }
 
   .don-intro-content p {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .don-traditional-inner {
@@ -1390,11 +1390,11 @@
   }
 
   .don-traditional-inner h2 {
-    font-size: 18px;
+    font-size: 20.25px;
   }
 
   .don-traditional-inner p {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .don-vision-graphic {
@@ -1427,11 +1427,11 @@
   }
 
   .don-impact-card h3 {
-    font-size: 14px;
+    font-size: 15.75px;
   }
 
   .don-impact-card p {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .don-mission-item {
@@ -1440,7 +1440,7 @@
   }
 
   .don-mission-item p {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .don-payment-option {
@@ -1454,7 +1454,7 @@
   }
 
   .don-payment-option h3 {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .don-payment-links {
@@ -1472,7 +1472,7 @@
 
   .don-bank-detail > strong,
   .don-bank-detail > a {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .don-transfer-card {
@@ -1484,11 +1484,11 @@
   }
 
   .don-invitation h2 {
-    font-size: 26px;
+    font-size: 29.25px;
   }
 
   .don-invitation-inner > p {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .don-leadership,
@@ -1524,7 +1524,7 @@
   }
 
   .don-hero-content h1 {
-    font-size: 29px;
+    font-size: 32.62px;
   }
 
   .don-hero-footer {
@@ -1646,7 +1646,7 @@
 .don-hero-kicker {
   margin-bottom: 15px;
   color: #ffd4bb;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   letter-spacing: 2px;
 }
@@ -1667,7 +1667,7 @@
 .don-hero-label {
   margin-bottom: 10px;
   color: #ffb98f;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -1693,7 +1693,7 @@
   max-width: 690px;
   margin: 0;
   color: rgba(255,255,255,.86);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.8;
 }
 
@@ -1709,7 +1709,7 @@
   background: #F4732A;
   border: 1px solid #F4732A;
   border-radius: 5px;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   text-decoration: none;
   transition: background .25s ease, transform .25s ease;
@@ -1725,7 +1725,7 @@
 .don-hero-ministry {
   margin-top: 19px;
   color: rgba(255,255,255,.65);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   letter-spacing: 1.7px;
 }
@@ -1801,7 +1801,7 @@
   }
 
   .don-hero-content > p {
-    font-size: 14px;
+    font-size: 15.75px;
   }
 
   .don-hero-controls {
@@ -1817,31 +1817,32 @@
   }
 
   .don-hero-kicker {
-    font-size: 10px;
+    font-size: 11.25px;
     letter-spacing: 1.2px;
   }
 
   .don-hero-content h1 {
-    font-size: 26px;
+    font-size: 29.25px;
   }
 
   .don-hero-label {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .don-hero-content > p {
-    font-size: 13px;
+    font-size: 14.62px;
     line-height: 1.65;
   }
 
   .don-hero-button {
     min-height: 42px;
     padding: 10px 17px;
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .don-hero-ministry {
-    font-size: 9px;
+    font-size: 10.12px;
     letter-spacing: 1px;
   }
 }
+

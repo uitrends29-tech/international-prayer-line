@@ -1,4 +1,4 @@
-
+﻿
 /* =========================================
    GENERAL DONATION PAGE
    INTERNATIONAL PRAYER LINE - GOD'S FAMILY
@@ -39,7 +39,7 @@
 
 .gd-page p {
   color: var(--gd-muted);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.8;
 }
 
@@ -81,7 +81,7 @@
   display: block;
   margin-bottom: 6px;
   color: var(--gd-orange);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.8px;
 }
@@ -129,7 +129,7 @@
   display: inline-block;
   margin-bottom: 10px;
   color: var(--gd-orange-dark);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.5px;
   line-height: 1.5;
@@ -187,7 +187,7 @@
 
 .gd-intro-aside > span {
   color: var(--gd-orange-dark);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.2px;
 }
@@ -195,7 +195,7 @@
 .gd-intro-aside h3 {
   margin: 12px 0;
   color: var(--gd-navy);
-  font-size: 23px;
+  font-size: 25.88px;
   line-height: 1.45;
 }
 
@@ -208,7 +208,7 @@
 
 .gd-intro-aside p {
   margin: 0;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 600;
 }
 
@@ -238,7 +238,7 @@
 .gd-intro-hero-message h3 {
   margin: 0 0 13px;
   color: var(--gd-navy);
-  font-size: 19px;
+  font-size: 21.38px;
   line-height: 1.5;
 }
 
@@ -253,14 +253,14 @@
 .gd-intro-verse p {
   margin: 0 0 5px;
   color: var(--gd-dark);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 700;
   font-style: italic;
 }
 
 .gd-intro-verse strong {
   color: var(--gd-orange-dark);
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .gd-intro-hero-message > p {
@@ -276,7 +276,7 @@
   border-radius: 5px;
   background: var(--gd-orange);
   color: var(--gd-white) !important;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 700;
   text-decoration: none;
 }
@@ -346,7 +346,7 @@
 
 .gd-ministry-card-top > span {
   color: #AEB1C8;
-  font-size: 25px;
+  font-size: 28.12px;
   font-weight: 800;
 }
 
@@ -365,7 +365,7 @@
   min-height: 48px;
   margin: 0;
   color: var(--gd-navy);
-  font-size: 17px;
+  font-size: 19.12px;
   line-height: 1.45;
 }
 
@@ -378,7 +378,7 @@
 
 .gd-ministry-card p {
   margin: 0;
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.8;
 }
 
@@ -462,7 +462,7 @@
   display: block;
   margin-bottom: 7px;
   color: var(--gd-orange-dark);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -470,13 +470,13 @@
 .gd-help-content h3 {
   margin: 0 0 6px;
   color: var(--gd-navy);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.5;
 }
 
 .gd-help-content > p {
   margin: 0 0 15px;
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .gd-help-number-grid {
@@ -496,7 +496,7 @@
   border-radius: 5px;
   color: var(--gd-dark);
   text-decoration: none;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
 }
 
@@ -556,7 +556,7 @@
   top: 13px;
   right: 16px;
   color: #C9CAD8;
-  font-size: 21px;
+  font-size: 23.62px;
   font-weight: 800;
 }
 
@@ -575,12 +575,12 @@
 .gd-method-card h3 {
   margin: 0 0 9px;
   color: var(--gd-navy);
-  font-size: 18px;
+  font-size: 20.25px;
 }
 
 .gd-method-card p {
   margin: 0;
-  font-size: 13px;
+  font-size: 14.62px;
 }
 
 .gd-method-warning,
@@ -608,7 +608,7 @@
 .gd-bank-important p {
   margin: 0;
   color: var(--gd-dark);
-  font-size: 13px;
+  font-size: 14.62px;
 }
 
 /* =========================================
@@ -629,7 +629,7 @@
 .gd-instructions-heading h2 {
   margin: 0 0 13px;
   color: var(--gd-navy);
-  font-size: 30px;
+  font-size: 33.75px;
   line-height: 1.3;
 }
 
@@ -663,7 +663,7 @@
 
 .gd-instructions-art > span {
   color: var(--gd-orange-dark);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.4px;
 }
@@ -671,7 +671,7 @@
 .gd-instructions-art strong {
   margin-top: 8px;
   color: var(--gd-navy);
-  font-size: 11px;
+  font-size: 12.38px;
   letter-spacing: 0.7px;
   text-align: center;
 }
@@ -695,7 +695,7 @@
 
 .gd-instruction-item > span {
   color: var(--gd-orange-dark);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
 }
 
@@ -707,7 +707,7 @@
 .gd-instruction-item p {
   margin: 0;
   color: var(--gd-dark);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.65;
 }
 
@@ -751,7 +751,7 @@
 
 .gd-scripture-top span {
   color: var(--gd-orange-dark);
-  font-size: 17px;
+  font-size: 19.12px;
   font-weight: 800;
 }
 
@@ -762,14 +762,14 @@
 .gd-scripture-card p {
   margin: 0 0 15px;
   color: var(--gd-dark);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.8;
   font-style: italic;
 }
 
 .gd-scripture-card > strong {
   color: var(--gd-navy);
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 /* =========================================
@@ -823,12 +823,12 @@
 .gd-prayer-text p {
   margin: 0 0 14px;
   color: rgba(255, 255, 255, 0.82);
-  font-size: 14px;
+  font-size: 15.75px;
 }
 
 .gd-prayer-text .gd-prayer-greeting {
   color: var(--gd-orange);
-  font-size: 17px;
+  font-size: 19.12px;
   font-weight: 700;
 }
 
@@ -888,7 +888,7 @@
 .gd-invitation-star {
   position: absolute;
   color: var(--gd-orange);
-  font-size: 27px;
+  font-size: 30.38px;
 }
 
 .gd-invitation-star-one {
@@ -936,7 +936,7 @@
 .gd-voluntary-note p {
   margin: 0;
   color: var(--gd-dark);
-  font-size: 13px;
+  font-size: 14.62px;
 }
 
 /* =========================================
@@ -975,7 +975,7 @@
 .gd-payment-traditional > div:last-child > span,
 .gd-payment-upi-content > span {
   color: var(--gd-orange-dark);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -984,13 +984,13 @@
 .gd-payment-upi h3 {
   margin: 6px 0 7px;
   color: var(--gd-navy);
-  font-size: 19px;
+  font-size: 21.38px;
 }
 
 .gd-payment-traditional p,
 .gd-payment-upi p {
   margin: 0;
-  font-size: 13px;
+  font-size: 14.62px;
 }
 
 .gd-payment-or {
@@ -1010,7 +1010,7 @@
 
 .gd-payment-or strong {
   color: var(--gd-orange-dark);
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .gd-payment-reminder {
@@ -1035,7 +1035,7 @@
   border: 1px solid var(--gd-border);
   border-radius: 5px;
   color: var(--gd-navy);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   text-decoration: none;
 }
@@ -1088,7 +1088,7 @@
 
 .gd-bank-card-header span {
   color: #FFB17F;
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -1096,7 +1096,7 @@
 .gd-bank-card-header h3 {
   margin: 5px 0 0;
   color: var(--gd-white);
-  font-size: 17px;
+  font-size: 19.12px;
 }
 
 .gd-bank-card-body {
@@ -1119,13 +1119,13 @@
 .gd-bank-row span {
   flex-shrink: 0;
   color: var(--gd-muted);
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .gd-bank-row strong,
 .gd-bank-row a {
   color: var(--gd-dark);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   text-align: right;
   overflow-wrap: anywhere;
@@ -1191,7 +1191,7 @@
 
 .gd-international-heading span {
   color: #FFB17F;
-  font-size: 9px;
+  font-size: 10.12px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -1199,7 +1199,7 @@
 .gd-international-heading h3 {
   margin: 5px 0 0;
   color: var(--gd-white);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.4;
 }
 
@@ -1209,7 +1209,7 @@
 
 .gd-recipient-label {
   color: var(--gd-orange-dark);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -1217,12 +1217,12 @@
 .gd-international-body h4 {
   margin: 8px 0 4px;
   color: var(--gd-navy);
-  font-size: 19px;
+  font-size: 21.38px;
 }
 
 .gd-relationship {
   margin: 0 0 15px;
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .gd-postal-address {
@@ -1243,7 +1243,7 @@
 .gd-postal-address p {
   margin: 0;
   color: var(--gd-dark);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.8;
 }
 
@@ -1252,7 +1252,7 @@
   align-items: center;
   gap: 8px;
   color: var(--gd-orange-dark);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 700;
   text-decoration: none;
 }
@@ -1300,7 +1300,7 @@
 
 .gd-contact-ministry > span {
   color: #FFB17F;
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -1308,7 +1308,7 @@
 .gd-contact-ministry h3 {
   margin: 10px 0;
   color: var(--gd-white);
-  font-size: 20px;
+  font-size: 22.5px;
 }
 
 .gd-contact-ministry p {
@@ -1318,7 +1318,7 @@
 
 .gd-contact-ministry > strong {
   color: var(--gd-white);
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .gd-contact-information {
@@ -1339,7 +1339,7 @@
 .gd-contact-heading h3 {
   margin: 0;
   color: var(--gd-navy);
-  font-size: 17px;
+  font-size: 19.12px;
 }
 
 .gd-donor-contact-list {
@@ -1357,7 +1357,7 @@
   width: fit-content;
   margin: 9px 0;
   color: var(--gd-orange-dark);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 600;
   text-decoration: none;
   overflow-wrap: anywhere;
@@ -1405,7 +1405,7 @@
 
 .gd-closing-inner > span {
   color: #FFB17F;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.6px;
 }
@@ -1436,7 +1436,7 @@
 .gd-closing-inner h3 {
   margin: 0 0 13px;
   color: var(--gd-white);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.6;
 }
 
@@ -1501,7 +1501,7 @@
   }
 
   .gd-hero-content h1 {
-    font-size: 23px;
+    font-size: 25.88px;
   }
 
   .gd-hero-overline {
@@ -1513,7 +1513,7 @@
   }
 
   .gd-section-heading h2 {
-    font-size: 26px;
+    font-size: 29.25px;
   }
 
   .gd-intro-layout,
@@ -1530,11 +1530,11 @@
   }
 
   .gd-intro-aside h3 {
-    font-size: 21px;
+    font-size: 23.62px;
   }
 
   .gd-intro-content h2 {
-    font-size: 28px;
+    font-size: 31.5px;
   }
 
   .gd-ministry-grid {
@@ -1548,11 +1548,11 @@
 
   .gd-ministry-card h3 {
     min-height: auto;
-    font-size: 15px;
+    font-size: 16.88px;
   }
 
   .gd-ministry-card p {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .gd-help-section {
@@ -1576,11 +1576,11 @@
   }
 
   .gd-method-card h3 {
-    font-size: 15px;
+    font-size: 16.88px;
   }
 
   .gd-method-card p {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .gd-instructions-art {
@@ -1596,7 +1596,7 @@
   }
 
   .gd-scripture-card p {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .gd-invitation-art {
@@ -1649,11 +1649,11 @@
   }
 
   .gd-hero-kicker {
-    font-size: 10px;
+    font-size: 11.25px;
   }
 
   .gd-hero-content h1 {
-    font-size: 21px;
+    font-size: 23.62px;
   }
 
   .gd-hero-overline {
@@ -1662,7 +1662,7 @@
   }
 
   .gd-section-heading h2 {
-    font-size: 23px;
+    font-size: 25.88px;
   }
 
   .gd-intro-hero-message {
@@ -1670,7 +1670,7 @@
   }
 
   .gd-intro-hero-message h3 {
-    font-size: 17px;
+    font-size: 19.12px;
   }
 
   .gd-intro-button {
@@ -1682,11 +1682,11 @@
   }
 
   .gd-ministry-card h3 {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .gd-ministry-card p {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .gd-help-panel {
@@ -1707,7 +1707,7 @@
   }
 
   .gd-method-card p {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .gd-instruction-item {
@@ -1717,7 +1717,7 @@
   }
 
   .gd-instruction-item p {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .gd-scripture-grid {
@@ -1729,7 +1729,7 @@
   }
 
   .gd-prayer-text p {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .gd-payment-traditional,
@@ -1740,7 +1740,7 @@
 
   .gd-payment-traditional h3,
   .gd-payment-upi h3 {
-    font-size: 17px;
+    font-size: 19.12px;
   }
 
   .gd-payment-contact-links {
@@ -1766,7 +1766,7 @@
   .gd-bank-row span,
   .gd-bank-row strong,
   .gd-bank-row a {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .gd-contact-information {
@@ -1778,7 +1778,7 @@
   }
 
   .gd-contact-information > a[href^="mailto:"] {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .gd-closing-section {
@@ -1786,11 +1786,11 @@
   }
 
   .gd-closing-inner h2 {
-    font-size: 25px;
+    font-size: 28.12px;
   }
 
   .gd-closing-inner h3 {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 }
 /* MINISTRY VIDEOS */

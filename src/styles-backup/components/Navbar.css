@@ -1,0 +1,125 @@
+
+/* ==========================================
+   MAIN NAVIGATION
+========================================== */
+
+.main-navbar {
+  width: 100%;
+  background: var(--navy-color);
+  position: relative;
+  z-index: 1000;
+}
+
+.navbar-container {
+  max-width: 1400px;
+  min-height: 43px;
+  margin: 0 auto;
+  padding: 0 12px;
+
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+}
+
+.nav-item {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+}
+
+.nav-link {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+
+  padding: 10px 9px;
+  color: var(--white);
+
+  font-size: 10.5px;
+  font-weight: 600;
+  white-space: nowrap;
+
+  transition: all 0.25s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  background: var(--primary-color);
+  color: var(--white);
+}
+
+.nav-chevron {
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.has-dropdown:hover .nav-chevron {
+  transform: rotate(180deg);
+}
+
+/* ==========================================
+   DROPDOWN MENU
+========================================== */
+
+.dropdown-menu {
+  display: none;
+
+  position: absolute;
+  top: 100%;
+  left: 0;
+
+  min-width: 230px;
+  max-width: 290px;
+  padding: 6px 0;
+
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-top: 3px solid var(--primary-color);
+  border-radius: 0 0 6px 6px;
+
+  box-shadow: var(--shadow-hover);
+  z-index: 1100;
+}
+
+.has-dropdown:hover .dropdown-menu,
+.has-dropdown:focus-within .dropdown-menu {
+  display: block;
+}
+
+.dropdown-link {
+  display: block;
+  padding: 9px 14px;
+
+  color: var(--dark-navy);
+  font-size: 12px;
+  line-height: 1.5;
+
+  transition: all 0.2s ease;
+}
+
+.dropdown-link:hover,
+.dropdown-link:focus {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  padding-left: 19px;
+}
+
+/* ==========================================
+   TABLET / SMALL DESKTOP
+========================================== */
+
+@media (max-width: 1100px) {
+  .navbar-container {
+    justify-content: flex-start;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: var(--primary-color) var(--navy-color);
+  }
+
+  .nav-link {
+    padding: 10px 11px;
+    font-size: 10px;
+  }
+}

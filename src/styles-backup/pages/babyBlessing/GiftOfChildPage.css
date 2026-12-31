@@ -1,0 +1,961 @@
+
+/* =========================================
+   GIFT OF CHILD PAGE
+   Premium Orange • Navy • White Design
+========================================= */
+
+.gc-page {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #ffffff;
+  color: var(--dark-navy, #010736);
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.gc-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 68px 20px 72px;
+  text-align: center;
+  background:
+    radial-gradient(circle at 10% 20%, rgba(244, 115, 42, 0.16), transparent 26%),
+    radial-gradient(circle at 90% 75%, rgba(244, 115, 42, 0.13), transparent 27%),
+    linear-gradient(135deg, #fff5ef 0%, #ffffff 52%, #fff0e7 100%);
+  border-bottom: 1px solid #f0e4dc;
+}
+
+.gc-hero::before,
+.gc-hero::after {
+  position: absolute;
+  z-index: -1;
+  content: "";
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.gc-hero::before {
+  width: 350px;
+  height: 350px;
+  top: -200px;
+  right: 5%;
+  box-shadow:
+    0 0 0 25px rgba(244, 115, 42, 0.035),
+    0 0 0 55px rgba(244, 115, 42, 0.025);
+}
+
+.gc-hero::after {
+  width: 230px;
+  height: 230px;
+  bottom: -155px;
+  left: 7%;
+  box-shadow: 0 0 0 25px rgba(3, 1, 100, 0.025);
+}
+
+.gc-hero-content {
+  position: relative;
+  max-width: 920px;
+  margin: 0 auto;
+}
+
+.gc-ministry-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 17px;
+  color: var(--navy-color, #030164);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(244, 115, 42, 0.22);
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  box-shadow: 0 5px 18px rgba(3, 1, 100, 0.04);
+}
+
+.gc-ministry-name::before {
+  width: 8px;
+  height: 8px;
+  content: "";
+  background: var(--primary-color, #f4732a);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(244, 115, 42, 0.13);
+}
+
+.gc-hero-icon {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  display: grid;
+  place-items: center;
+  margin: 25px auto 20px;
+  color: var(--primary-dark, #d95b19);
+  background: linear-gradient(145deg, #fff0e7, #ffe0cd);
+  border: 1px solid #f5d2bd;
+  border-radius: 25px;
+  box-shadow:
+    0 10px 25px rgba(244, 115, 42, 0.13),
+    inset 0 1px 0 #ffffff;
+}
+
+.gc-hero-icon::before {
+  position: absolute;
+  inset: -8px;
+  content: "";
+  border: 1px dashed rgba(244, 115, 42, 0.3);
+  border-radius: 29px;
+}
+
+.gc-hero-label {
+  display: inline-block;
+  margin-bottom: 12px;
+  padding: 7px 13px;
+  color: var(--primary-dark, #d95b19);
+  background: #fff0e7;
+  border: 1px solid rgba(244, 115, 42, 0.16);
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.gc-hero h1 {
+  max-width: 850px;
+  margin: 0 auto;
+  color: var(--navy-color, #030164);
+  font-size: clamp(29px, 4vw, 45px);
+  font-weight: 850;
+  line-height: 1.25;
+  letter-spacing: -0.5px;
+}
+
+.gc-hero-divider {
+  position: relative;
+  width: 80px;
+  height: 5px;
+  margin: 25px auto 0;
+  border-radius: 5px;
+  background: var(--primary-color, #f4732a);
+}
+
+.gc-hero-divider::after {
+  position: absolute;
+  left: 91px;
+  top: 0;
+  width: 26px;
+  height: 5px;
+  content: "";
+  background: var(--navy-color, #030164);
+  border-radius: 5px;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.gc-container {
+  position: relative;
+  z-index: 1;
+  width: min(1160px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 48px 0 75px;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.gc-introduction {
+  position: relative;
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  gap: 21px;
+  align-items: start;
+  max-width: 1080px;
+  margin: 0 auto 45px;
+  padding: 30px 32px;
+  background:
+    radial-gradient(circle at 100% 0, rgba(244, 115, 42, 0.07), transparent 30%),
+    #ffffff;
+  border: 1px solid #eee5df;
+  border-radius: 17px;
+  box-shadow: 0 10px 32px rgba(3, 1, 100, 0.055);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.gc-introduction:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(3, 1, 100, 0.09);
+}
+
+.gc-intro-icon {
+  position: relative;
+  width: 56px;
+  height: 56px;
+  display: grid;
+  place-items: center;
+  color: var(--primary-dark, #d95b19);
+  background: linear-gradient(145deg, #fff0e7, #ffe2d0);
+  border: 1px solid rgba(244, 115, 42, 0.18);
+  border-radius: 17px;
+}
+
+.gc-intro-icon::after {
+  position: absolute;
+  right: -5px;
+  bottom: -5px;
+  width: 14px;
+  height: 14px;
+  content: "";
+  background: var(--primary-color, #f4732a);
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+}
+
+.gc-intro-content p {
+  margin: 0 0 16px;
+  color: #555b75;
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.gc-intro-content p:first-child {
+  color: var(--dark-navy, #010736);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.gc-intro-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.gc-section-heading {
+  position: relative;
+  margin-bottom: 27px;
+  text-align: center;
+}
+
+.gc-section-heading span {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 7px 14px;
+  color: var(--primary-dark, #d95b19);
+  background: #fff0e7;
+  border: 1px solid rgba(244, 115, 42, 0.15);
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.gc-section-heading h2 {
+  margin: 0;
+  color: var(--navy-color, #030164);
+  font-size: clamp(23px, 3vw, 31px);
+  line-height: 1.35;
+  font-weight: 800;
+}
+
+.gc-section-heading h2::after {
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 13px auto 0;
+  content: "";
+  background: var(--primary-color, #f4732a);
+  border-radius: 10px;
+}
+
+.gc-heading-left {
+  text-align: left;
+}
+
+.gc-heading-left h2::after {
+  margin-left: 0;
+}
+
+/* =========================================
+   PRAYER SUPPORT LIST
+========================================= */
+
+.gc-prayer-support {
+  position: relative;
+  padding: 34px 27px 30px;
+  margin: 0 0 45px;
+  background:
+    radial-gradient(circle at 0 0, rgba(244, 115, 42, 0.07), transparent 27%),
+    #f8f9fc;
+  border: 1px solid #ececf2;
+  border-radius: 18px;
+}
+
+.gc-support-intro {
+  margin: 0 0 18px;
+  color: #555b75;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.gc-support-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.gc-support-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  min-height: 82px;
+  padding: 19px;
+  overflow: hidden;
+  background: #ffffff;
+  border: 1px solid #e7e8ef;
+  border-radius: 13px;
+  box-shadow: 0 4px 14px rgba(3, 1, 100, 0.035);
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+}
+
+.gc-support-item::after {
+  position: absolute;
+  right: -20px;
+  bottom: -30px;
+  width: 75px;
+  height: 75px;
+  content: "";
+  background: rgba(244, 115, 42, 0.05);
+  border-radius: 50%;
+}
+
+.gc-support-item:hover {
+  border-color: rgba(244, 115, 42, 0.4);
+  box-shadow: 0 9px 22px rgba(3, 1, 100, 0.075);
+  transform: translateY(-4px);
+}
+
+.gc-support-item span {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 38px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  color: var(--primary-dark, #d95b19);
+  background: linear-gradient(145deg, #fff0e7, #ffe2d0);
+  border: 1px solid rgba(244, 115, 42, 0.15);
+  border-radius: 11px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.gc-support-item p {
+  position: relative;
+  z-index: 1;
+  margin: 5px 0 0;
+  color: #424967;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.gc-support-item-wide {
+  grid-column: 1 / -1;
+}
+
+/* =========================================
+   VIDEO SECTIONS
+========================================= */
+
+.gc-video-section {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 36px;
+  margin: 40px 0 53px;
+  padding: 30px;
+  background:
+    radial-gradient(circle at 0 0, rgba(244, 115, 42, 0.08), transparent 30%),
+    #f8f9fc;
+  border: 1px solid #e7e8ef;
+  border-radius: 19px;
+  box-shadow: 0 9px 28px rgba(3, 1, 100, 0.045);
+  transition: box-shadow 0.3s ease;
+}
+
+.gc-video-section:hover {
+  box-shadow: 0 13px 32px rgba(3, 1, 100, 0.075);
+}
+
+.gc-video-section-reverse {
+  grid-template-columns: 0.95fr 1.05fr;
+  background:
+    radial-gradient(circle at 100% 0, rgba(244, 115, 42, 0.1), transparent 30%),
+    #fff8f3;
+  border-color: #f1e2d8;
+}
+
+.gc-video-column {
+  min-width: 0;
+}
+
+.gc-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  padding: 13px;
+  background: #ffffff;
+  border: 1px solid rgba(244, 115, 42, 0.16);
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(3, 1, 100, 0.055);
+}
+
+.gc-video-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #e9e9ef;
+  border: 3px solid #ffffff;
+  border-radius: 11px;
+  box-shadow: 0 5px 14px rgba(3, 1, 100, 0.10);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gc-video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(3, 1, 100, 0.16);
+}
+
+.gc-video-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.gc-video-card:hover img {
+  transform: scale(1.06);
+}
+
+.gc-play-icon {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  background: linear-gradient(
+    135deg,
+    rgba(1, 7, 54, 0.04),
+    rgba(1, 7, 54, 0.24)
+  );
+}
+
+.gc-play-icon svg {
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.5));
+  transition: transform 0.25s ease;
+}
+
+.gc-video-card:hover .gc-play-icon svg {
+  transform: scale(1.15);
+}
+
+.gc-video-text {
+  position: relative;
+  padding: 23px 24px;
+  background: rgba(255, 255, 255, 0.83);
+  border: 1px solid rgba(244, 115, 42, 0.13);
+  border-radius: 13px;
+}
+
+.gc-video-text p {
+  margin: 0 0 17px;
+  color: #555b75;
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.gc-video-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================
+   GENERAL SECTION
+========================================= */
+
+.gc-section {
+  position: relative;
+  padding-top: 50px;
+  margin-top: 44px;
+  border-top: 1px dashed rgba(3, 1, 100, 0.17);
+}
+
+/* =========================================
+   CONTACT SECTION
+========================================= */
+
+.gc-contact-headings {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+  margin-bottom: 19px;
+}
+
+.gc-contact-heading {
+  position: relative;
+  overflow: hidden;
+  padding: 20px 17px;
+  text-align: center;
+  background: linear-gradient(135deg, #fff5ef, #ffffff);
+  border: 1px solid #f1e0d5;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(3, 1, 100, 0.035);
+}
+
+.gc-contact-heading::before {
+  display: block;
+  width: 32px;
+  height: 3px;
+  margin: 0 auto 11px;
+  content: "";
+  background: var(--primary-color, #f4732a);
+  border-radius: 5px;
+}
+
+.gc-contact-heading h3 {
+  margin: 0 0 6px;
+  color: var(--navy-color, #030164);
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.55;
+}
+
+.gc-contact-heading span {
+  color: #737891;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.gc-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.gc-contact-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 13px;
+  padding: 17px 18px;
+  background: #ffffff;
+  border: 1px solid #e6e7ef;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(3, 1, 100, 0.035);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gc-contact-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(244, 115, 42, 0.4);
+  box-shadow: 0 9px 22px rgba(3, 1, 100, 0.07);
+}
+
+.gc-contact-number {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--navy-color, #030164);
+}
+
+.gc-contact-number svg {
+  color: var(--primary-color, #f4732a);
+}
+
+.gc-contact-number strong {
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.gc-contact-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.gc-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 12px;
+  color: #ffffff;
+  background: var(--navy-color, #030164);
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 750;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.gc-contact-actions a:hover {
+  transform: translateY(-2px);
+  background: var(--primary-color, #f4732a);
+}
+
+.gc-contact-actions a:last-child {
+  background: var(--primary-dark, #d95b19);
+}
+
+.gc-contact-actions a:last-child:hover {
+  background: var(--navy-color, #030164);
+}
+
+/* =========================================
+   BIBLE VERSES
+========================================= */
+
+.gc-testament-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.gc-testament-tabs button {
+  position: relative;
+  overflow: hidden;
+  padding: 12px 20px;
+  color: var(--navy-color, #030164);
+  background: #ffffff;
+  border: 1px solid #e1e3ec;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.gc-testament-tabs button:hover {
+  color: var(--primary-dark, #d95b19);
+  border-color: var(--primary-color, #f4732a);
+}
+
+.gc-testament-tabs button.active {
+  color: #ffffff;
+  background: var(--navy-color, #030164);
+  border-color: var(--navy-color, #030164);
+  box-shadow: 0 5px 15px rgba(3, 1, 100, 0.14);
+}
+
+.gc-testament-tabs button.active::after {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  content: "";
+  background: var(--primary-color, #f4732a);
+}
+
+.gc-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.gc-verse-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 39px 1fr;
+  align-items: start;
+  gap: 13px;
+  overflow: hidden;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e6e7ef;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(3, 1, 100, 0.035);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gc-verse-card::after {
+  position: absolute;
+  right: 8px;
+  bottom: -28px;
+  content: "”";
+  color: rgba(244, 115, 42, 0.09);
+  font-family: Georgia, serif;
+  font-size: 100px;
+  line-height: 1;
+  pointer-events: none;
+}
+
+.gc-verse-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 23px rgba(3, 1, 100, 0.075);
+}
+
+.gc-verse-count {
+  position: relative;
+  z-index: 1;
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  background: linear-gradient(
+    145deg,
+    var(--primary-color, #f4732a),
+    var(--primary-dark, #d95b19)
+  );
+  border-radius: 11px;
+  font-size: 13px;
+  font-weight: 800;
+  box-shadow: 0 4px 10px rgba(244, 115, 42, 0.18);
+}
+
+.gc-verse-content {
+  position: relative;
+  z-index: 1;
+}
+
+.gc-verse-content h3 {
+  margin: 2px 0 8px;
+  color: var(--navy-color, #030164);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.gc-verse-content p {
+  margin: 0;
+  color: #555b75;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* =========================================
+   FINAL MARK
+========================================= */
+
+.gc-final-mark {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  overflow: hidden;
+  margin-top: 44px;
+  padding: 25px;
+  color: var(--primary-dark, #d95b19);
+  background:
+    radial-gradient(circle at 0 50%, rgba(244, 115, 42, 0.1), transparent 30%),
+    #fff5ef;
+  border: 1px solid #f2dfd3;
+  border-radius: 14px;
+}
+
+.gc-final-mark::before,
+.gc-final-mark::after {
+  width: 35px;
+  height: 2px;
+  content: "";
+  background: rgba(244, 115, 42, 0.45);
+}
+
+.gc-final-mark p {
+  margin: 0;
+  color: var(--navy-color, #030164);
+  font-size: 14px;
+  font-weight: 850;
+  letter-spacing: 1.3px;
+  text-align: center;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .gc-video-section,
+  .gc-video-section-reverse {
+    gap: 23px;
+    padding: 22px;
+  }
+
+  .gc-contact-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 760px) {
+  .gc-hero {
+    padding: 49px 17px 51px;
+  }
+
+  .gc-hero-icon {
+    width: 68px;
+    height: 68px;
+  }
+
+  .gc-container {
+    width: min(100% - 28px, 620px);
+    padding-top: 30px;
+    padding-bottom: 55px;
+  }
+
+  .gc-introduction {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 22px;
+    margin-bottom: 32px;
+  }
+
+  .gc-prayer-support {
+    padding: 27px 17px 22px;
+  }
+
+  .gc-heading-left {
+    text-align: center;
+  }
+
+  .gc-heading-left h2::after {
+    margin-left: auto;
+  }
+
+  .gc-support-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gc-support-item-wide {
+    grid-column: auto;
+  }
+
+  .gc-video-section,
+  .gc-video-section-reverse {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin: 29px 0 38px;
+    padding: 17px;
+  }
+
+  .gc-video-section-reverse .gc-video-text {
+    order: 2;
+  }
+
+  .gc-video-section-reverse .gc-video-column {
+    order: 1;
+  }
+
+  .gc-video-text {
+    padding: 19px;
+  }
+
+  .gc-contact-headings,
+  .gc-contact-grid,
+  .gc-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gc-contact-card {
+    align-items: center;
+    flex-direction: row;
+  }
+
+  .gc-contact-actions {
+    width: auto;
+  }
+
+  .gc-section {
+    padding-top: 36px;
+    margin-top: 32px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .gc-ministry-name {
+    font-size: 10px;
+    letter-spacing: 0.9px;
+  }
+
+  .gc-hero h1 {
+    font-size: 27px;
+  }
+
+  .gc-video-grid {
+    gap: 8px;
+    padding: 9px;
+  }
+
+  .gc-video-section,
+  .gc-video-section-reverse {
+    padding: 12px;
+  }
+
+  .gc-support-item {
+    padding: 15px;
+  }
+
+  .gc-contact-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .gc-contact-actions {
+    width: 100%;
+  }
+
+  .gc-contact-actions a {
+    flex: 1;
+  }
+
+  .gc-testament-tabs button {
+    width: 100%;
+  }
+
+  .gc-verse-card {
+    padding: 16px;
+  }
+
+  .gc-intro-content p,
+  .gc-video-text p {
+    text-align: left;
+  }
+
+  .gc-final-mark {
+    gap: 7px;
+    padding: 19px 10px;
+  }
+
+  .gc-final-mark p {
+    font-size: 11px;
+    letter-spacing: 0.8px;
+  }
+}

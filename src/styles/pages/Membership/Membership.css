@@ -1,4 +1,4 @@
-
+﻿
 .ipm-page {
   width: 100%;
   overflow: hidden;
@@ -33,7 +33,7 @@
   display: inline-block;
   margin-bottom: 10px;
   color: var(--primary-dark, #d95b19);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.5px;
   line-height: 1.5;
@@ -59,7 +59,7 @@
   max-width: 720px;
   margin: 12px auto 0;
   color: var(--text-secondary, #555b75);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.8;
 }
 
@@ -105,7 +105,7 @@
 .ipm-vision-content > p {
   margin: 0 0 15px;
   color: var(--text-secondary, #555b75);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.85;
 }
 
@@ -129,7 +129,7 @@
 .ipm-vision-highlight p {
   margin: 0;
   color: var(--dark-navy, #010736);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.8;
 }
 
@@ -167,7 +167,7 @@
   top: 15px;
   right: 18px;
   color: #e9eaf2;
-  font-size: 34px;
+  font-size: 38.25px;
   font-weight: 900;
 }
 
@@ -186,7 +186,7 @@
   position: relative;
   margin: 0 0 10px;
   color: var(--dark-navy, #010736);
-  font-size: 17px;
+  font-size: 19.12px;
   font-weight: 750;
 }
 
@@ -194,7 +194,7 @@
   position: relative;
   margin: 0;
   color: var(--text-secondary, #555b75);
-  font-size: 13.5px;
+  font-size: 15.19px;
   line-height: 1.75;
 }
 
@@ -223,7 +223,7 @@
 .ipm-bank-warning p {
   margin: 0;
   color: var(--dark-navy, #010736);
-  font-size: 13.5px;
+  font-size: 15.19px;
   line-height: 1.75;
 }
 
@@ -252,7 +252,7 @@
 .ipm-prayer-contact-card h3 {
   margin: 13px 0 18px;
   color: var(--dark-navy, #010736);
-  font-size: 17px;
+  font-size: 19.12px;
 }
 
 .ipm-contact-grid {
@@ -272,7 +272,7 @@
   border-radius: 8px;
   color: var(--dark-navy, #010736);
   background: #fff;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 650;
   text-decoration: none;
   transition: 0.2s ease;
@@ -319,7 +319,7 @@
   top: 14px;
   right: 15px;
   color: #e7e8f0;
-  font-size: 27px;
+  font-size: 30.38px;
   font-weight: 900;
 }
 
@@ -331,20 +331,20 @@
 .ipm-scripture-card h3 {
   margin: 0 0 10px;
   color: var(--dark-navy, #010736);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
 }
 
 .ipm-scripture-card p {
   margin: 0 0 17px;
   color: var(--text-secondary, #555b75);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.7;
 }
 
 .ipm-scripture-version {
   color: var(--primary-dark, #d95b19);
-  font-size: 9px;
+  font-size: 10.12px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -369,7 +369,7 @@
 .ipm-invitation-content > p {
   margin: 0 0 13px;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.85;
 }
 
@@ -380,7 +380,7 @@
   border-radius: 7px;
   color: var(--dark-navy, #010736);
   background: #fff;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 850;
   line-height: 1.8;
 }
@@ -395,7 +395,7 @@
   border-radius: 7px;
   color: #fff;
   background: var(--primary-color, #f4732a);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 750;
   text-decoration: none;
   transition: background 0.2s ease, transform 0.2s ease;
@@ -433,7 +433,7 @@
 }
 
 .ipm-invitation-circle span {
-  font-size: 22px;
+  font-size: 24.75px;
   font-weight: 900;
   letter-spacing: 2px;
 }
@@ -441,7 +441,7 @@
 .ipm-invitation-circle small {
   margin-top: 4px;
   color: #ffb27e;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 3px;
 }
@@ -484,7 +484,7 @@
 .ipm-prayer-text p {
   margin: 0 0 13px;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.85;
 }
 
@@ -525,13 +525,13 @@
 
 .ipm-contact-panel-header h3 {
   margin: 0 0 6px;
-  font-size: 19px;
+  font-size: 21.38px;
 }
 
 .ipm-contact-panel-header p {
   margin: 0;
   color: rgba(255, 255, 255, 0.8);
-  font-size: 13px;
+  font-size: 14.62px;
 }
 
 .ipm-contact-panel-body {
@@ -545,7 +545,7 @@
   gap: 9px;
   margin: 0 0 15px;
   color: var(--dark-navy, #010736);
-  font-size: 15px;
+  font-size: 16.88px;
 }
 
 .ipm-contact-panel-body h4 svg,
@@ -563,7 +563,7 @@
   display: inline-block;
   margin: 0 20px 7px 0;
   color: var(--navy-color, #030164);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 650;
   text-decoration: none;
 }
@@ -576,7 +576,7 @@
   padding: 20px 25px;
   color: #fff;
   background: var(--navy-color, #030164);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 750;
   line-height: 1.8;
   text-align: center;
@@ -586,7 +586,7 @@
   display: block;
   margin-top: 8px;
   color: #ffb27e;
-  font-size: 11px;
+  font-size: 12.38px;
   letter-spacing: 0.8px;
 }
 
@@ -621,20 +621,20 @@
   border-radius: 8px;
   color: var(--primary-dark, #d95b19);
   background: var(--primary-light, #fff0e7);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 850;
 }
 
 .ipm-payment-methods h3 {
   margin: 0 0 9px;
   color: var(--dark-navy, #010736);
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .ipm-payment-methods p {
   margin: 0;
   color: var(--text-secondary, #555b75);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.75;
 }
 
@@ -666,14 +666,14 @@
 .ipm-bank-card-heading h3 {
   margin: 0;
   color: var(--dark-navy, #010736);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.5;
 }
 
 .ipm-bank-card > h4 {
   margin: 0 0 14px;
   color: var(--primary-dark, #d95b19);
-  font-size: 15px;
+  font-size: 16.88px;
 }
 
 .ipm-bank-card dl {
@@ -686,7 +686,7 @@
   gap: 12px;
   padding: 9px 0;
   border-top: 1px solid var(--border-color, #e5e7ef);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.5;
 }
 
@@ -710,19 +710,19 @@
 .ipm-remittance-card h3 {
   margin: 0 0 14px;
   color: var(--dark-navy, #010736);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.5;
 }
 
 .ipm-remittance-card strong {
   color: var(--primary-dark, #d95b19);
-  font-size: 14px;
+  font-size: 15.75px;
 }
 
 .ipm-remittance-card p {
   margin: 12px 0 0;
   color: var(--text-secondary, #555b75);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.8;
 }
 
@@ -768,14 +768,14 @@
 .ipm-closing-inner p {
   margin: 0 0 9px;
   color: #ffb27e;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
   letter-spacing: 0.7px;
 }
 
 .ipm-closing-inner strong {
   color: #fff;
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.7;
   letter-spacing: 0.5px;
 }
@@ -820,11 +820,11 @@
 
   .ipm-section-heading h1,
   .ipm-section-heading h2 {
-    font-size: 25px;
+    font-size: 28.12px;
   }
 
   .ipm-section-heading > p {
-    font-size: 13px;
+    font-size: 14.62px;
     line-height: 1.7;
   }
 
@@ -869,7 +869,7 @@
   }
 
   .ipm-invitation-circle span {
-    font-size: 18px;
+    font-size: 20.25px;
   }
 
   .ipm-prayer-card {
@@ -898,7 +898,7 @@
   }
 
   .ipm-closing-inner h2 {
-    font-size: 19px;
+    font-size: 21.38px;
   }
 }
 
@@ -909,11 +909,11 @@
 
   .ipm-section-heading h1,
   .ipm-section-heading h2 {
-    font-size: 23px;
+    font-size: 25.88px;
   }
 
   .ipm-contact-link {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .ipm-bank-card dl > div {
@@ -926,6 +926,7 @@
   }
 
   .ipm-contact-panel-header h3 {
-    font-size: 16px;
+    font-size: 18px;
   }
 }
+

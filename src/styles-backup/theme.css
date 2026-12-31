@@ -1,0 +1,66 @@
+
+:root {
+  /* ========================================
+     BRAND COLORS
+  ======================================== */
+
+  --primary-color: #F4732A;
+  --primary-dark: #D95B19;
+  --primary-light: #FFF0E7;
+
+  /* ========================================
+     NAVY COLORS
+  ======================================== */
+
+  --navy-color: #030164;
+  --dark-navy: #010736;
+
+  /* ========================================
+     BACKGROUND COLORS
+  ======================================== */
+
+  --white: #FFFFFF;
+  --background-color: #FFFFFF;
+  --light-background: #F8F9FC;
+  --orange-background: #FFF5EF;
+
+  /* ========================================
+     TEXT COLORS
+  ======================================== */
+
+  --text-color: #010736;
+  --text-primary: #010736;
+  --text-secondary: #555B75;
+  --heading-color: #010736;
+
+  /* ========================================
+     BORDER AND SHADOW
+  ======================================== */
+
+  --border-color: #E5E7EF;
+  --shadow: 0 5px 20px rgba(3, 1, 100, 0.08);
+  --shadow-hover: 0 10px 28px rgba(3, 1, 100, 0.13);
+
+  /* ========================================
+     STATUS COLORS
+  ======================================== */
+
+  --success-color: #218838;
+  --danger-color: #DC2626;
+
+  /* ========================================
+     COMMON DESIGN VALUES
+  ======================================== */
+
+  --container-width: 1180px;
+  --section-padding: 48px 0;
+  --border-radius: 12px;
+
+  /* Compatibility aliases for existing styles */
+  --accent: var(--primary-color);
+  --accent-bg: var(--primary-light);
+  --accent-border: var(--primary-dark);
+  --border: var(--border-color);
+  --text-h: var(--heading-color);
+  --social-bg: var(--light-background);
+}

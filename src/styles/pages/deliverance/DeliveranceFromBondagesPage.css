@@ -1,4 +1,4 @@
-
+﻿
 .bond-page {
   color: var(--text-color);
   background: var(--background-color);
@@ -77,7 +77,7 @@
   display: inline-block;
   margin-bottom: 17px;
   color: #ffc19c;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -130,7 +130,7 @@
   gap: 8px;
   margin-bottom: 9px;
   color: var(--primary-dark);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -155,7 +155,7 @@
 .bond-video-text p {
   margin: 0 0 19px;
   color: var(--text-secondary);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -179,7 +179,7 @@
 .bond-subheading {
   margin: 0 0 22px;
   color: var(--dark-navy);
-  font-size: 19px;
+  font-size: 21.38px;
 }
 
 .bond-support-grid {
@@ -224,7 +224,7 @@
   z-index: 1;
   margin: 2px 20px 0 0;
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.7;
 }
 
@@ -233,7 +233,7 @@
   right: 13px;
   bottom: 4px;
   color: rgba(3, 1, 100, 0.07);
-  font-size: 35px;
+  font-size: 39.38px;
   font-weight: 900;
 }
 
@@ -271,7 +271,7 @@
   color: var(--white);
   background: var(--navy-color);
   border-radius: 12px;
-  font-size: 18px;
+  font-size: 20.25px;
   font-weight: 800;
 }
 
@@ -283,13 +283,13 @@
 .bond-step-content h3 {
   margin: 1px 0 8px;
   color: var(--dark-navy);
-  font-size: 18px;
+  font-size: 20.25px;
 }
 
 .bond-step-content p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.7;
 }
 
@@ -324,14 +324,14 @@
 .bond-encouragement p {
   margin: 0 0 18px;
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.85;
 }
 
 .bond-encouragement strong {
   display: block;
   color: var(--dark-navy);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.8;
 }
 
@@ -366,13 +366,13 @@
 .bond-contact-secondary h2 {
   margin: 0 0 7px;
   color: var(--white);
-  font-size: 22px;
+  font-size: 24.75px;
 }
 
 .bond-contact-heading > span,
 .bond-contact-secondary > span {
   color: #ffd2b8;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
 }
 
@@ -395,7 +395,7 @@
 }
 
 .bond-contact-number > span {
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
   white-space: nowrap;
 }
@@ -413,7 +413,7 @@
   color: var(--white);
   background: var(--primary-color);
   border-radius: 7px;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   text-decoration: none;
   transition: background 0.2s ease;
@@ -527,7 +527,7 @@
 }
 
 .bond-video-text p {
-  font-size: 15px;
+  font-size: 16.88px;
   text-align: left;
 }
 
@@ -549,7 +549,7 @@
   border: 1px solid var(--border-color);
   border-radius: 9px;
   font: inherit;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -593,20 +593,20 @@
   color: var(--white);
   background: var(--primary-color);
   border-radius: 9px;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
 .bond-verse-card h4 {
   margin: 2px 0 8px;
   color: var(--dark-navy);
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .bond-verse-card p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.75;
 }
 
@@ -641,7 +641,7 @@
 .bond-prayer-content p {
   margin: 0 0 15px;
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -686,11 +686,11 @@
   }
 
   .bond-hero h1 {
-    font-size: 28px;
+    font-size: 31.5px;
   }
 
   .bond-hero h2 {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .bond-support-grid,
@@ -762,3 +762,4 @@
     padding: 8px;
   }
 }
+

@@ -1,4 +1,4 @@
-
+﻿
 /* =========================================
    MISSION AND VISION PAGE
 ========================================= */
@@ -81,7 +81,7 @@
   display: inline-block;
   margin-bottom: 13px;
   color: #ffd2b7;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   letter-spacing: 2px;
 }
@@ -98,7 +98,7 @@
   max-width: 760px;
   margin: 17px auto 0;
   color: rgba(255, 255, 255, 0.85);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.8;
 }
 
@@ -116,7 +116,7 @@
   gap: 8px;
   padding: 9px 15px;
   color: var(--white);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 600;
   background: rgba(255, 255, 255, 0.09);
   border: 1px solid rgba(255, 255, 255, 0.14);
@@ -138,7 +138,7 @@
   display: inline-block;
   margin-bottom: 8px;
   color: var(--primary-dark);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 750;
   letter-spacing: 1.6px;
 }
@@ -157,7 +157,7 @@
 .mv-section-heading > p {
   margin: 8px 0 0;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
 }
 
 .mv-heading-line {
@@ -222,7 +222,7 @@
 
 .mv-intro-side > span {
   color: #ffc29f;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   letter-spacing: 1.5px;
 }
@@ -231,7 +231,7 @@
   max-width: 230px;
   margin: 13px 0 0;
   color: var(--white);
-  font-size: 25px;
+  font-size: 28.12px;
   line-height: 1.45;
 }
 
@@ -255,7 +255,7 @@
 
 .mv-intro-content h2 {
   margin-bottom: 18px;
-  font-size: 25px;
+  font-size: 28.12px;
 }
 
 .mv-intro-content p,
@@ -263,7 +263,7 @@
 .mv-invitation-content > p {
   margin: 0 0 13px;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.85;
 }
 
@@ -302,7 +302,7 @@
   max-width: 650px;
   margin: 10px auto 0;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.7;
 }
 
@@ -341,7 +341,7 @@
 .mv-contact-heading h3 {
   margin: 0;
   color: var(--heading-color);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.5;
 }
 
@@ -349,7 +349,7 @@
   display: block;
   margin-bottom: 12px;
   color: var(--text-secondary);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   letter-spacing: 0.7px;
   text-transform: uppercase;
@@ -382,7 +382,7 @@
   display: block;
   margin-bottom: 6px;
   color: var(--text-secondary);
-  font-size: 9px;
+  font-size: 10.12px;
   font-weight: 750;
   letter-spacing: 0.7px;
 }
@@ -390,7 +390,7 @@
 .mv-number-details h4 {
   margin: 0;
   color: var(--heading-color);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 750;
   white-space: nowrap;
 }
@@ -411,7 +411,7 @@
   gap: 5px;
   min-width: 0;
   padding: 9px 6px;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   text-decoration: none;
   border-radius: 7px;
@@ -449,7 +449,7 @@
   padding-top: 14px;
   color: var(--text-secondary);
   border-top: 1px solid rgba(244, 115, 42, 0.16);
-  font-size: 11px;
+  font-size: 12.38px;
   line-height: 1.6;
 }
 
@@ -491,7 +491,7 @@
   }
 
   .mv-number-details h4 {
-    font-size: 14px;
+    font-size: 15.75px;
   }
 }
 /* ALTERNATING FEATURE ROWS */
@@ -549,14 +549,14 @@
 .mv-video-heading h3 {
   margin: 0;
   color: var(--heading-color);
-  font-size: 17px;
+  font-size: 19.12px;
   line-height: 1.4;
 }
 
 .mv-video-heading p {
   margin: 5px 0 0;
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.5;
 }
 
@@ -619,7 +619,7 @@
 
 .mv-feature-content h2 {
   margin-bottom: 17px;
-  font-size: 25px;
+  font-size: 28.12px;
 }
 
 .mv-feature-decoration {
@@ -641,7 +641,7 @@
 .mv-vision-list-heading {
   margin: 19px 0 12px;
   color: var(--heading-color);
-  font-size: 15px;
+  font-size: 16.88px;
 }
 
 .mv-vision-list {
@@ -672,14 +672,14 @@
 
 .mv-vision-item-number {
   color: var(--primary-dark);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
 }
 
 .mv-vision-item p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.55;
 }
 
@@ -711,7 +711,7 @@
 
 .mv-invitation-content h2 {
   margin-bottom: 13px;
-  font-size: 25px;
+  font-size: 28.12px;
 }
 
 .mv-invitation-highlight {
@@ -732,7 +732,7 @@
 }
 
 .mv-invitation-highlight strong {
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.7;
 }
 
@@ -762,7 +762,7 @@
   padding: 13px 22px;
   color: var(--text-secondary);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   background: var(--white);
   border: 1px solid var(--border-color);
@@ -772,7 +772,7 @@
 }
 
 .mv-bible-tabs button span {
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 500;
 }
 
@@ -816,7 +816,7 @@
   width: 32px;
   height: 32px;
   color: var(--primary-dark);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   background: var(--primary-light);
   border-radius: 9px;
@@ -825,13 +825,13 @@
 .mv-verse-card h3 {
   margin: 2px 0 7px;
   color: var(--heading-color);
-  font-size: 14px;
+  font-size: 15.75px;
 }
 
 .mv-verse-card p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 12.5px;
+  font-size: 14.06px;
   line-height: 1.75;
 }
 
@@ -866,13 +866,13 @@
 .mv-final-contact h2 {
   margin: 0 0 5px;
   color: var(--white);
-  font-size: 17px;
+  font-size: 19.12px;
 }
 
 .mv-final-contact p {
   margin: 0;
   color: rgba(255, 255, 255, 0.75);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.6;
 }
 
@@ -882,7 +882,7 @@
   gap: 8px;
   padding: 11px 16px;
   color: var(--white);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
@@ -936,15 +936,15 @@
   }
 
   .mv-hero h1 {
-    font-size: 32px;
+    font-size: 36px;
   }
 
   .mv-hero-content > p {
-    font-size: 14px;
+    font-size: 15.75px;
   }
 
   .mv-hero-label {
-    font-size: 10px;
+    font-size: 11.25px;
     letter-spacing: 1px;
   }
 
@@ -967,7 +967,7 @@
 
   .mv-intro-side h3 {
     max-width: 100%;
-    font-size: 21px;
+    font-size: 23.62px;
   }
 
   .mv-intro-decoration {
@@ -975,7 +975,7 @@
   }
 
   .mv-intro-content h2 {
-    font-size: 22px;
+    font-size: 24.75px;
   }
 
   .mv-contact-groups {
@@ -997,7 +997,7 @@
   }
 
   .mv-feature-content h2 {
-    font-size: 22px;
+    font-size: 24.75px;
   }
 
   .mv-video-panel {
@@ -1012,7 +1012,7 @@
   }
 
   .mv-invitation-content h2 {
-    font-size: 22px;
+    font-size: 24.75px;
   }
 
   .mv-bible-section {
@@ -1024,7 +1024,7 @@
     min-width: 0;
     flex: 1;
     padding: 12px 8px;
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .mv-verses-grid {
@@ -1060,7 +1060,7 @@
   }
 
   .mv-hero-bottom span {
-    font-size: 10px;
+    font-size: 11.25px;
   }
 
   .mv-vision-item {
@@ -1069,10 +1069,11 @@
   }
 
   .mv-vision-item p {
-    font-size: 11.5px;
+    font-size: 12.94px;
   }
 
   .mv-final-contact > a {
     margin-left: 0;
   }
 }
+

@@ -1,4 +1,4 @@
-
+﻿
 /* ==========================================
    MAIN WEBSITE HEADER
 ========================================== */
@@ -48,7 +48,7 @@
 
 .brand-content h1 {
   color: var(--navy-color);
-  font-size: 21px;
+  font-size: 23.62px;
   font-weight: 800;
   line-height: 1.25;
   letter-spacing: 0.3px;
@@ -57,7 +57,7 @@
 .brand-content p {
   margin-top: 3px;
   color: var(--text-secondary);
-  font-size: 11px;
+  font-size: 12.38px;
   line-height: 1.4;
 }
 
@@ -76,7 +76,7 @@
   align-items: center;
   gap: 7px;
   color: var(--dark-navy);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   transition: color 0.25s ease;
 }
@@ -98,7 +98,7 @@
   border-radius: 5px;
   background: var(--primary-color);
   color: var(--white);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   transition: all 0.25s ease;
 }
@@ -128,12 +128,12 @@
   }
 
   .brand-content h1 {
-    font-size: 13px;
+    font-size: 14.62px;
     letter-spacing: 0;
   }
 
   .brand-content p {
-    font-size: 9px;
+    font-size: 10.12px;
   }
 
   .header-actions {
@@ -146,17 +146,17 @@
 
   .header-donate-link {
     padding: 8px 10px;
-    font-size: 10px;
+    font-size: 11.25px;
   }
 }
 
 @media (max-width: 380px) {
   .brand-content h1 {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .brand-content p {
-    font-size: 8px;
+    font-size: 9px;
   }
 
   .brand-logo {
@@ -168,3 +168,4 @@
     padding: 7px 8px;
   }
 }
+

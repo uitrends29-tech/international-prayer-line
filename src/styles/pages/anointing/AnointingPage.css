@@ -1,4 +1,4 @@
-
+﻿
 .anoint-page {
   --anoint-orange: #F4732A;
   --anoint-orange-dark: #D95B19;
@@ -20,7 +20,7 @@
 .anoint-page p {
   margin: 0 0 15px;
   color: var(--anoint-text);
-  font-size: 15.5px;
+  font-size: 17.44px;
   line-height: 1.85;
 }
 
@@ -52,7 +52,7 @@
   border: 1px solid rgba(255, 255, 255, .25);
   border-radius: 7px;
   color: #fff;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.4px;
 }
@@ -148,7 +148,7 @@
   display: inline-block;
   margin-bottom: 10px;
   color: var(--anoint-orange-dark);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 850;
   letter-spacing: 1.5px;
 }
@@ -230,7 +230,7 @@
   z-index: 1;
   margin: 0 0 10px;
   color: var(--anoint-navy);
-  font-size: 18px;
+  font-size: 20.25px;
   font-weight: 850;
   line-height: 1.45;
 }
@@ -239,7 +239,7 @@
   position: relative;
   z-index: 1;
   margin: 0;
-  font-size: 14px;
+  font-size: 15.75px;
 }
 
 .anoint-reasons-section {
@@ -293,7 +293,7 @@
   border-radius: 10px;
   background: var(--anoint-orange-light);
   color: var(--anoint-orange-dark);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 850;
 }
 
@@ -301,7 +301,7 @@
   flex: 1;
   margin: 0;
   color: var(--anoint-dark);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 650;
   line-height: 1.6;
 }
@@ -347,7 +347,7 @@
 .anoint-desire-section h2 {
   margin: 0 0 8px;
   color: var(--anoint-navy);
-  font-size: 19px;
+  font-size: 21.38px;
   font-weight: 850;
 }
 
@@ -397,7 +397,7 @@
 
 .anoint-contact-number strong {
   color: var(--anoint-dark);
-  font-size: 15px;
+  font-size: 16.88px;
 }
 
 .anoint-contact-actions {
@@ -413,7 +413,7 @@
   border-radius: 7px;
   background: var(--anoint-orange-light);
   color: var(--anoint-navy);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 750;
   text-decoration: none;
   transition: .2s ease;
@@ -435,7 +435,7 @@
 .anoint-contact-secondary h3 {
   margin: 0;
   color: var(--anoint-navy);
-  font-size: 19px;
+  font-size: 21.38px;
   font-weight: 850;
 }
 
@@ -462,7 +462,7 @@
 }
 
 .anoint-video-content p {
-  font-size: 14.5px;
+  font-size: 16.31px;
 }
 
 .anoint-video-grid {
@@ -501,7 +501,7 @@
   gap: 7px;
   padding: 9px 11px;
   color: var(--anoint-navy);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 750;
 }
 
@@ -524,7 +524,7 @@
   background: #fff;
   color: var(--anoint-navy);
   cursor: pointer;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
   transition: .2s ease;
 }
@@ -569,14 +569,14 @@
   border-radius: 9px;
   background: var(--anoint-orange-light);
   color: var(--anoint-orange-dark);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 850;
 }
 
 .anoint-verse-card h3 {
   margin: 1px 0 9px;
   color: var(--anoint-navy);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 850;
 }
 
@@ -584,7 +584,7 @@
   margin: 0;
   color: var(--anoint-text);
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.8;
   white-space: pre-line;
 }
@@ -638,7 +638,7 @@
 .anoint-final-contact h3 {
   margin: 0 0 7px;
   color: var(--anoint-navy);
-  font-size: 19px;
+  font-size: 21.38px;
   font-weight: 850;
 }
 
@@ -655,7 +655,7 @@
 .anoint-final-contact .anoint-contact-note {
   margin-top: 17px;
   color: var(--anoint-muted);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 500;
 }
 
@@ -751,7 +751,7 @@
 
   .anoint-video-caption {
     padding: 8px;
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .anoint-tabs {
@@ -808,7 +808,7 @@
   color: #fff;
   background: var(--primary-color, #f4732a);
   text-decoration: none;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
 }
 
@@ -844,7 +844,7 @@
 .anoint-final-contact h3 {
   margin: 0 0 10px;
   color: var(--anoint-navy);
-  font-size: 19px;
+  font-size: 21.38px;
   font-weight: 850;
 }
 
@@ -880,7 +880,7 @@
 
 .anoint-final-number > strong {
   color: var(--anoint-navy);
-  font-size: 15px;
+  font-size: 16.88px;
 }
 
 .anoint-final-actions {
@@ -898,7 +898,7 @@
   color: #fff;
   background: var(--anoint-orange);
   text-decoration: none;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 750;
   transition: 0.25s ease;
 }
@@ -987,7 +987,7 @@
   display: block;
   margin-bottom: 16px;
   color: #ffd1b5;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -999,7 +999,7 @@
   gap: 9px;
   margin-bottom: 14px;
   color: #ffb17f;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   letter-spacing: 1.4px;
 }
@@ -1029,7 +1029,7 @@
   max-width: 700px;
   margin: 0 auto 25px;
   color: rgba(255, 255, 255, 0.85);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.8;
 }
 
@@ -1044,7 +1044,7 @@
   border-radius: 5px;
   background: #f4732a;
   color: #ffffff;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   text-decoration: none;
   transition: all 0.25s ease;
@@ -1159,7 +1159,7 @@
   }
 
   .anoint-hero-content p {
-    font-size: 14px;
+    font-size: 15.75px;
     line-height: 1.7;
   }
 
@@ -1177,26 +1177,26 @@
   }
 
   .anoint-ministry-name {
-    font-size: 10px;
+    font-size: 11.25px;
     letter-spacing: 1.3px;
   }
 
   .anoint-slide-category {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .anoint-hero-content h1 {
-    font-size: 29px;
+    font-size: 32.62px;
   }
 
   .anoint-hero-content p {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .anoint-hero-button {
     min-height: 42px;
     padding: 10px 16px;
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .anoint-hero-arrow {
@@ -1213,5 +1213,6 @@
     width: 19px;
   }
 }
+
 
 

@@ -1,4 +1,4 @@
-
+﻿
 .complete-healing-page {
   overflow: hidden;
   color: var(--text-color);
@@ -30,7 +30,7 @@
   display: inline-block;
   margin-bottom: 13px;
   color: var(--primary-color);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.4px;
   line-height: 1.6;
@@ -126,12 +126,12 @@
 .complete-intro-art h2 {
   margin: 0 0 10px;
   color: var(--navy-color);
-  font-size: 20px;
+  font-size: 22.5px;
 }
 
 .complete-intro-art span {
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
 }
 
@@ -145,7 +145,7 @@
 .complete-intro-content p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -199,14 +199,14 @@
 .complete-area-content h2 {
   margin: 0 0 15px;
   color: var(--navy-color);
-  font-size: 20px;
+  font-size: 22.5px;
   line-height: 1.5;
 }
 
 .complete-area-content p {
   margin: 0 0 13px;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -254,7 +254,7 @@
 .complete-contact-invitation {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -280,7 +280,7 @@
 .complete-healing-statement h3 {
   margin: 0;
   color: var(--navy-color);
-  font-size: 19px;
+  font-size: 21.38px;
   line-height: 1.7;
 }
 
@@ -306,7 +306,7 @@
 
 .complete-bible-promise p {
   margin: 0;
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
   line-height: 1.7;
   text-align: center;
@@ -316,7 +316,7 @@
   margin: 20px 0 0;
   padding: 15px 18px;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.8;
   border-left: 4px solid var(--primary-color);
   border-radius: 8px;
@@ -399,14 +399,14 @@
 .complete-video-content h3 {
   margin: 0 0 13px;
   color: var(--navy-color);
-  font-size: 18px;
+  font-size: 20.25px;
   line-height: 1.5;
 }
 
 .complete-video-content p {
   margin: 0 0 22px;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.85;
   text-align: justify;
 }
@@ -447,20 +447,20 @@
   display: inline-block;
   margin-bottom: 10px;
   color: var(--primary-dark);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
 }
 
 .complete-verse-card h3 {
   margin: 0 0 11px;
   color: var(--navy-color);
-  font-size: 17px;
+  font-size: 19.12px;
 }
 
 .complete-verse-card p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.85;
   white-space: pre-line;
 }
@@ -478,7 +478,7 @@
   gap: 9px;
   padding: 13px 23px;
   color: var(--white);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   border: 1px solid var(--primary-dark);
   border-radius: 9px;
@@ -512,14 +512,14 @@
 .complete-contact-headings h3 {
   margin: 0;
   color: var(--navy-color);
-  font-size: 16px;
+  font-size: 18px;
   text-align: center;
 }
 
 .complete-whatsapp-label {
   margin: 0 0 18px;
   color: var(--primary-dark);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
   text-align: center;
 }
@@ -547,7 +547,7 @@
 
 .complete-contact-card > span {
   color: var(--navy-color);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
 }
 
@@ -562,7 +562,7 @@
   gap: 5px;
   padding: 8px 11px;
   color: var(--white);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   text-decoration: none;
   border-radius: 7px;
@@ -620,7 +620,7 @@
   }
 
   .complete-area-content h2 {
-    font-size: 18px;
+    font-size: 20.25px;
   }
 
   .complete-video-row {
@@ -651,7 +651,7 @@
   }
 
   .complete-healing-statement h3 {
-    font-size: 16px;
+    font-size: 18px;
   }
 
   .complete-bible-promise {
@@ -677,3 +677,4 @@
     flex: 1;
   }
 }
+

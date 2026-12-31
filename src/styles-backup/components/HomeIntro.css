@@ -1,0 +1,371 @@
+
+/* =========================================
+   HOME INTRO SECTION
+========================================= */
+
+.home-intro-section {
+  padding: 42px 0;
+  background: var(--white);
+}
+
+.home-intro-container {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 26px 38px;
+  align-items: center;
+}
+
+/* =========================================
+   LEFT IMAGE
+========================================= */
+
+.home-intro-image-wrap {
+  position: relative;
+  height: 350px;
+  overflow: hidden;
+  border-radius: 13px;
+  background: var(--navy-color);
+}
+
+.home-intro-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: var(--white);
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(244, 115, 42, 0.22),
+      transparent 65%
+    ),
+    linear-gradient(135deg, #030164, #010736);
+}
+
+.home-intro-image-placeholder svg {
+  color: var(--primary-color);
+}
+
+.home-intro-image-placeholder span {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  text-align: center;
+}
+
+.home-intro-image-placeholder small {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.home-intro-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-intro-image-label {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 11px 16px;
+  color: var(--white);
+  background: rgba(3, 1, 100, 0.94);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 5px;
+}
+
+.home-intro-image-label span {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.home-intro-image-label small {
+  font-size: 11px;
+}
+
+/* =========================================
+   RIGHT INTRO CONTENT
+========================================= */
+
+.home-intro-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 13px;
+}
+
+.home-intro-eyebrow {
+  color: var(--primary-color);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.home-intro-content > h2 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: clamp(23px, 2.8vw, 32px);
+  line-height: 1.35;
+  font-weight: 800;
+}
+
+/* =========================================
+   MOTTO AND DIVINE CALLING
+========================================= */
+
+.home-intro-statement {
+  width: 100%;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 14px;
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 8px;
+  transition: 0.25s ease;
+}
+
+.home-intro-statement:hover {
+  border-color: var(--primary-color);
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+
+.home-intro-statement-icon {
+  flex-shrink: 0;
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  color: var(--primary-color);
+  background: var(--primary-light);
+  border-radius: 8px;
+}
+
+.home-intro-statement h3 {
+  margin: 1px 0 5px;
+  color: var(--navy-color);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.home-intro-statement p {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: 12px;
+  line-height: 1.7;
+  font-weight: 600;
+}
+
+/* =========================================
+   HEARTFELT WELCOME
+========================================= */
+
+.home-intro-welcome {
+  grid-column: 1 / -1;
+  width: 100%;
+  padding-top: 5px;
+}
+
+.home-intro-welcome-heading {
+  margin-bottom: 15px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.home-intro-welcome-heading > span {
+  display: inline-block;
+  margin-bottom: 6px;
+  color: var(--primary-color);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.home-intro-welcome-heading h2 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: clamp(21px, 2.5vw, 28px);
+  line-height: 1.4;
+  font-weight: 800;
+}
+
+.home-intro-welcome-text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.home-intro-welcome-text p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.85;
+  text-align: justify;
+}
+
+.home-intro-welcome-text .home-intro-greeting {
+  color: var(--dark-navy);
+  font-weight: 700;
+}
+
+.home-intro-welcome-text .home-intro-you-are-welcome {
+  width: fit-content;
+  padding: 6px 13px;
+  color: var(--primary-color);
+  background: var(--primary-light);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 4px;
+  font-weight: 800;
+}
+
+/* =========================================
+   MESSAGE TO THE WORLD
+========================================= */
+
+.home-intro-world-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 18px;
+  padding: 19px 20px;
+  color: var(--white);
+  background: linear-gradient(110deg, #030164, #010736);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.home-intro-world-icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  color: var(--primary-color);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+}
+
+.home-intro-world-message h3 {
+  margin: 0 0 7px;
+  color: var(--primary-color);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.home-intro-world-message p {
+  margin: 0;
+  color: var(--white);
+  font-size: 12px;
+  line-height: 1.8;
+  font-weight: 700;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 850px) {
+  .home-intro-container {
+    gap: 22px;
+  }
+
+  .home-intro-image-wrap {
+    height: 320px;
+  }
+
+  .home-intro-content > h2 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 650px) {
+  .home-intro-section {
+    padding: 28px 0;
+  }
+
+  .home-intro-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .home-intro-image-wrap {
+    height: 260px;
+  }
+
+  .home-intro-content > h2 {
+    font-size: 25px;
+  }
+
+  .home-intro-welcome {
+    grid-column: 1;
+  }
+
+  .home-intro-welcome-text p {
+    text-align: left;
+    font-size: 12.5px;
+  }
+
+  .home-intro-world-message {
+    padding: 15px;
+    gap: 10px;
+  }
+}
+.home-intro-image-wrap {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.home-intro-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.home-intro-image-label {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 35px 20px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: linear-gradient(
+    transparent,
+    rgba(1, 7, 54, 0.88)
+  );
+  color: #FFFFFF;
+}
+
+.home-intro-image-label span {
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.home-intro-image-label small {
+  color: #FFFFFF;
+  font-size: 12px;
+}

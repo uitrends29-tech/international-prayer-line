@@ -1,4 +1,4 @@
-
+﻿
 .sins-page {
   overflow: hidden;
   color: var(--text-color);
@@ -80,7 +80,7 @@
   gap: 9px;
   margin-bottom: 20px;
   color: #ffd2b9;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   letter-spacing: 1.1px;
 }
@@ -139,7 +139,7 @@
 
 .sins-page p {
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.85;
 }
 
@@ -166,7 +166,7 @@
   display: inline-block;
   margin-bottom: 9px;
   color: var(--primary-dark);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.25px;
 }
@@ -191,7 +191,7 @@
 .sins-subheading {
   margin: 0 0 18px;
   color: var(--dark-navy);
-  font-size: 17px;
+  font-size: 19.12px;
   font-weight: 800;
 }
 
@@ -235,7 +235,7 @@
 
 .sins-struggle-card > span:last-child {
   color: var(--dark-navy);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 600;
   line-height: 1.65;
 }
@@ -281,20 +281,20 @@
   border-radius: 11px;
   color: var(--white);
   background: var(--navy-color);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
 }
 
 .sins-step-card h3 {
   margin: 1px 0 7px;
   color: var(--dark-navy);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
 }
 
 .sins-step-card p {
   margin: 0;
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.75;
 }
 
@@ -321,7 +321,7 @@
 .sins-encouragement h3 {
   margin: 0;
   color: var(--dark-navy);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
   line-height: 1.7;
 }
@@ -349,7 +349,7 @@
 .sins-final-contact-heading h2 {
   margin: 0;
   color: var(--dark-navy);
-  font-size: 17px;
+  font-size: 19.12px;
   font-weight: 800;
 }
 
@@ -359,7 +359,7 @@
   border-radius: 6px;
   color: var(--primary-dark);
   background: var(--primary-light);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 700;
 }
 
@@ -383,7 +383,7 @@
 
 .sins-contact-phone {
   color: var(--dark-navy);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
 }
 
@@ -400,7 +400,7 @@
   border-radius: 6px;
   color: var(--white);
   background: var(--navy-color);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   text-decoration: none;
   transition: 0.2s ease;
@@ -523,7 +523,7 @@
   color: var(--dark-navy);
   background: var(--white);
   font-family: inherit;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   cursor: pointer;
   transition: 0.2s ease;
@@ -568,20 +568,20 @@
   border-radius: 9px;
   color: var(--primary-dark);
   background: var(--primary-light);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
 .sins-verse-card h4 {
   margin: 1px 0 7px;
   color: var(--dark-navy);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
 }
 
 .sins-verse-card p {
   margin: 0;
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.75;
 }
 
@@ -664,11 +664,11 @@
   }
 
   .sins-hero h1 {
-    font-size: 29px;
+    font-size: 32.62px;
   }
 
   .sins-hero h2 {
-    font-size: 18px;
+    font-size: 20.25px;
   }
 
   .sins-intro,
@@ -708,7 +708,7 @@
 
   .sins-contact-heading h2,
   .sins-final-contact-heading h2 {
-    font-size: 15px;
+    font-size: 16.88px;
   }
 
   .sins-contact-item {
@@ -736,7 +736,7 @@
   }
 
   .sins-prayer-content h2 {
-    font-size: 23px;
+    font-size: 25.88px;
   }
 }
 
@@ -750,3 +750,4 @@
     justify-content: center;
   }
 }
+

@@ -1,0 +1,542 @@
+
+.dp-sub-page {
+  color: var(--text-color, #010736);
+  background: #fff;
+  overflow: hidden;
+}
+
+.dp-sub-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* Hero */
+
+.dp-sub-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 65px 0;
+  color: #fff;
+  text-align: center;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(244, 115, 42, 0.2), transparent 28%),
+    radial-gradient(circle at 88% 80%, rgba(244, 115, 42, 0.15), transparent 30%),
+    linear-gradient(125deg, #030164, #010736);
+}
+
+.dp-sub-hero-decoration {
+  position: absolute;
+  z-index: -1;
+  width: 230px;
+  height: 230px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+}
+
+.dp-sub-hero-decoration-one {
+  top: -130px;
+  left: -60px;
+}
+
+.dp-sub-hero-decoration-two {
+  right: -100px;
+  bottom: -150px;
+  width: 310px;
+  height: 310px;
+}
+
+.dp-sub-hero-content {
+  position: relative;
+  max-width: 900px;
+}
+
+.dp-sub-hero-label {
+  display: inline-block;
+  padding: 8px 17px;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.dp-sub-hero h1 {
+  margin: 20px 0;
+  color: #fff;
+  font-size: clamp(29px, 4.5vw, 45px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.dp-sub-hero-divider {
+  display: block;
+  width: 72px;
+  height: 4px;
+  margin: 0 auto 18px;
+  border-radius: 10px;
+  background: var(--primary-color, #f4732a);
+}
+
+.dp-sub-hero-content > p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* General section */
+
+.dp-sub-section {
+  padding: 52px 0;
+}
+
+.dp-sub-section-heading {
+  max-width: 800px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.dp-sub-section-heading > span,
+.dp-sub-copy-label {
+  color: var(--primary-color, #f4732a);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.dp-sub-section-heading h2 {
+  margin: 10px 0 0;
+  color: var(--dark-navy, #010736);
+  font-size: clamp(24px, 3vw, 33px);
+  line-height: 1.3;
+}
+
+/* Video and content rows */
+
+.dp-sub-content-section {
+  background: var(--light-background, #f8f9fc);
+}
+
+.dp-sub-video-row {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 42px;
+  padding: 8px 0 36px;
+}
+
+.dp-sub-video-row + .dp-sub-video-row {
+  padding: 36px 0 8px;
+  border-top: 1px solid var(--border-color, #e5e7ef);
+}
+
+.dp-sub-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.dp-sub-video-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border: 3px solid #fff;
+  border-radius: 11px;
+  background: #e8eaf1;
+  box-shadow: 0 5px 17px rgba(3, 1, 100, 0.12);
+}
+
+.dp-sub-video-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.dp-sub-video-card:hover img {
+  transform: scale(1.06);
+}
+
+.dp-sub-video-play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: rgba(3, 1, 100, 0.13);
+  transition: background 0.25s ease;
+}
+
+.dp-sub-video-play svg {
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.4));
+}
+
+.dp-sub-video-card:hover .dp-sub-video-play {
+  background: rgba(3, 1, 100, 0.3);
+}
+
+.dp-sub-copy {
+  padding: 8px 0;
+}
+
+.dp-sub-copy h2 {
+  margin: 10px 0 18px;
+  color: var(--navy-color, #030164);
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.35;
+}
+
+.dp-sub-copy p {
+  margin: 0 0 15px;
+  color: var(--text-secondary, #555b75);
+  font-size: 14px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.dp-sub-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.dp-sub-copy strong {
+  color: var(--dark-navy, #010736);
+}
+
+/* Contact panels */
+
+.dp-sub-contact-section {
+  padding: 20px 0;
+  background: #fff;
+}
+
+.dp-sub-contact-panel {
+  overflow: hidden;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 13px;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(3, 1, 100, 0.06);
+}
+
+.dp-sub-contact-header {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 15px 20px;
+  color: #fff;
+  background: var(--navy-color, #030164);
+}
+
+.dp-sub-contact-icon {
+  display: grid;
+  width: 43px;
+  height: 43px;
+  flex: 0 0 43px;
+  place-items: center;
+  color: #fff;
+  border-radius: 11px;
+  background: var(--primary-color, #f4732a);
+}
+
+.dp-sub-contact-header h2 {
+  margin: 0 0 3px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.dp-sub-contact-header span {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 12px;
+}
+
+.dp-sub-contact-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 24px;
+  padding: 8px 20px 12px;
+}
+
+.dp-sub-contact-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 0;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border-color, #e5e7ef);
+}
+
+.dp-sub-contact-number {
+  color: var(--dark-navy, #010736);
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.dp-sub-contact-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.dp-sub-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 34px;
+  padding: 7px 10px;
+  color: var(--navy-color, #030164);
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 7px;
+  background: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.dp-sub-contact-actions a:hover {
+  color: #fff;
+  border-color: var(--primary-color, #f4732a);
+  background: var(--primary-color, #f4732a);
+}
+
+/* Bible verses */
+
+.dp-sub-bible-section {
+  background: #fff;
+}
+
+.dp-sub-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 auto 25px;
+}
+
+.dp-sub-tabs button {
+  min-height: 43px;
+  padding: 10px 18px;
+  color: var(--navy-color, #030164);
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 8px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.dp-sub-tabs button:hover,
+.dp-sub-tabs button.active {
+  color: #fff;
+  border-color: var(--navy-color, #030164);
+  background: var(--navy-color, #030164);
+}
+
+.dp-sub-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.dp-sub-verse-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 17px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-left: 3px solid var(--primary-color, #f4732a);
+  border-radius: 9px;
+  background: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dp-sub-verse-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px rgba(3, 1, 100, 0.07);
+}
+
+.dp-sub-verse-number {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
+  place-items: center;
+  color: var(--primary-dark, #d95b19);
+  border-radius: 8px;
+  background: var(--primary-light, #fff0e7);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.dp-sub-verse-content h3 {
+  margin: 2px 0 7px;
+  color: var(--navy-color, #030164);
+  font-size: 15px;
+}
+
+.dp-sub-verse-content p {
+  margin: 0;
+  color: var(--text-secondary, #555b75);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* Prayer */
+
+.dp-sub-prayer-section {
+  padding: 52px 0;
+  background:
+    radial-gradient(circle at 5% 95%, rgba(244, 115, 42, 0.1), transparent 25%),
+    var(--light-background, #f8f9fc);
+}
+
+.dp-sub-prayer-card {
+  max-width: 940px;
+  margin: 0 auto;
+  padding: 35px 42px;
+  border: 1px solid var(--border-color, #e5e7ef);
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 8px 30px rgba(3, 1, 100, 0.07);
+  text-align: center;
+}
+
+.dp-sub-prayer-icon {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 17px;
+  place-items: center;
+  color: var(--primary-dark, #d95b19);
+  border-radius: 15px;
+  background: var(--primary-light, #fff0e7);
+}
+
+.dp-sub-prayer-card h2 {
+  margin: 10px 0 25px;
+  color: var(--navy-color, #030164);
+  font-size: clamp(24px, 3vw, 32px);
+}
+
+.dp-sub-prayer-copy {
+  text-align: left;
+}
+
+.dp-sub-prayer-copy p {
+  margin: 0 0 16px;
+  color: var(--text-secondary, #555b75);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.dp-sub-prayer-copy p:first-child,
+.dp-sub-prayer-copy strong {
+  color: var(--dark-navy, #010736);
+  font-weight: 800;
+}
+
+.dp-sub-prayer-copy p:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .dp-sub-video-row {
+    gap: 25px;
+  }
+
+  .dp-sub-contact-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 700px) {
+  .dp-sub-container {
+    width: calc(100% - 30px);
+  }
+
+  .dp-sub-hero {
+    padding: 52px 0;
+  }
+
+  .dp-sub-section {
+    padding: 38px 0;
+  }
+
+  .dp-sub-video-row,
+  .dp-sub-video-row-reverse {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding-bottom: 28px;
+  }
+
+  .dp-sub-video-row-reverse .dp-sub-copy {
+    order: 1;
+  }
+
+  .dp-sub-video-row-reverse .dp-sub-video-column {
+    order: 2;
+  }
+
+  .dp-sub-copy p {
+    font-size: 13px;
+    line-height: 1.8;
+    text-align: left;
+  }
+
+  .dp-sub-contact-list {
+    grid-template-columns: 1fr;
+  }
+
+  .dp-sub-contact-item {
+    align-items: center;
+    flex-direction: row;
+  }
+
+  .dp-sub-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dp-sub-tabs {
+    flex-direction: column;
+  }
+
+  .dp-sub-prayer-card {
+    padding: 25px 19px;
+  }
+
+  .dp-sub-prayer-copy p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+}
+
+@media (max-width: 420px) {
+  .dp-sub-contact-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .dp-sub-contact-actions {
+    width: 100%;
+  }
+
+  .dp-sub-contact-actions a {
+    flex: 1;
+  }
+
+  .dp-sub-video-grid {
+    gap: 9px;
+  }
+}

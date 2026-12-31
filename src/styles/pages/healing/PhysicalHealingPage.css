@@ -1,4 +1,4 @@
-
+﻿
 .ph-page {
   overflow: hidden;
   color: var(--text-color);
@@ -34,7 +34,7 @@
   display: inline-block;
   margin-bottom: 12px;
   color: var(--primary-color);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -121,7 +121,7 @@
 .ph-section-heading p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.8;
 }
 
@@ -155,7 +155,7 @@
 .ph-support-content p {
   margin: 0 0 17px;
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -212,7 +212,7 @@
 
 .ph-condition-card > span:last-child {
   color: var(--dark-navy);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 650;
   line-height: 1.65;
 }
@@ -309,14 +309,14 @@
 .ph-video-message h3 {
   margin: 0 0 13px;
   color: var(--dark-navy);
-  font-size: 21px;
+  font-size: 23.62px;
   font-weight: 800;
 }
 
 .ph-video-message p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.9;
 }
 
@@ -344,7 +344,7 @@
   padding: 12px 20px;
   color: var(--dark-navy);
   font: inherit;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 750;
   background: var(--white);
   border: 1px solid var(--border-color);
@@ -394,7 +394,7 @@
   height: 34px;
   place-items: center;
   color: var(--primary-dark);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   background: var(--primary-light);
   border-radius: 10px;
@@ -403,7 +403,7 @@
 .ph-verse-card h3 {
   margin: 0 0 10px;
   color: var(--navy-color);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
 }
 
@@ -411,7 +411,7 @@
   margin: 0;
   color: var(--text-secondary);
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.85;
   white-space: pre-line;
 }
@@ -484,7 +484,7 @@
 .ph-prayer-text p {
   margin: 0 0 16px;
   color: rgba(255, 255, 255, 0.88);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.9;
 }
 
@@ -516,7 +516,7 @@
 .ph-contact-heading h3 {
   margin: 0;
   color: var(--primary-dark);
-  font-size: 17px;
+  font-size: 19.12px;
   font-weight: 750;
 }
 
@@ -528,7 +528,7 @@
 .ph-contact-label {
   margin: 0 0 15px;
   color: var(--dark-navy);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
   text-align: center;
 }
@@ -553,7 +553,7 @@
 
 .ph-number-card > span {
   color: var(--dark-navy);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 750;
   letter-spacing: 0.2px;
 }
@@ -571,7 +571,7 @@
   justify-content: center;
   padding: 7px 10px;
   color: var(--navy-color);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 750;
   text-decoration: none;
   background: var(--light-background);
@@ -599,7 +599,7 @@
   gap: 7px;
   align-items: center;
   color: var(--navy-color);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 750;
   text-decoration: none;
   transition: color 0.2s ease;
@@ -644,11 +644,11 @@
   }
 
   .ph-hero h1 {
-    font-size: 34px;
+    font-size: 38.25px;
   }
 
   .ph-hero h2 {
-    font-size: 14px;
+    font-size: 15.75px;
   }
 
   .ph-section {
@@ -669,7 +669,7 @@
 
   .ph-intro p,
   .ph-support-content p {
-    font-size: 14px;
+    font-size: 15.75px;
     text-align: left;
   }
 
@@ -705,7 +705,7 @@
     min-width: 0;
     flex: 1;
     padding: 11px 8px;
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .ph-verse-card {
@@ -732,7 +732,7 @@
 
 @media (max-width: 380px) {
   .ph-hero h1 {
-    font-size: 29px;
+    font-size: 32.62px;
   }
 
   .ph-video-grid {
@@ -741,6 +741,7 @@
 
   .ph-number-actions a {
     padding: 7px 6px;
-    font-size: 11px;
+    font-size: 12.38px;
   }
 }
+

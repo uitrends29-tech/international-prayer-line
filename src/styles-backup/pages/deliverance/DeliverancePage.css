@@ -1,0 +1,1083 @@
+
+.deliverance-page {
+  color: var(--text-color);
+  background: var(--background-color);
+  overflow: hidden;
+}
+
+.deliverance-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.deliverance-section {
+  margin: 58px 0;
+}
+
+/* HERO */
+
+.deliverance-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 76px 0 72px;
+  color: var(--white);
+  background: linear-gradient(125deg, #030164 0%, #010736 72%, #17116f 100%);
+}
+
+.deliverance-hero::before {
+  position: absolute;
+  z-index: -1;
+  top: -190px;
+  right: -100px;
+  width: 480px;
+  height: 480px;
+  content: "";
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+}
+
+.deliverance-hero::after {
+  position: absolute;
+  z-index: -1;
+  right: 80px;
+  bottom: -270px;
+  width: 470px;
+  height: 470px;
+  content: "";
+  border: 1px solid rgba(244, 115, 42, 0.25);
+  border-radius: 50%;
+}
+
+.deliverance-hero-decoration {
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  background: rgba(244, 115, 42, 0.12);
+  filter: blur(2px);
+}
+
+.deliverance-decoration-one {
+  top: 55px;
+  right: 17%;
+  width: 100px;
+  height: 100px;
+}
+
+.deliverance-decoration-two {
+  right: 8%;
+  bottom: 35px;
+  width: 48px;
+  height: 48px;
+}
+
+.deliverance-hero-content {
+  position: relative;
+  max-width: 1000px;
+}
+
+.deliverance-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 20px;
+  color: #ffd2b9;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.deliverance-hero h1 {
+  max-width: 900px;
+  margin: 0;
+  color: var(--white);
+  font-size: clamp(30px, 4.2vw, 51px);
+  font-weight: 800;
+  line-height: 1.17;
+  letter-spacing: -0.8px;
+}
+
+.deliverance-hero-line {
+  width: 85px;
+  height: 4px;
+  margin: 25px 0;
+  border-radius: 10px;
+  background: var(--primary-color);
+}
+
+.deliverance-hero-content > p {
+  max-width: 850px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.deliverance-hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  padding: 12px 19px;
+  border: 1px solid var(--primary-color);
+  border-radius: 7px;
+  color: var(--white);
+  background: var(--primary-color);
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.deliverance-hero-link:hover {
+  color: var(--white);
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+  transform: translateY(-3px);
+}
+
+/* SECTION COMMON */
+
+.deliverance-section-heading {
+  margin-bottom: 27px;
+  text-align: center;
+}
+
+.deliverance-section-label {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: var(--primary-dark);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.deliverance-section-heading h2,
+.deliverance-belief h2,
+.deliverance-prayer-content h2 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: clamp(23px, 3vw, 31px);
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.deliverance-heading-line {
+  width: 65px;
+  height: 4px;
+  margin: 15px auto 0;
+  border-radius: 10px;
+  background: var(--primary-color);
+}
+
+.deliverance-page p {
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.deliverance-page strong {
+  color: var(--dark-navy);
+}
+
+/* INTRODUCTION */
+
+.deliverance-intro {
+  display: grid;
+  grid-template-columns: 82px 1fr;
+  gap: 25px;
+  align-items: start;
+  padding: 32px;
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  background: var(--light-background);
+  box-shadow: var(--shadow);
+}
+
+.deliverance-intro-icon,
+.deliverance-belief-icon {
+  display: grid;
+  width: 68px;
+  height: 68px;
+  place-items: center;
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 18px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+}
+
+.deliverance-intro-content p {
+  margin: 0 0 14px;
+}
+
+.deliverance-intro-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* MINISTRY CARDS */
+
+.deliverance-section-intro {
+  margin: -8px 0 25px;
+  text-align: center;
+}
+
+.deliverance-ministry-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.deliverance-ministry-card {
+  position: relative;
+  overflow: hidden;
+  padding: 27px 23px 25px;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.deliverance-ministry-card::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  content: "";
+  background: var(--primary-color);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.deliverance-ministry-card:hover {
+  border-color: rgba(244, 115, 42, 0.5);
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-6px);
+}
+
+.deliverance-ministry-card:hover::before {
+  transform: scaleX(1);
+}
+
+.deliverance-card-icon {
+  display: grid;
+  width: 57px;
+  height: 57px;
+  margin-bottom: 17px;
+  place-items: center;
+  border-radius: 15px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+}
+
+.deliverance-card-number {
+  position: absolute;
+  top: 24px;
+  right: 22px;
+  color: rgba(3, 1, 100, 0.12);
+  font-size: 32px;
+  font-weight: 900;
+}
+
+.deliverance-ministry-card h3 {
+  margin: 0 0 12px;
+  color: var(--dark-navy);
+  font-size: 18px;
+  line-height: 1.45;
+}
+
+.deliverance-ministry-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* BELIEF */
+
+.deliverance-belief {
+  display: grid;
+  grid-template-columns: 75px 1fr;
+  gap: 22px;
+  padding: 31px;
+  border: 1px solid rgba(244, 115, 42, 0.22);
+  border-radius: 15px;
+  background: var(--orange-background);
+}
+
+.deliverance-belief h2 {
+  margin-bottom: 17px;
+}
+
+.deliverance-belief-content p {
+  margin: 0 0 13px;
+}
+
+.deliverance-belief-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* PRAYERFUL DESIRE */
+
+.deliverance-desire {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 25px 29px;
+  border-left: 5px solid var(--primary-color);
+  border-radius: 10px;
+  background: var(--light-background);
+  box-shadow: var(--shadow);
+}
+
+.deliverance-desire-icon {
+  display: grid;
+  flex: 0 0 50px;
+  width: 50px;
+  height: 50px;
+  place-items: center;
+  border-radius: 14px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+}
+
+.deliverance-desire h2 {
+  margin: 0 0 7px;
+  color: var(--dark-navy);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.deliverance-desire p {
+  margin: 0;
+}
+
+/* CONTACT */
+
+.deliverance-contact-section {
+  padding: 30px;
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  background: var(--light-background);
+}
+
+.deliverance-contact-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 10px 0 15px;
+}
+
+.deliverance-contact-heading h3 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.deliverance-contact-heading > span {
+  padding: 7px 12px;
+  border-radius: 6px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.deliverance-contact-numbers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.deliverance-contact-number {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 14px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  background: var(--white);
+}
+
+.deliverance-contact-number > span {
+  color: var(--dark-navy);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.deliverance-contact-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.deliverance-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 9px;
+  border-radius: 6px;
+  color: var(--white);
+  background: var(--navy-color);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.deliverance-contact-actions a:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.deliverance-second-contact-heading {
+  margin-top: 24px;
+  margin-bottom: 0;
+}
+
+/* VIDEOS */
+
+.deliverance-video-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.deliverance-video-layout-reverse {
+  grid-template-columns: 0.95fr 1.05fr;
+}
+
+.deliverance-video-column {
+  min-width: 0;
+  padding: 19px;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  background: var(--light-background);
+  box-shadow: var(--shadow);
+}
+
+.deliverance-video-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  color: var(--primary-dark);
+}
+
+.deliverance-video-heading h2 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.deliverance-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.deliverance-video-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  border-radius: 9px;
+  background: var(--dark-navy);
+}
+
+.deliverance-video-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.deliverance-video-card:hover img {
+  opacity: 0.75;
+  transform: scale(1.06);
+}
+
+.deliverance-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  color: var(--white);
+  transform: translate(-50%, -50%);
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.4));
+  transition: transform 0.25s ease;
+}
+
+.deliverance-video-card:hover .deliverance-play {
+  transform: translate(-50%, -50%) scale(1.15);
+}
+
+.deliverance-video-text {
+  padding: 25px;
+  border-left: 4px solid var(--primary-color);
+  border-radius: 0 12px 12px 0;
+  background: var(--orange-background);
+}
+
+.deliverance-video-text p {
+  margin: 0 0 14px;
+}
+
+.deliverance-video-text p:last-child {
+  margin-bottom: 0;
+}
+
+/* BIBLE VERSES */
+
+.deliverance-bible-section {
+  padding: 34px;
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  background: var(--light-background);
+}
+
+.deliverance-testament-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.deliverance-testament-tabs button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 19px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  color: var(--dark-navy);
+  background: var(--white);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.deliverance-testament-tabs button:hover,
+.deliverance-testament-tabs button.active {
+  border-color: var(--primary-color);
+  color: var(--white);
+  background: var(--navy-color);
+}
+
+.deliverance-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.deliverance-verse-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 17px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background: var(--white);
+  transition: 0.2s ease;
+}
+
+.deliverance-verse-card:hover {
+  border-color: rgba(244, 115, 42, 0.55);
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+
+.deliverance-verse-number {
+  display: grid;
+  flex: 0 0 32px;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border-radius: 9px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.deliverance-verse-card h4 {
+  margin: 1px 0 7px;
+  color: var(--dark-navy);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.deliverance-verse-card p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* HEARTFELT PRAYER */
+
+.deliverance-prayer-section {
+  position: relative;
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 20px;
+  overflow: hidden;
+  padding: 33px;
+  border: 1px solid rgba(244, 115, 42, 0.22);
+  border-radius: 15px;
+  background: linear-gradient(135deg, var(--orange-background), #fff 80%);
+}
+
+.deliverance-prayer-decoration {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border-radius: 16px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+}
+
+.deliverance-prayer-content h2 {
+  margin-bottom: 20px;
+}
+
+.deliverance-prayer-content p {
+  margin: 0 0 13px;
+}
+
+.deliverance-prayer-content .deliverance-prayer-ending {
+  margin-top: 18px;
+  margin-bottom: 0;
+  color: var(--dark-navy);
+  font-weight: 800;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .deliverance-ministry-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .deliverance-video-layout,
+  .deliverance-video-layout-reverse {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .deliverance-video-layout-reverse .deliverance-video-text {
+    order: 2;
+  }
+
+  .deliverance-video-layout-reverse .deliverance-video-column {
+    order: 1;
+  }
+}
+
+@media (max-width: 650px) {
+  .deliverance-container {
+    width: min(100% - 28px, 1180px);
+  }
+
+  .deliverance-section {
+    margin: 38px 0;
+  }
+
+  .deliverance-hero {
+    padding: 55px 0;
+  }
+
+  .deliverance-hero h1 {
+    font-size: 30px;
+  }
+
+  .deliverance-hero-content > p {
+    font-size: 14px;
+  }
+
+  .deliverance-intro,
+  .deliverance-belief,
+  .deliverance-prayer-section {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 22px;
+  }
+
+  .deliverance-ministry-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .deliverance-desire {
+    gap: 13px;
+    padding: 20px;
+  }
+
+  .deliverance-contact-section,
+  .deliverance-bible-section {
+    padding: 20px 15px;
+  }
+
+  .deliverance-contact-numbers {
+    grid-template-columns: 1fr;
+  }
+
+  .deliverance-contact-number {
+    align-items: flex-start;
+  }
+
+  .deliverance-contact-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .deliverance-contact-heading h3 {
+    font-size: 15px;
+  }
+
+  .deliverance-video-column {
+    padding: 12px;
+  }
+
+  .deliverance-video-heading h2 {
+    font-size: 14px;
+  }
+
+  .deliverance-video-grid {
+    gap: 8px;
+  }
+
+  .deliverance-video-text {
+    padding: 20px;
+  }
+
+  .deliverance-testament-tabs {
+    flex-direction: column;
+  }
+
+  .deliverance-testament-tabs button {
+    width: 100%;
+  }
+
+  .deliverance-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .deliverance-prayer-content h2 {
+    font-size: 23px;
+  }
+}
+
+@media (max-width: 390px) {
+  .deliverance-contact-actions {
+    width: 100%;
+  }
+
+  .deliverance-contact-actions a {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .deliverance-video-heading {
+    align-items: flex-start;
+  }
+}
+
+/* ==========================================
+   DELIVERANCE HERO SLIDER
+   Centered Content
+========================================== */
+
+.deliverance-hero {
+  position: relative;
+  width: 100%;
+  min-height: 340px;
+  padding: 55px 0 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+  color: #ffffff;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(244, 115, 42, 0.13),
+      transparent 30%
+    ),
+    linear-gradient(115deg, #030164 0%, #010736 100%);
+}
+
+.deliverance-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.deliverance-hero-content {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: deliveranceHeroFade 0.45s ease;
+}
+
+@keyframes deliveranceHeroFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.deliverance-hero-label {
+  display: block;
+  margin-bottom: 16px;
+  color: #ffd1b5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.deliverance-slide-category {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-bottom: 14px;
+  color: #ffb17f;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.4px;
+}
+
+.deliverance-slide-category svg {
+  color: #f4732a;
+}
+
+.deliverance-hero-content h1 {
+  max-width: 800px;
+  margin: 0 auto;
+  color: #ffffff;
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.deliverance-hero-line {
+  width: 65px;
+  height: 4px;
+  margin: 20px auto;
+  border-radius: 10px;
+  background: #f4732a;
+}
+
+.deliverance-hero-content p {
+  max-width: 700px;
+  margin: 0 auto 25px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.deliverance-hero-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 12px 22px;
+  border: 1px solid #f4732a;
+  border-radius: 5px;
+  background: #f4732a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.deliverance-hero-link:hover {
+  background: #d95b19;
+  border-color: #d95b19;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Decorative circles */
+
+.deliverance-hero-decoration {
+  position: absolute;
+  pointer-events: none;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 50%;
+}
+
+.deliverance-decoration-one {
+  width: 360px;
+  height: 360px;
+  top: -190px;
+  right: 8%;
+}
+
+.deliverance-decoration-two {
+  width: 230px;
+  height: 230px;
+  right: 22%;
+  bottom: -160px;
+  border-color: rgba(244, 115, 42, 0.2);
+}
+
+/* Slider controls - bottom right */
+
+.deliverance-hero-controls {
+  position: absolute;
+  right: max(30px, calc((100% - 1180px) / 2));
+  bottom: 22px;
+  z-index: 5;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.deliverance-hero-arrow {
+  width: 35px;
+  height: 35px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.deliverance-hero-arrow:hover {
+  background: #f4732a;
+  border-color: #f4732a;
+}
+
+.deliverance-hero-dots {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 7px;
+}
+
+.deliverance-hero-dot {
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: none;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.45);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.deliverance-hero-dot.active {
+  width: 23px;
+  background: #f4732a;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .deliverance-hero {
+    min-height: 330px;
+    padding: 45px 0 75px;
+  }
+
+  .deliverance-hero-inner {
+    width: calc(100% - 36px);
+  }
+
+  .deliverance-hero-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .deliverance-hero-content h1 {
+    font-size: clamp(28px, 6vw, 38px);
+  }
+
+  .deliverance-hero-content p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .deliverance-hero-controls {
+    right: 18px;
+    bottom: 15px;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .deliverance-hero {
+    min-height: 350px;
+    padding: 38px 0 78px;
+  }
+
+  .deliverance-hero-label {
+    font-size: 10px;
+    letter-spacing: 1.3px;
+  }
+
+  .deliverance-slide-category {
+    font-size: 11px;
+  }
+
+  .deliverance-hero-content h1 {
+    font-size: 29px;
+  }
+
+  .deliverance-hero-content p {
+    font-size: 13px;
+  }
+
+  .deliverance-hero-link {
+    min-height: 42px;
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+
+  .deliverance-hero-arrow {
+    width: 32px;
+    height: 32px;
+  }
+
+  .deliverance-hero-dot {
+    width: 7px;
+    height: 7px;
+  }
+
+  .deliverance-hero-dot.active {
+    width: 19px;
+  }
+}

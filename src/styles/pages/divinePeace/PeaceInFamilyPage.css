@@ -1,4 +1,4 @@
-
+﻿
 .pif-page {
   color: var(--text-color, #010736);
   background: var(--background-color, #fff);
@@ -140,7 +140,7 @@
 .pif-video-copy p {
   margin: 0 0 15px;
   color: var(--text-secondary, #555B75);
-  font-size: 1rem;
+  font-size: 1.12rem;
   line-height: 1.85;
   text-align: justify;
 }
@@ -189,7 +189,7 @@
 .pif-video-heading h2 {
   margin: 0;
   color: var(--navy-color, #030164);
-  font-size: 1.2rem;
+  font-size: 1.35rem;
   font-weight: 800;
 }
 
@@ -684,3 +684,4 @@
     display: inline;
   }
 }
+

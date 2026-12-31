@@ -1,4 +1,4 @@
-
+﻿
 /* ==========================================
    ONLINE PRAYER SECTION
 ========================================== */
@@ -30,7 +30,7 @@
   gap: 8px;
   margin-bottom: 12px;
   color: var(--primary-dark);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.3px;
 }
@@ -50,7 +50,7 @@
 .online-prayer-heading > p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.8;
 }
 
@@ -103,7 +103,7 @@
 
 .online-prayer-platform-label {
   color: #FFD1B5;
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1.2px;
 }
@@ -111,14 +111,14 @@
 .online-prayer-platform-card h3 {
   margin: 11px 0;
   color: var(--white);
-  font-size: 25px;
+  font-size: 28.12px;
   line-height: 1.35;
 }
 
 .online-prayer-platform-card > p {
   margin: 0;
   color: #E4E8F5;
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.8;
 }
 
@@ -135,7 +135,7 @@
   background: rgba(255, 255, 255, 0.12);
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 6px;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
 }
 
@@ -147,7 +147,7 @@
   padding-top: 16px;
   color: #E4E8F5;
   border-top: 1px solid rgba(255, 255, 255, 0.2);
-  font-size: 11px;
+  font-size: 12.38px;
   line-height: 1.5;
 }
 
@@ -173,13 +173,13 @@
 .online-prayer-list-heading h3 {
   margin: 0;
   color: var(--heading-color);
-  font-size: 17px;
+  font-size: 19.12px;
   font-weight: 800;
 }
 
 .online-prayer-list-heading > span {
   color: var(--primary-dark);
-  font-size: 9px;
+  font-size: 10.12px;
   font-weight: 800;
   letter-spacing: 0.7px;
 }
@@ -222,14 +222,14 @@
 
 .online-prayer-purpose-number {
   color: var(--primary-dark);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
 }
 
 .online-prayer-purpose p {
   margin: 0;
   color: var(--text-color);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 650;
   line-height: 1.5;
 }
@@ -270,7 +270,7 @@
 
 .online-prayer-emergency-intro span:not(.online-prayer-emergency-icon) {
   color: var(--primary-dark);
-  font-size: 9px;
+  font-size: 10.12px;
   font-weight: 800;
   letter-spacing: 0.8px;
 }
@@ -278,14 +278,14 @@
 .online-prayer-emergency-intro h3 {
   margin: 4px 0;
   color: var(--heading-color);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
 }
 
 .online-prayer-emergency-intro p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 11px;
+  font-size: 12.38px;
   line-height: 1.5;
 }
 
@@ -308,7 +308,7 @@
 
 .online-prayer-emergency-number strong {
   color: var(--text-color);
-  font-size: 11px;
+  font-size: 12.38px;
   letter-spacing: 0.1px;
 }
 
@@ -341,7 +341,7 @@
   gap: 8px;
   margin: 20px 0 0;
   color: var(--navy-color);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 650;
   text-align: center;
 }
@@ -374,11 +374,11 @@
   }
 
   .online-prayer-heading h2 {
-    font-size: 27px;
+    font-size: 30.38px;
   }
 
   .online-prayer-heading > p {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .online-prayer-purposes {
@@ -405,7 +405,8 @@
 
   .online-prayer-bottom-note {
     align-items: flex-start;
-    font-size: 11px;
+    font-size: 12.38px;
     line-height: 1.6;
   }
 }
+

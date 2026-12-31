@@ -1,4 +1,4 @@
-
+﻿
 /* =========================================
    DIVINE PROTECTION PAGE
    Independent page stylesheet
@@ -88,7 +88,7 @@
   background: rgba(244, 115, 42, .13);
   border: 1px solid rgba(244, 115, 42, .38);
   border-radius: 30px;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 750;
   letter-spacing: 1.5px;
 }
@@ -120,7 +120,7 @@
   max-width: 850px;
   margin: 17px auto 0;
   color: rgba(255,255,255,.84);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 700;
   line-height: 1.8;
   letter-spacing: 1px;
@@ -194,7 +194,7 @@
 .dp-invitation-content p {
   margin: 0 0 18px;
   color: var(--text-secondary);
-  font-size: 15.5px;
+  font-size: 17.44px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -305,7 +305,7 @@
 
 .dp-area-number {
   color: rgba(3,1,100,.16);
-  font-size: 31px;
+  font-size: 34.88px;
   font-weight: 850;
   line-height: 1;
 }
@@ -330,7 +330,7 @@
 .dp-area-card h3 {
   margin: 0 0 12px;
   color: var(--navy-color);
-  font-size: 18px;
+  font-size: 20.25px;
   font-weight: 800;
   line-height: 1.5;
 }
@@ -338,7 +338,7 @@
 .dp-area-card p {
   margin: 0 0 20px;
   color: var(--text-secondary);
-  font-size: 14.5px;
+  font-size: 16.31px;
   line-height: 1.8;
 }
 
@@ -391,12 +391,12 @@
 .dp-invitation-content h2 {
   margin: 0 0 17px;
   color: var(--dark-navy);
-  font-size: 27px;
+  font-size: 30.38px;
   font-weight: 800;
 }
 
 .dp-invitation-content p {
-  font-size: 15px;
+  font-size: 16.88px;
 }
 
 /* =========================================
@@ -514,7 +514,7 @@
 .dp-contact-heading h3 {
   margin: 0 0 5px;
   color: var(--white);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
   line-height: 1.4;
 }
@@ -522,7 +522,7 @@
 .dp-contact-heading p {
   margin: 0;
   color: rgba(255,255,255,.75);
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .dp-contact-list {
@@ -544,7 +544,7 @@
 
 .dp-contact-number {
   color: var(--dark-navy);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 750;
   white-space: nowrap;
 }
@@ -562,7 +562,7 @@
   min-height: 34px;
   padding: 7px 10px;
   border-radius: 7px;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 750;
   text-decoration: none;
   transition: .2s ease;
@@ -612,7 +612,7 @@
   border: 1px solid var(--border-color);
   border-radius: 8px;
   font: inherit;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 750;
   cursor: pointer;
   transition: .25s ease;
@@ -661,7 +661,7 @@
   color: var(--white);
   background: var(--navy-color);
   border-radius: 9px;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
@@ -674,14 +674,14 @@
 .dp-verse-content h3 {
   margin: 1px 0 9px;
   color: var(--primary-dark);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
 }
 
 .dp-verse-content p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 13.5px;
+  font-size: 15.19px;
   line-height: 1.8;
   white-space: pre-line;
 }
@@ -740,7 +740,7 @@
 .dp-prayer-body p {
   margin: 0 0 17px;
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -788,12 +788,12 @@
   }
 
   .dp-hero-label {
-    font-size: 10px;
+    font-size: 11.25px;
     letter-spacing: 1px;
   }
 
   .dp-hero-motto {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .dp-intro-section {
@@ -821,7 +821,7 @@
 
   .dp-content p,
   .dp-invitation-content p {
-    font-size: 14px;
+    font-size: 15.75px;
     line-height: 1.8;
     text-align: left;
   }
@@ -858,7 +858,7 @@
   }
 
   .dp-invitation-content h2 {
-    font-size: 23px;
+    font-size: 25.88px;
   }
 
   .dp-video-grid {
@@ -891,7 +891,7 @@
   }
 
   .dp-prayer-body p {
-    font-size: 14px;
+    font-size: 15.75px;
     text-align: left;
   }
 }
@@ -986,7 +986,7 @@
 
 .dp-video-feature-content .dp-content p {
   margin-bottom: 16px;
-  font-size: 14.5px;
+  font-size: 16.31px;
   line-height: 1.85;
 }
 
@@ -997,7 +997,7 @@
 .dp-video-feature-content h2 {
   margin: 0 0 18px;
   color: var(--dark-navy);
-  font-size: 27px;
+  font-size: 30.38px;
   line-height: 1.4;
   font-weight: 800;
 }
@@ -1035,7 +1035,7 @@
   }
 
   .dp-video-feature-content h2 {
-    font-size: 23px;
+    font-size: 25.88px;
   }
 }
 
@@ -1109,7 +1109,7 @@
 .dp-hero-eyebrow {
   margin-bottom: 15px;
   color: #ffb17e;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -1125,7 +1125,7 @@
   border-radius: 30px;
   background: rgba(255,255,255,0.08);
   color: #ffffff;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   letter-spacing: 1.2px;
 }
@@ -1162,7 +1162,7 @@
   max-width: 720px;
   margin: 0;
   color: rgba(255,255,255,0.86);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.8;
 }
 
@@ -1177,7 +1177,7 @@
   border-radius: 5px;
   background: #f4732a;
   color: #ffffff;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   text-decoration: none;
   transition: 0.25s ease;
@@ -1258,11 +1258,11 @@
   }
 
   .dp-hero-content h1 {
-    font-size: 32px;
+    font-size: 36px;
   }
 
   .dp-hero-content > p {
-    font-size: 14px;
+    font-size: 15.75px;
   }
 
   .dp-hero-controls {
@@ -1278,16 +1278,16 @@
   }
 
   .dp-hero-eyebrow {
-    font-size: 10px;
+    font-size: 11.25px;
     letter-spacing: 1.3px;
   }
 
   .dp-hero-label {
-    font-size: 10px;
+    font-size: 11.25px;
   }
 
   .dp-hero-content h1 {
-    font-size: 27px;
+    font-size: 30.38px;
   }
 
   .dp-hero-divider {
@@ -1297,7 +1297,7 @@
   .dp-hero-button {
     margin-top: 20px;
     padding: 11px 17px;
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .dp-hero-controls {
@@ -1311,3 +1311,4 @@
     height: 31px;
   }
 }
+

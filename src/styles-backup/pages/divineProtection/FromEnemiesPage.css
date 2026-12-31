@@ -1,0 +1,514 @@
+
+.fep-page {
+  background: var(--white);
+  color: var(--text-color);
+}
+
+.fep-page .container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* HERO */
+
+.fep-hero {
+  padding: 75px 0 72px;
+  background: var(--navy-color);
+  color: var(--white);
+  border-radius: 0;
+}
+
+.fep-hero-content {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.fep-eyebrow {
+  display: inline-block;
+  margin-bottom: 17px;
+  color: #ffd1b6;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.fep-hero h1 {
+  margin: 0;
+  color: var(--white);
+  font-size: clamp(30px, 4vw, 46px);
+  line-height: 1.25;
+  font-weight: 800;
+}
+
+.fep-hero-line {
+  width: 75px;
+  height: 4px;
+  margin: 24px auto;
+  background: var(--primary-color);
+  border-radius: 5px;
+}
+
+.fep-hero p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* INTRODUCTION */
+
+.fep-intro-section {
+  padding: 55px 0;
+  background: var(--white);
+}
+
+.fep-intro-heading,
+.fep-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.fep-heading-icon,
+.fep-feature-icon {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 14px;
+}
+
+.fep-intro-heading h2,
+.fep-section-heading h2 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.35;
+  font-weight: 800;
+}
+
+.fep-intro-copy {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.fep-intro-copy p,
+.fep-feature-content p {
+  margin: 0 0 17px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.fep-intro-copy p:last-child,
+.fep-feature-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* VIDEO SECTIONS */
+
+.fep-video-feature {
+  padding: 55px 0;
+}
+
+.fep-video-feature-first {
+  background: var(--light-background);
+}
+
+.fep-video-feature-second {
+  background: var(--white);
+}
+
+.fep-feature-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 42px;
+}
+
+.fep-feature-media,
+.fep-feature-content {
+  min-width: 0;
+}
+
+.fep-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.fep-video-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #e8eaf0;
+  border: 3px solid var(--white);
+  border-radius: 11px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.fep-video-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.fep-video-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.fep-video-play {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  background: rgba(1, 7, 54, 0.12);
+  transition: background 0.25s ease;
+}
+
+.fep-video-card:hover .fep-video-play {
+  background: rgba(1, 7, 54, 0.35);
+}
+
+.fep-feature-icon {
+  margin-bottom: 20px;
+}
+
+.fep-feature-content strong {
+  color: var(--dark-navy);
+}
+
+/* CONTACT PANELS */
+
+.fep-contact-section {
+  padding: 55px 0;
+  background: var(--light-background);
+}
+
+.fep-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.fep-contact-card {
+  padding: 25px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+}
+
+.fep-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.fep-contact-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 43px;
+  height: 43px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 12px;
+}
+
+.fep-contact-heading h3 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: 17px;
+  line-height: 1.4;
+  font-weight: 800;
+}
+
+.fep-contact-label {
+  margin: 0 0 12px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.fep-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.fep-contact-number {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 11px 12px;
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+}
+
+.fep-contact-number > span {
+  color: var(--dark-navy);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.fep-contact-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.fep-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 10px;
+  color: var(--white);
+  background: var(--navy-color);
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.fep-contact-actions a:hover {
+  background: var(--primary-dark);
+}
+
+/* BIBLE VERSES */
+
+.fep-bible-section {
+  padding: 60px 0;
+  background: var(--white);
+}
+
+.fep-bible-section > .container > .fep-section-heading {
+  max-width: 850px;
+  margin: 0 auto 38px;
+}
+
+.fep-verse-group {
+  margin-top: 38px;
+}
+
+.fep-verse-group > h3 {
+  margin: 0 0 20px;
+  padding-bottom: 12px;
+  color: var(--dark-navy);
+  border-bottom: 2px solid var(--primary-light);
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.fep-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.fep-verse-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 19px;
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 11px;
+}
+
+.fep-verse-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  color: var(--white);
+  background: var(--navy-color);
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.fep-verse-card h4 {
+  margin: 2px 0 8px;
+  color: var(--primary-dark);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.fep-verse-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* PRAYER */
+
+.fep-prayer-section {
+  padding: 60px 0;
+  background: var(--orange-background);
+}
+
+.fep-prayer-card {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 38px;
+  background: var(--white);
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.fep-prayer-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 18px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 16px;
+}
+
+.fep-prayer-card h2 {
+  margin: 0 0 25px;
+  color: var(--dark-navy);
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.4;
+  font-weight: 800;
+}
+
+.fep-prayer-copy {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.fep-prayer-copy p {
+  margin: 0 0 16px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.fep-prayer-copy > strong {
+  display: block;
+  margin-top: 20px;
+  color: var(--primary-dark);
+  font-size: 18px;
+  text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .fep-feature-layout {
+    gap: 25px;
+  }
+
+  .fep-contact-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 680px) {
+  .fep-page .container {
+    width: min(100% - 30px, 1180px);
+  }
+
+  .fep-hero {
+    padding: 55px 0;
+  }
+
+  .fep-intro-section,
+  .fep-contact-section,
+  .fep-bible-section,
+  .fep-prayer-section {
+    padding: 40px 0;
+  }
+
+  .fep-intro-heading,
+  .fep-section-heading {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .fep-intro-copy p,
+  .fep-feature-content p {
+    font-size: 14px;
+    text-align: left;
+  }
+
+  .fep-video-feature {
+    padding: 38px 0;
+  }
+
+  .fep-feature-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .fep-video-grid {
+    gap: 10px;
+  }
+
+  .fep-contact-grid,
+  .fep-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fep-contact-card {
+    padding: 18px;
+  }
+
+  .fep-contact-number {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .fep-prayer-card {
+    padding: 25px 19px;
+  }
+
+  .fep-prayer-copy p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+  .fep-contact-actions {
+    width: 100%;
+  }
+
+  .fep-contact-actions a {
+    flex: 1;
+  }
+}

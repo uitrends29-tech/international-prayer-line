@@ -1,0 +1,404 @@
+
+/* ==========================================
+   SPECIAL MINISTRIES
+========================================== */
+
+.special-ministries-section {
+  padding: 48px 0;
+  background: var(--white);
+}
+
+.special-ministries-container {
+  width: min(var(--container-width), 92%);
+  margin: 0 auto;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.special-ministries-heading {
+  max-width: 760px;
+  margin: 0 auto 35px;
+  text-align: center;
+}
+
+.special-ministries-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: var(--primary-dark);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.special-ministries-heading h2 {
+  margin: 0 0 10px;
+  color: var(--heading-color);
+  font-size: clamp(25px, 3vw, 33px);
+  font-weight: 800;
+}
+
+.special-ministries-heading > p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.ministries-heading-decoration {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 11px;
+  margin-top: 17px;
+  color: var(--primary-color);
+}
+
+.ministries-heading-decoration span {
+  width: 45px;
+  height: 1px;
+  background: var(--primary-color);
+}
+
+/* ==========================================
+   MINISTRY LIST
+========================================== */
+
+.special-ministries-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.ministry-row {
+  display: flex;
+  align-items: stretch;
+  gap: 22px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.ministry-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+/* ==========================================
+   ALTERNATING 80:20 LAYOUT
+========================================== */
+
+/* Odd rows: Content LEFT, panel RIGHT */
+
+.ministry-text-panel {
+  order: 1;
+  flex: 4;
+  min-width: 0;
+}
+
+.ministry-info-panel {
+  order: 2;
+  flex: 1;
+  min-width: 0;
+}
+
+/* Even rows: Panel LEFT, content RIGHT */
+
+.ministry-row.reverse .ministry-info-panel {
+  order: 1;
+}
+
+.ministry-row.reverse .ministry-text-panel {
+  order: 2;
+}
+
+/* ==========================================
+   DECORATIVE INFO PANEL
+========================================== */
+
+.ministry-info-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  min-height: 205px;
+  padding: 22px 15px;
+  text-align: center;
+  background: var(--orange-background);
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 13px;
+}
+
+.ministry-info-panel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: var(--primary-color);
+}
+
+.ministry-info-panel::after {
+  content: "";
+  position: absolute;
+  right: -35px;
+  bottom: -45px;
+  width: 120px;
+  height: 120px;
+  border: 1px solid rgba(244, 115, 42, 0.15);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ministry-info-icon {
+  width: 57px;
+  height: 57px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 9px;
+  color: var(--primary-dark);
+  background: var(--white);
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.ministry-info-letter {
+  color: var(--primary-color);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.ministry-info-panel h3 {
+  position: relative;
+  z-index: 1;
+  margin: 8px 0;
+  color: var(--dark-navy);
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.ministry-info-divider {
+  width: 32px;
+  height: 2px;
+  margin: 4px 0 9px;
+  background: var(--primary-color);
+}
+
+.ministry-info-panel > p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.6;
+  font-weight: 600;
+}
+
+.ministry-info-number {
+  position: absolute;
+  right: 12px;
+  bottom: 9px;
+  color: var(--primary-dark);
+  opacity: 0.6;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* ==========================================
+   CONTENT PANEL
+========================================== */
+
+.ministry-text-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px 5px;
+}
+
+.ministry-paragraphs p {
+  position: relative;
+  margin: 0;
+  padding: 7px 0 7px 17px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.ministry-paragraphs p::before {
+  content: "";
+  position: absolute;
+  top: 16px;
+  left: 0;
+  width: 6px;
+  height: 6px;
+  background: var(--primary-color);
+  border-radius: 50%;
+}
+
+/* First paragraph highlight */
+
+.ministry-paragraphs .ministry-intro-paragraph {
+  margin-bottom: 5px;
+  padding: 11px 13px 11px 29px;
+  color: var(--dark-navy);
+  background: var(--light-background);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 6px;
+}
+
+.ministry-paragraphs .ministry-intro-paragraph::before {
+  top: 19px;
+  left: 13px;
+}
+
+/* ==========================================
+   SALVATION CLOSING STATEMENT
+========================================== */
+
+.ministry-final-statement {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 12px;
+  padding: 14px;
+  color: var(--primary-dark);
+  background: var(--orange-background);
+  border-radius: 9px;
+}
+
+.ministry-final-statement svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.ministry-final-statement p {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 850px) {
+  .ministry-row {
+    gap: 15px;
+  }
+
+  .ministry-info-panel {
+    min-height: 190px;
+    padding: 17px 10px;
+  }
+
+  .ministry-info-panel h3 {
+    font-size: 12px;
+  }
+
+  .ministry-paragraphs p {
+    font-size: 12px;
+    line-height: 1.7;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 650px) {
+  .special-ministries-section {
+    padding: 38px 0;
+  }
+
+  .special-ministries-heading {
+    margin-bottom: 25px;
+  }
+
+  .special-ministries-list {
+    gap: 22px;
+  }
+
+  .ministry-row,
+  .ministry-row.reverse {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-bottom: 22px;
+  }
+
+  /* Compact horizontal ministry heading */
+
+  .ministry-row .ministry-info-panel,
+  .ministry-row.reverse .ministry-info-panel {
+    order: 1;
+    flex: auto;
+    min-height: auto;
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+    justify-items: start;
+    align-items: center;
+    gap: 3px 12px;
+    padding: 15px;
+    text-align: left;
+  }
+
+  .ministry-info-icon {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: 45px;
+    height: 45px;
+    margin: 0;
+  }
+
+  .ministry-info-letter {
+    grid-column: 2;
+    grid-row: 1;
+    font-size: 10px;
+  }
+
+  .ministry-info-panel h3 {
+    grid-column: 2;
+    grid-row: 2;
+    margin: 0;
+    font-size: 12px;
+  }
+
+  .ministry-info-divider {
+    display: none;
+  }
+
+  .ministry-info-panel > p {
+    display: none;
+  }
+
+  .ministry-info-number {
+    position: static;
+    grid-column: 3;
+    grid-row: 1 / 3;
+    font-size: 9px;
+  }
+
+  .ministry-row .ministry-text-panel,
+  .ministry-row.reverse .ministry-text-panel {
+    order: 2;
+    flex: auto;
+    padding: 0 3px;
+  }
+
+  .ministry-paragraphs p {
+    font-size: 13px;
+    line-height: 1.75;
+  }
+}

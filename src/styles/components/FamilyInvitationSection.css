@@ -1,4 +1,4 @@
-
+﻿
 /* ==========================================
    FAMILY INVITATION SECTION
 ========================================== */
@@ -43,7 +43,7 @@
   gap: 8px;
   margin-bottom: 10px;
   color: var(--primary-dark);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -117,7 +117,7 @@
   display: block;
   margin-bottom: 7px;
   color: #FFB17E;
-  font-size: 9px;
+  font-size: 10.12px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -125,7 +125,7 @@
 .family-banner-content h3 {
   margin: 0;
   color: var(--white);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.65;
   font-weight: 800;
 }
@@ -158,7 +158,7 @@
   gap: 10px;
   padding-top: 4px;
   color: var(--navy-color);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 0.5px;
 }
@@ -180,7 +180,7 @@
 .family-intro-text p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.85;
 }
 
@@ -225,14 +225,14 @@
   color: var(--white);
   background: var(--primary-color);
   border-radius: 9px 9px 9px 2px;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
 }
 
 .family-subsection-heading h3 {
   margin: 0;
   color: var(--navy-color);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.5;
   font-weight: 800;
 }
@@ -287,7 +287,7 @@
   display: block;
   margin-bottom: 6px;
   color: var(--navy-color);
-  font-size: 9px;
+  font-size: 10.12px;
   font-weight: 800;
   letter-spacing: 0.6px;
 }
@@ -295,7 +295,7 @@
 .family-audience-copy p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 11.5px;
+  font-size: 12.94px;
   line-height: 1.7;
 }
 
@@ -334,7 +334,7 @@
 .family-participation p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 11.5px;
+  font-size: 12.94px;
   line-height: 1.75;
 }
 
@@ -392,7 +392,7 @@
   display: block;
   margin-bottom: 4px;
   color: var(--primary-dark);
-  font-size: 9px;
+  font-size: 10.12px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -400,7 +400,7 @@
 .family-appeal-top h3 {
   margin: 0;
   color: var(--navy-color);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
@@ -432,7 +432,7 @@
 .family-appeal-item p {
   margin: 3px 0 0;
   color: var(--text-color);
-  font-size: 11.5px;
+  font-size: 12.94px;
   line-height: 1.65;
   font-weight: 600;
 }
@@ -456,7 +456,7 @@
 }
 
 .family-appeal-decoration span {
-  font-size: 9px;
+  font-size: 10.12px;
   font-weight: 800;
   letter-spacing: 1.3px;
 }
@@ -498,7 +498,7 @@
   margin: 0;
   color: var(--white);
   font-family: "Playfair Display", serif;
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.7;
   font-weight: 700;
 }
@@ -514,7 +514,7 @@
   max-width: 800px;
   color: rgba(255, 255, 255, 0.88);
   font-family: inherit;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 500;
 }
 
@@ -565,7 +565,7 @@
   }
 
   .family-invitation-heading h2 {
-    font-size: 24px;
+    font-size: 27px;
   }
 
   .family-invitation-banner {
@@ -584,7 +584,7 @@
   }
 
   .family-banner-content h3 {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .family-banner-decoration {
@@ -598,11 +598,11 @@
   }
 
   .family-intro-label {
-    font-size: 10px;
+    font-size: 11.25px;
   }
 
   .family-intro-text p {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .family-invitation-middle {
@@ -620,7 +620,7 @@
   }
 
   .family-audience-copy p {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .family-participation {
@@ -628,7 +628,7 @@
   }
 
   .family-participation p {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .family-invitation-appeal {
@@ -646,11 +646,11 @@
   }
 
   .family-invitation-closing > p {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .family-invitation-closing .family-closing-prayer {
-    font-size: 11.5px;
+    font-size: 12.94px;
   }
 
   .family-closing-heart {
@@ -658,3 +658,4 @@
     bottom: 8px;
   }
 }
+

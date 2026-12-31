@@ -1,4 +1,4 @@
-
+﻿
 .dp-sub-page {
   color: var(--text-color, #010736);
   background: #fff;
@@ -58,7 +58,7 @@
   border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 30px;
   background: rgba(255, 255, 255, 0.08);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -83,7 +83,7 @@
 .dp-sub-hero-content > p {
   margin: 0;
   color: rgba(255, 255, 255, 0.9);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -103,7 +103,7 @@
 .dp-sub-section-heading > span,
 .dp-sub-copy-label {
   color: var(--primary-color, #f4732a);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.8px;
 }
@@ -195,7 +195,7 @@
 .dp-sub-copy p {
   margin: 0 0 15px;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -246,13 +246,13 @@
 .dp-sub-contact-header h2 {
   margin: 0 0 3px;
   color: #fff;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
 }
 
 .dp-sub-contact-header span {
   color: rgba(255, 255, 255, 0.75);
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .dp-sub-contact-list {
@@ -274,7 +274,7 @@
 
 .dp-sub-contact-number {
   color: var(--dark-navy, #010736);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   white-space: nowrap;
 }
@@ -296,7 +296,7 @@
   border: 1px solid var(--border-color, #e5e7ef);
   border-radius: 7px;
   background: #fff;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   text-decoration: none;
   transition: all 0.2s ease;
@@ -328,7 +328,7 @@
   border: 1px solid var(--border-color, #e5e7ef);
   border-radius: 8px;
   background: #fff;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 700;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -373,20 +373,20 @@
   color: var(--primary-dark, #d95b19);
   border-radius: 8px;
   background: var(--primary-light, #fff0e7);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
 .dp-sub-verse-content h3 {
   margin: 2px 0 7px;
   color: var(--navy-color, #030164);
-  font-size: 15px;
+  font-size: 16.88px;
 }
 
 .dp-sub-verse-content p {
   margin: 0;
   color: var(--text-secondary, #555b75);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.8;
 }
 
@@ -434,7 +434,7 @@
 .dp-sub-prayer-copy p {
   margin: 0 0 16px;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.9;
 }
 
@@ -490,7 +490,7 @@
   }
 
   .dp-sub-copy p {
-    font-size: 13px;
+    font-size: 14.62px;
     line-height: 1.8;
     text-align: left;
   }
@@ -517,7 +517,7 @@
   }
 
   .dp-sub-prayer-copy p {
-    font-size: 13px;
+    font-size: 14.62px;
     line-height: 1.8;
   }
 }
@@ -540,3 +540,4 @@
     gap: 9px;
   }
 }
+

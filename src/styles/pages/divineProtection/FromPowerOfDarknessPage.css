@@ -1,4 +1,4 @@
-
+﻿
 .fpd-page {
   background: var(--white);
   color: var(--text-color);
@@ -30,7 +30,7 @@
   display: inline-block;
   margin-bottom: 17px;
   color: #ffd1b6;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -54,7 +54,7 @@
 .fpd-hero p {
   margin: 0;
   color: rgba(255, 255, 255, 0.85);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   letter-spacing: 1px;
 }
@@ -108,7 +108,7 @@
 .fpd-feature-content p {
   margin: 0 0 17px;
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -240,7 +240,7 @@
 .fpd-contact-heading h3 {
   margin: 0;
   color: var(--dark-navy);
-  font-size: 17px;
+  font-size: 19.12px;
   line-height: 1.4;
   font-weight: 800;
 }
@@ -248,7 +248,7 @@
 .fpd-contact-label {
   margin: 0 0 12px;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 700;
 }
 
@@ -272,7 +272,7 @@
 
 .fpd-contact-number > span {
   color: var(--dark-navy);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
 }
 
@@ -291,7 +291,7 @@
   color: var(--white);
   background: var(--navy-color);
   border-radius: 7px;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   text-decoration: none;
   transition: background 0.2s ease;
@@ -322,7 +322,7 @@
   padding-bottom: 12px;
   color: var(--dark-navy);
   border-bottom: 2px solid var(--primary-light);
-  font-size: 22px;
+  font-size: 24.75px;
   font-weight: 800;
 }
 
@@ -352,21 +352,21 @@
   color: var(--white);
   background: var(--navy-color);
   border-radius: 9px;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
 .fpd-verse-card h4 {
   margin: 2px 0 8px;
   color: var(--primary-dark);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
 }
 
 .fpd-verse-card p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.75;
 }
 
@@ -417,7 +417,7 @@
 .fpd-prayer-copy p {
   margin: 0 0 16px;
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
 }
 
@@ -425,7 +425,7 @@
   display: block;
   margin-top: 20px;
   color: var(--primary-dark);
-  font-size: 18px;
+  font-size: 20.25px;
   text-align: center;
 }
 
@@ -465,7 +465,7 @@
 
   .fpd-intro-copy p,
   .fpd-feature-content p {
-    font-size: 14px;
+    font-size: 15.75px;
     text-align: left;
   }
 
@@ -501,7 +501,7 @@
   }
 
   .fpd-prayer-copy p {
-    font-size: 14px;
+    font-size: 15.75px;
   }
 }
 
@@ -514,3 +514,4 @@
     flex: 1;
   }
 }
+

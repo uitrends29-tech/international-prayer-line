@@ -1,4 +1,4 @@
-
+﻿
 /* ==========================================
    FOUNDER PAGE
 ========================================== */
@@ -92,7 +92,7 @@
 .founder-eyebrow {
   display: block;
   color: var(--primary-color, #f4732a);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 2px;
   line-height: 1.6;
@@ -113,7 +113,7 @@
 .founder-hero-content > p {
   margin: 0;
   color: #e6e8ff;
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .founder-hero-divider {
@@ -133,7 +133,7 @@
 
 .founder-hero-motto {
   color: #ffffff;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -160,7 +160,7 @@
   max-width: 720px;
   margin: 0 auto;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.8;
 }
 
@@ -215,14 +215,14 @@
 
 .founder-desk-side > span {
   color: #ffb88e;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
 
 .founder-desk-side strong {
   margin-top: 8px;
-  font-size: 17px;
+  font-size: 19.12px;
   line-height: 1.5;
 }
 
@@ -237,7 +237,7 @@
 .founder-desk-side p {
   margin: 0;
   color: #e4e6ff;
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .founder-desk-content {
@@ -247,7 +247,7 @@
 .founder-desk-content h3 {
   margin: 0 0 17px;
   color: var(--primary-dark, #d95b19);
-  font-size: 17px;
+  font-size: 19.12px;
   line-height: 1.6;
 }
 
@@ -255,7 +255,7 @@
 .founder-content > p {
   margin: 0 0 14px;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.85;
 }
 
@@ -310,7 +310,7 @@
 .founder-feature-panel > span {
   margin-bottom: 9px;
   color: rgba(255, 255, 255, 0.72);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -318,14 +318,14 @@
 .founder-feature-panel h3 {
   margin: 0 0 8px;
   color: #ffffff;
-  font-size: 18px;
+  font-size: 20.25px;
   line-height: 1.45;
 }
 
 .founder-feature-panel p {
   margin: 0;
   color: #fff5ef;
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.7;
 }
 
@@ -345,7 +345,7 @@
 .founder-content h3 {
   margin: 20px 0 13px;
   color: var(--navy-color, #030164);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.6;
 }
 
@@ -362,7 +362,7 @@
   align-items: flex-start;
   gap: 11px;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.75;
 }
 
@@ -398,7 +398,7 @@
 .founder-highlight-banner p {
   margin: 0;
   color: #ffffff;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
   line-height: 1.75;
 }
@@ -423,7 +423,7 @@
   background: var(--primary-light, #fff0e7);
   border-left: 4px solid var(--primary-color, #f4732a);
   border-radius: 8px;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
   line-height: 1.75;
 }
@@ -472,7 +472,7 @@
 .founder-contact-card h3 {
   margin: 0 0 5px;
   color: var(--navy-color, #030164);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
   line-height: 1.5;
 }
@@ -480,7 +480,7 @@
 .founder-contact-card > p {
   margin: 0 0 14px;
   color: var(--text-secondary, #555b75);
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .founder-contact-list {
@@ -501,7 +501,7 @@
 
 .founder-contact-row > span {
   color: var(--dark-navy, #010736);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 700;
   white-space: nowrap;
 }
@@ -520,7 +520,7 @@
   color: #ffffff;
   background: var(--navy-color, #030164);
   border-radius: 6px;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   text-decoration: none;
   transition: background 0.2s ease, transform 0.2s ease;
@@ -548,14 +548,14 @@
 .founder-section-intro p {
   margin: 0 0 10px;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.8;
 }
 
 .founder-section-intro h3 {
   margin: 18px 0 0;
   color: var(--navy-color, #030164);
-  font-size: 16px;
+  font-size: 18px;
 }
 
 /* ==========================================
@@ -587,21 +587,21 @@
   color: #ffffff;
   background: var(--primary-color, #f4732a);
   border-radius: 10px;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
 .founder-expectation-card h3 {
   margin: 2px 0 9px;
   color: var(--navy-color, #030164);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.6;
 }
 
 .founder-expectation-card p {
   margin: 0;
   color: var(--text-secondary, #555b75);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.75;
 }
 
@@ -618,7 +618,7 @@
   background: var(--primary-light, #fff0e7);
   border: 1px solid rgba(244, 115, 42, 0.13);
   border-radius: 6px;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
 }
 
@@ -647,14 +647,14 @@
   color: #ffffff;
   background: var(--navy-color, #030164);
   border-radius: 8px;
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
 }
 
 .founder-numbered-item p {
   margin: 2px 0 0;
   color: var(--text-secondary, #555b75);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.7;
 }
 
@@ -685,14 +685,14 @@
 
 .founder-motto-box span {
   color: #ffb88e;
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
 
 .founder-motto-box strong {
   color: #ffffff;
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.5;
 }
 
@@ -727,7 +727,7 @@
   top: 13px;
   right: 15px;
   color: rgba(3, 1, 100, 0.09);
-  font-size: 26px;
+  font-size: 29.25px;
   font-weight: 900;
 }
 
@@ -745,14 +745,14 @@
 .founder-value-card h3 {
   margin: 0 0 7px;
   color: var(--navy-color, #030164);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.55;
 }
 
 .founder-value-card p {
   margin: 0;
   color: var(--text-secondary, #555b75);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.7;
 }
 
@@ -788,13 +788,13 @@
 .founder-world-card h3 {
   margin: 0 0 15px;
   color: var(--navy-color, #030164);
-  font-size: 19px;
+  font-size: 21.38px;
 }
 
 .founder-world-card > p {
   margin: 0 0 13px;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.85;
 }
 
@@ -821,7 +821,7 @@
 }
 
 .founder-world-points span {
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   line-height: 1.7;
 }
@@ -866,14 +866,14 @@
 .founder-invitation-card h3 {
   margin: 0 0 15px;
   color: var(--primary-dark, #d95b19);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.6;
 }
 
 .founder-invitation-card > p {
   margin: 0 0 13px;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.85;
 }
 
@@ -902,7 +902,7 @@
 .founder-invitation-options p {
   margin: 0;
   color: var(--text-secondary, #555b75);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.7;
 }
 
@@ -913,7 +913,7 @@
   background: linear-gradient(110deg, #030164, #11116e);
   border-left: 5px solid var(--primary-color, #f4732a);
   border-radius: 9px;
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
   line-height: 1.7;
   text-align: center;
@@ -933,19 +933,19 @@
 
 .founder-signature span {
   color: var(--text-secondary, #555b75);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.7;
 }
 
 .founder-signature strong {
   margin-top: 7px;
   color: var(--navy-color, #030164);
-  font-size: 19px;
+  font-size: 21.38px;
 }
 
 .founder-signature b {
   color: var(--primary-dark, #d95b19);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.7;
 }
 
@@ -984,7 +984,7 @@
 .founder-bible-heading > p {
   margin: 0;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.8;
 }
 
@@ -1013,7 +1013,7 @@
   top: 15px;
   right: 15px;
   color: rgba(3, 1, 100, 0.1);
-  font-size: 24px;
+  font-size: 27px;
   font-weight: 900;
 }
 
@@ -1032,7 +1032,7 @@
   margin: 0 0 10px;
   padding-right: 12px;
   color: var(--navy-color, #030164);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   line-height: 1.65;
 }
@@ -1040,7 +1040,7 @@
 .founder-bible-card p {
   margin: 0;
   color: var(--text-secondary, #555b75);
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.8;
 }
 
@@ -1079,14 +1079,14 @@
 .founder-final-cta p {
   margin: 0 0 8px;
   color: #ffffff;
-  font-size: 15px;
+  font-size: 16.88px;
 }
 
 .founder-final-cta > div > span {
   display: block;
   margin-bottom: 22px;
   color: #ffb88e;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   letter-spacing: 1px;
 }
@@ -1100,7 +1100,7 @@
   color: #ffffff;
   background: var(--primary-color, #f4732a);
   border-radius: 7px;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   text-decoration: none;
   transition: background 0.2s ease, transform 0.2s ease;
@@ -1160,7 +1160,7 @@
   }
 
   .founder-hero-content > p {
-    font-size: 14px;
+    font-size: 15.75px;
     line-height: 1.7;
   }
 
@@ -1235,7 +1235,7 @@
   }
 
   .founder-contact-row > span {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .founder-contact-actions {
@@ -1265,11 +1265,11 @@
   }
 
   .founder-world-card h3 {
-    font-size: 17px;
+    font-size: 19.12px;
   }
 
   .founder-motto-box strong {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .founder-final-cta {
@@ -1296,6 +1296,7 @@
   .founder-expectation-number {
     width: 33px;
     height: 33px;
-    font-size: 11px;
+    font-size: 12.38px;
   }
 }
+

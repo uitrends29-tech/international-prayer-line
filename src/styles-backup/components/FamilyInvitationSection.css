@@ -1,0 +1,660 @@
+
+/* ==========================================
+   FAMILY INVITATION SECTION
+========================================== */
+
+.family-invitation-section {
+  position: relative;
+  overflow: hidden;
+  padding: 55px 0;
+  background:
+    radial-gradient(
+      circle at 0% 15%,
+      rgba(244, 115, 42, 0.07),
+      transparent 250px
+    ),
+    radial-gradient(
+      circle at 100% 80%,
+      rgba(244, 115, 42, 0.06),
+      transparent 240px
+    ),
+    var(--white);
+}
+
+.family-invitation-container {
+  position: relative;
+  z-index: 1;
+  width: min(var(--container-width), 92%);
+  margin: 0 auto;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.family-invitation-heading {
+  margin-bottom: 26px;
+  text-align: center;
+}
+
+.family-invitation-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: var(--primary-dark);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.family-invitation-heading h2 {
+  max-width: 850px;
+  margin: 0 auto;
+  color: var(--heading-color);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(25px, 3vw, 35px);
+  line-height: 1.3;
+}
+
+.family-invitation-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 13px;
+  color: var(--primary-color);
+}
+
+.family-invitation-divider span {
+  width: 48px;
+  height: 2px;
+  background: var(--primary-color);
+  border-radius: 5px;
+}
+
+/* ==========================================
+   MAIN INVITATION BANNER
+========================================== */
+
+.family-invitation-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 19px;
+  min-height: 115px;
+  padding: 22px 28px;
+  overflow: hidden;
+  color: var(--white);
+  background: linear-gradient(
+    105deg,
+    var(--navy-color),
+    var(--dark-navy)
+  );
+  border-radius: 12px;
+  border-bottom: 4px solid var(--primary-color);
+  box-shadow: var(--shadow);
+}
+
+.family-banner-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 57px;
+  height: 57px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 50%;
+}
+
+.family-banner-content {
+  position: relative;
+  z-index: 1;
+  max-width: 760px;
+}
+
+.family-banner-content > span {
+  display: block;
+  margin-bottom: 7px;
+  color: #FFB17E;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.family-banner-content h3 {
+  margin: 0;
+  color: var(--white);
+  font-size: 16px;
+  line-height: 1.65;
+  font-weight: 800;
+}
+
+.family-banner-decoration {
+  position: absolute;
+  right: 28px;
+  top: 50%;
+  color: var(--primary-color);
+  opacity: 0.18;
+  transform: translateY(-50%) rotate(-15deg);
+}
+
+/* ==========================================
+   INTRODUCTION
+========================================== */
+
+.family-invitation-intro {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 25px;
+  align-items: start;
+  padding: 27px 10px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.family-intro-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 4px;
+  color: var(--navy-color);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.family-orange-line {
+  display: block;
+  width: 4px;
+  height: 29px;
+  background: var(--primary-color);
+  border-radius: 5px;
+}
+
+.family-intro-text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.family-intro-text p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+.family-intro-text p:first-child {
+  color: var(--heading-color);
+  font-weight: 700;
+}
+
+/* ==========================================
+   MAIN CONTENT GRID
+========================================== */
+
+.family-invitation-middle {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(290px, 0.85fr);
+  gap: 30px;
+  align-items: stretch;
+  padding-top: 28px;
+}
+
+/* ==========================================
+   AUDIENCE CONTENT
+========================================== */
+
+.family-invitation-audience {
+  min-width: 0;
+}
+
+.family-subsection-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 19px;
+}
+
+.family-subsection-heading > span {
+  display: grid;
+  place-items: center;
+  width: 33px;
+  height: 33px;
+  flex-shrink: 0;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 9px 9px 9px 2px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.family-subsection-heading h3 {
+  margin: 0;
+  color: var(--navy-color);
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 800;
+}
+
+/* ==========================================
+   INVITATION ITEMS
+========================================== */
+
+.family-audience-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.family-audience-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 116px;
+  padding: 16px 14px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.family-audience-item:hover {
+  border-color: var(--primary-color);
+  box-shadow: 0 5px 15px rgba(244, 115, 42, 0.09);
+  transform: translateY(-2px);
+}
+
+.family-audience-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 37px;
+  height: 37px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 9px;
+}
+
+.family-audience-copy {
+  min-width: 0;
+}
+
+.family-audience-copy > span {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--navy-color);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+.family-audience-copy p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 11.5px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   PARTICIPATION MESSAGE
+========================================== */
+
+.family-participation {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  margin-top: 17px;
+  padding: 16px;
+  background: var(--orange-background);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 5px 9px 9px 5px;
+}
+
+.family-participation-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 50%;
+}
+
+.family-participation > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.family-participation p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 11.5px;
+  line-height: 1.75;
+}
+
+/* ==========================================
+   HEARTFELT APPEAL PANEL
+========================================== */
+
+.family-invitation-appeal {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 23px 21px 17px;
+  overflow: hidden;
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--primary-color);
+  border-radius: 11px;
+}
+
+.family-invitation-appeal::after {
+  content: "";
+  position: absolute;
+  top: 100px;
+  right: -35px;
+  width: 120px;
+  height: 120px;
+  border: 1px solid rgba(244, 115, 42, 0.17);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.family-appeal-top {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 19px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.family-appeal-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 11px;
+}
+
+.family-appeal-top span {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--primary-dark);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.family-appeal-top h3 {
+  margin: 0;
+  color: var(--navy-color);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.family-appeal-list {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.family-appeal-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.family-appeal-item-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 8px;
+}
+
+.family-appeal-item p {
+  margin: 3px 0 0;
+  color: var(--text-color);
+  font-size: 11.5px;
+  line-height: 1.65;
+  font-weight: 600;
+}
+
+/* ==========================================
+   APPEAL FOOTER DECORATION
+========================================== */
+
+.family-appeal-decoration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: auto;
+  padding-top: 19px;
+  color: var(--primary-dark);
+}
+
+.family-appeal-decoration svg {
+  fill: var(--primary-light);
+}
+
+.family-appeal-decoration span {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+/* ==========================================
+   CLOSING SECTION
+========================================== */
+
+.family-invitation-closing {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 27px;
+  padding: 22px 35px;
+  overflow: hidden;
+  color: var(--white);
+  background: linear-gradient(
+    105deg,
+    var(--navy-color),
+    var(--dark-navy)
+  );
+  border-radius: 11px;
+  text-align: center;
+}
+
+.family-closing-icon {
+  display: grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  margin-bottom: 12px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 50%;
+}
+
+.family-invitation-closing > p {
+  margin: 0;
+  color: var(--white);
+  font-family: "Playfair Display", serif;
+  font-size: 15px;
+  line-height: 1.7;
+  font-weight: 700;
+}
+
+.family-closing-divider {
+  width: 55px;
+  height: 2px;
+  margin: 13px 0;
+  background: var(--primary-color);
+}
+
+.family-invitation-closing .family-closing-prayer {
+  max-width: 800px;
+  color: rgba(255, 255, 255, 0.88);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.family-closing-heart {
+  position: absolute;
+  right: 25px;
+  bottom: 15px;
+  color: var(--primary-color);
+  opacity: 0.35;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 900px) {
+  .family-invitation-middle {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .family-invitation-appeal {
+    padding: 21px;
+  }
+
+  .family-appeal-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 20px;
+  }
+
+  .family-appeal-decoration {
+    margin-top: 20px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 600px) {
+  .family-invitation-section {
+    padding: 42px 0;
+  }
+
+  .family-invitation-heading {
+    margin-bottom: 21px;
+  }
+
+  .family-invitation-heading h2 {
+    font-size: 24px;
+  }
+
+  .family-invitation-banner {
+    gap: 12px;
+    min-height: auto;
+    padding: 17px;
+  }
+
+  .family-banner-icon {
+    width: 43px;
+    height: 43px;
+  }
+
+  .family-banner-icon svg {
+    width: 23px;
+  }
+
+  .family-banner-content h3 {
+    font-size: 12px;
+  }
+
+  .family-banner-decoration {
+    right: 8px;
+  }
+
+  .family-invitation-intro {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 22px 3px;
+  }
+
+  .family-intro-label {
+    font-size: 10px;
+  }
+
+  .family-intro-text p {
+    font-size: 12px;
+  }
+
+  .family-invitation-middle {
+    padding-top: 22px;
+  }
+
+  .family-audience-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .family-audience-item {
+    min-height: auto;
+    padding: 13px;
+  }
+
+  .family-audience-copy p {
+    font-size: 12px;
+  }
+
+  .family-participation {
+    padding: 13px;
+  }
+
+  .family-participation p {
+    font-size: 11px;
+  }
+
+  .family-invitation-appeal {
+    padding: 18px 16px;
+  }
+
+  .family-appeal-list {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .family-invitation-closing {
+    margin-top: 20px;
+    padding: 20px 17px;
+  }
+
+  .family-invitation-closing > p {
+    font-size: 13px;
+  }
+
+  .family-invitation-closing .family-closing-prayer {
+    font-size: 11.5px;
+  }
+
+  .family-closing-heart {
+    right: 10px;
+    bottom: 8px;
+  }
+}

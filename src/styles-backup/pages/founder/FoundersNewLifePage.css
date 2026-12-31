@@ -1,0 +1,688 @@
+
+/* =========================================
+   FOUNDER'S NEW LIFE PAGE
+========================================= */
+
+.fnl-page {
+  width: 100%;
+  overflow: hidden;
+  color: #010736;
+  background: #ffffff;
+}
+
+.fnl-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.fnl-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 65px 20px 60px;
+  text-align: center;
+  background: linear-gradient(135deg, #fff5ef, #ffffff 65%, #fff0e7);
+  border-bottom: 1px solid #e5e7ef;
+}
+
+.fnl-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.fnl-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 17px;
+  margin-bottom: 20px;
+  color: #d95b19;
+  background: #ffffff;
+  border: 1px solid #f4732a40;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.fnl-hero h1 {
+  max-width: 850px;
+  margin: 0 auto;
+  color: #030164;
+  font-size: clamp(30px, 4.5vw, 48px);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.fnl-hero-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 22px 0;
+  color: #f4732a;
+}
+
+.fnl-hero-divider span {
+  width: 55px;
+  height: 2px;
+  background: #f4732a;
+}
+
+.fnl-hero h2 {
+  margin: 0 0 15px;
+  color: #d95b19;
+  font-size: clamp(19px, 2.5vw, 25px);
+  letter-spacing: 1px;
+}
+
+.fnl-hero-name {
+  margin: 0 0 5px;
+  color: #030164;
+  font-size: 18px;
+  font-weight: 750;
+}
+
+.fnl-hero-role {
+  margin: 0;
+  color: #555b75;
+  font-size: 14px;
+}
+
+.fnl-hero-decoration {
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border: 25px solid rgba(244, 115, 42, 0.07);
+  border-radius: 50%;
+}
+
+.fnl-decoration-one {
+  top: -100px;
+  left: -75px;
+}
+
+.fnl-decoration-two {
+  right: -90px;
+  bottom: -115px;
+}
+
+/* =========================================
+   INTRODUCTION
+========================================= */
+
+.fnl-intro-section {
+  padding: 42px 0 20px;
+}
+
+.fnl-intro-card {
+  position: relative;
+  padding: 30px 35px;
+  background: #fff5ef;
+  border: 1px solid #f4732a35;
+  border-left: 5px solid #f4732a;
+  border-radius: 12px;
+}
+
+.fnl-intro-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  color: #ffffff;
+  background: #f4732a;
+  border-radius: 50%;
+}
+
+.fnl-intro-card h2 {
+  margin: 0 0 13px;
+  color: #030164;
+  font-size: 21px;
+}
+
+.fnl-intro-card p {
+  margin: 0;
+  color: #414760;
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.fnl-testimony-section {
+  padding: 35px 0 45px;
+}
+
+.fnl-section-heading {
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.fnl-section-heading > span {
+  color: #d95b19;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.fnl-section-heading h2 {
+  margin: 9px 0;
+  color: #030164;
+  font-size: clamp(25px, 3vw, 34px);
+}
+
+.fnl-section-heading p {
+  margin: 0;
+  color: #555b75;
+  font-size: 14px;
+}
+
+/* =========================================
+   TESTIMONY STORY
+========================================= */
+
+.fnl-story-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.fnl-story-section {
+  display: grid;
+  grid-template-columns: 55px 1fr;
+  gap: 20px;
+  padding: 27px 28px;
+  background: #ffffff;
+  border: 1px solid #e5e7ef;
+  border-radius: 12px;
+  box-shadow: 0 4px 17px rgba(3, 1, 100, 0.045);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.fnl-story-section:hover {
+  border-color: #f4732a70;
+  box-shadow: 0 7px 22px rgba(3, 1, 100, 0.08);
+}
+
+.fnl-story-number {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  background: #f4732a;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.fnl-story-content h2 {
+  margin: 4px 0 18px;
+  padding-bottom: 13px;
+  color: #030164;
+  font-size: 21px;
+  line-height: 1.4;
+  border-bottom: 2px solid #fff0e7;
+}
+
+.fnl-story-content > p {
+  margin: 0 0 15px;
+  color: #414760;
+  font-size: 14.5px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.fnl-story-content > p:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================
+   SCRIPTURE CARD
+========================================= */
+
+.fnl-scripture-card {
+  position: relative;
+  margin: 22px 0;
+  padding: 23px 25px 23px 28px;
+  background: #fff5ef;
+  border-left: 4px solid #f4732a;
+  border-radius: 9px;
+}
+
+.fnl-scripture-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+  color: #ffffff;
+  background: #f4732a;
+  border-radius: 10px;
+}
+
+.fnl-scripture-card h3 {
+  margin: 0 0 10px;
+  color: #030164;
+  font-size: 16px;
+}
+
+.fnl-scripture-card p {
+  margin: 0;
+  color: #414760;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.85;
+}
+
+/* =========================================
+   MINISTRY MOTTO
+========================================= */
+
+.fnl-motto-section {
+  padding: 15px 0 45px;
+}
+
+.fnl-motto-card {
+  position: relative;
+  overflow: hidden;
+  padding: 35px 25px;
+  text-align: center;
+  background: #030164;
+  border-radius: 15px;
+}
+
+.fnl-motto-card::before,
+.fnl-motto-card::after {
+  position: absolute;
+  content: "";
+  width: 130px;
+  height: 130px;
+  border: 20px solid rgba(244, 115, 42, 0.2);
+  border-radius: 50%;
+}
+
+.fnl-motto-card::before {
+  top: -90px;
+  left: -45px;
+}
+
+.fnl-motto-card::after {
+  right: -45px;
+  bottom: -95px;
+}
+
+.fnl-motto-icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 15px;
+  color: #ffffff;
+  background: #f4732a;
+  border-radius: 50%;
+}
+
+.fnl-motto-card > span {
+  color: #ffb48a;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.fnl-motto-card h2 {
+  position: relative;
+  z-index: 1;
+  margin: 12px 0;
+  color: #ffffff;
+  font-size: clamp(25px, 4vw, 36px);
+}
+
+.fnl-motto-card p {
+  margin: 0;
+  color: #e6e7ff;
+  font-size: 15px;
+}
+
+/* =========================================
+   FINAL GLORY
+========================================= */
+
+.fnl-glory-section {
+  padding: 0 0 42px;
+}
+
+.fnl-glory-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  padding: 22px;
+  color: #d95b19;
+  background: #fff5ef;
+  border: 1px solid #f4732a45;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.fnl-glory-content h2 {
+  margin: 0;
+  color: #030164;
+  font-size: clamp(16px, 2.2vw, 22px);
+  line-height: 1.5;
+}
+
+/* =========================================
+   PRAYER CONTACTS
+========================================= */
+
+.fnl-contacts-section {
+  padding: 42px 0;
+  background: #f8f9fc;
+}
+
+.fnl-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.fnl-contact-card {
+  padding: 24px;
+  background: #ffffff;
+  border: 1px solid #e5e7ef;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(3, 1, 100, 0.05);
+}
+
+.fnl-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 17px;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #e5e7ef;
+}
+
+.fnl-contact-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #ffffff;
+  background: #f4732a;
+  border-radius: 10px;
+}
+
+.fnl-contact-heading h3 {
+  margin: 0;
+  color: #030164;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.fnl-contact-numbers {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fnl-contact-number {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px;
+  background: #f8f9fc;
+  border-radius: 8px;
+}
+
+.fnl-contact-number > span {
+  color: #010736;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.fnl-contact-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.fnl-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 10px;
+  color: #ffffff;
+  background: #030164;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.fnl-contact-actions a:hover {
+  background: #f4732a;
+}
+
+/* =========================================
+   FOUNDER SIGNATURE
+========================================= */
+
+.fnl-signature-section {
+  padding: 45px 0;
+  background: #ffffff;
+}
+
+.fnl-signature-card {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  align-items: center;
+  gap: 35px;
+  padding: 30px;
+  background: #fff5ef;
+  border: 1px solid #f4732a40;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(3, 1, 100, 0.08);
+}
+
+.fnl-signature-image {
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+  border: 4px solid #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 5px 18px rgba(3, 1, 100, 0.12);
+}
+
+.fnl-signature-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.fnl-signature-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.fnl-signature-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  color: #ffffff;
+  background: #f4732a;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.fnl-signature-icon svg {
+  stroke: #ffffff;
+}
+
+.fnl-signature-content p {
+  margin: 0;
+  color: #555b75;
+  font-size: 14px;
+}
+
+.fnl-signature-content h2 {
+  margin: 0;
+  color: #030164;
+  font-size: 25px;
+}
+
+.fnl-signature-content span {
+  color: #555b75;
+  font-size: 14px;
+}
+
+.fnl-signature-content strong {
+  color: #030164;
+  font-size: 15px;
+}
+
+.fnl-signature-content small {
+  color: #555b75;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.fnl-signature-line {
+  width: 100%;
+  max-width: 300px;
+  height: 2px;
+  margin: 12px 0;
+  background: #f4732a;
+}
+
+.fnl-signature-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d95b19;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 850px) {
+  .fnl-contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .fnl-signature-card {
+    grid-template-columns: 240px 1fr;
+    gap: 25px;
+  }
+
+  .fnl-signature-image {
+    height: 290px;
+  }
+}
+
+@media (max-width: 600px) {
+  .fnl-container {
+    width: min(100% - 28px, 1180px);
+  }
+
+  .fnl-hero {
+    padding: 48px 14px;
+  }
+
+  .fnl-intro-card {
+    padding: 23px 20px;
+  }
+
+  .fnl-intro-card p,
+  .fnl-story-content > p {
+    text-align: left;
+  }
+
+  .fnl-story-section {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 20px;
+  }
+
+  .fnl-story-number {
+    width: 42px;
+    height: 42px;
+  }
+
+  .fnl-story-content h2 {
+    font-size: 19px;
+  }
+
+  .fnl-scripture-card {
+    padding: 19px;
+  }
+
+  .fnl-glory-content {
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .fnl-contact-card {
+    padding: 17px;
+  }
+
+  .fnl-contact-number {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .fnl-signature-card {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 20px;
+  }
+
+  .fnl-signature-image {
+    width: 100%;
+    max-width: 260px;
+    height: 280px;
+    margin: 0 auto;
+  }
+
+  .fnl-signature-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .fnl-signature-line {
+    margin: 12px auto;
+  }
+
+  .fnl-signature-brand {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}

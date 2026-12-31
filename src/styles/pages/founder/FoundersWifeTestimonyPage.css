@@ -1,4 +1,4 @@
-
+﻿
 /* =========================================
    FOUNDER'S WIFE TESTIMONY
 ========================================= */
@@ -42,7 +42,7 @@
   background: #ffffff;
   border: 1px solid #f4732a40;
   border-radius: 30px;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.2px;
 }
@@ -81,13 +81,13 @@
 .fwt-hero-content > p {
   margin: 0 0 5px;
   color: #030164;
-  font-size: 18px;
+  font-size: 20.25px;
   font-weight: 750;
 }
 
 .fwt-hero-content > small {
   color: #555b75;
-  font-size: 14px;
+  font-size: 15.75px;
 }
 
 .fwt-hero-decoration {
@@ -137,13 +137,13 @@
 .fwt-intro-card h2 {
   margin: 0 0 13px;
   color: #030164;
-  font-size: 21px;
+  font-size: 23.62px;
 }
 
 .fwt-intro-card p {
   margin: 0;
   color: #414760;
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -161,7 +161,7 @@
 
 .fwt-section-heading > span {
   color: #d95b19;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -206,7 +206,7 @@
   color: #ffffff;
   background: #f4732a;
   border-radius: 12px;
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
 }
 
@@ -214,7 +214,7 @@
   margin: 4px 0 18px;
   padding-bottom: 13px;
   color: #030164;
-  font-size: 21px;
+  font-size: 23.62px;
   line-height: 1.4;
   border-bottom: 2px solid #fff0e7;
 }
@@ -222,7 +222,7 @@
 .fwt-story-body > p {
   margin: 0 0 15px;
   color: #414760;
-  font-size: 14.5px;
+  font-size: 16.31px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -256,13 +256,13 @@
 .fwt-scripture h3 {
   margin: 0 0 10px;
   color: #030164;
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .fwt-scripture p {
   margin: 0;
   color: #414760;
-  font-size: 14px;
+  font-size: 15.75px;
   font-style: italic;
   line-height: 1.85;
 }
@@ -338,7 +338,7 @@
 .fwt-contact-heading h3 {
   margin: 0;
   color: #030164;
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.5;
 }
 
@@ -361,7 +361,7 @@
 
 .fwt-contact-row > span {
   color: #010736;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
 }
 
@@ -379,7 +379,7 @@
   color: #ffffff;
   background: #030164;
   border-radius: 6px;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 650;
   text-decoration: none;
   transition: background 0.2s ease;
@@ -452,18 +452,18 @@
 .fwt-signature-content p {
   margin: 0;
   color: #555b75;
-  font-size: 14px;
+  font-size: 15.75px;
 }
 
 .fwt-signature-content h2 {
   margin: 0;
   color: #030164;
-  font-size: 25px;
+  font-size: 28.12px;
 }
 
 .fwt-signature-content strong {
   color: #030164;
-  font-size: 15px;
+  font-size: 16.88px;
 }
 
 .fwt-signature-line {
@@ -479,7 +479,7 @@
   align-items: center;
   gap: 9px;
   color: #d95b19;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
@@ -530,7 +530,7 @@
   }
 
   .fwt-story-body h2 {
-    font-size: 19px;
+    font-size: 21.38px;
   }
 
   .fwt-scripture {
@@ -614,3 +614,4 @@
     height: 280px;
   }
 }
+

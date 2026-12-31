@@ -1,4 +1,4 @@
-
+﻿
 /* ==========================================
    FOUNDER'S TESTIMONY PAGE
 ========================================== */
@@ -117,7 +117,7 @@
   display: inline-block;
   margin-bottom: 12px;
   color: #ffb88f;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.8px;
 }
@@ -134,7 +134,7 @@
 .ft-hero-content > p {
   margin: 15px 0 0;
   color: #ffffff;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.7;
 }
 
@@ -157,7 +157,7 @@
   align-items: center;
   gap: 9px;
   color: #ffffff;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.2px;
 }
@@ -175,7 +175,7 @@
 .ft-heading > span,
 .ft-small-label {
   color: var(--primary-dark, #D95B19);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.7px;
   line-height: 1.7;
@@ -236,7 +236,7 @@
 
 .ft-intro-side > span {
   color: #ffb88e;
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -244,7 +244,7 @@
 .ft-intro-side strong {
   margin-top: 9px;
   color: #ffffff;
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.5;
 }
 
@@ -259,7 +259,7 @@
 .ft-intro-side p {
   margin: 0;
   color: #e6e8ff;
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .ft-intro-content {
@@ -269,14 +269,14 @@
 .ft-intro-content h2 {
   margin: 7px 0 14px;
   color: var(--navy-color, #030164);
-  font-size: 22px;
+  font-size: 24.75px;
   line-height: 1.45;
 }
 
 .ft-intro-content p {
   margin: 0;
   color: var(--text-secondary, #555B75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.9;
 }
 
@@ -343,7 +343,7 @@
   display: inline-block;
   margin-bottom: 9px;
   color: var(--primary-dark, #D95B19);
-  font-size: 10px;
+  font-size: 11.25px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -351,7 +351,7 @@
 .ft-story-content > p {
   margin: 0 0 13px;
   color: var(--text-secondary, #555B75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.9;
 }
 
@@ -383,21 +383,21 @@
 
 .ft-scripture-number {
   color: rgba(3, 1, 100, 0.12);
-  font-size: 22px;
+  font-size: 24.75px;
   font-weight: 900;
 }
 
 .ft-scripture-card h3 {
   margin: 5px 0 10px;
   color: var(--navy-color, #030164);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
 }
 
 .ft-scripture-card blockquote {
   margin: 0;
   color: var(--text-secondary, #555B75);
-  font-size: 13px;
+  font-size: 14.62px;
   font-style: italic;
   line-height: 1.85;
 }
@@ -438,7 +438,7 @@
 .ft-reflection-card > p {
   margin: 0;
   color: var(--text-secondary, #555B75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.9;
 }
 
@@ -496,14 +496,14 @@
 .ft-contact-heading h3 {
   margin: 0 0 4px;
   color: var(--navy-color, #030164);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.5;
 }
 
 .ft-contact-heading p {
   margin: 0;
   color: var(--text-secondary, #555B75);
-  font-size: 11px;
+  font-size: 12.38px;
 }
 
 .ft-contact-list {
@@ -524,7 +524,7 @@
 
 .ft-contact-row > strong {
   color: var(--dark-navy, #010736);
-  font-size: 12px;
+  font-size: 13.5px;
   white-space: nowrap;
 }
 
@@ -542,7 +542,7 @@
   color: #ffffff;
   background: var(--navy-color, #030164);
   border-radius: 6px;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   text-decoration: none;
   transition: background 0.2s ease;
@@ -625,18 +625,18 @@
 .ft-signature-content p {
   margin: 0 0 10px;
   color: var(--text-secondary, #555B75);
-  font-size: 13px;
+  font-size: 14.62px;
 }
 
 .ft-signature-content h2 {
   margin: 0 0 6px;
   color: var(--navy-color, #030164);
-  font-size: 23px;
+  font-size: 25.88px;
 }
 
 .ft-signature-content span {
   color: var(--text-secondary, #555B75);
-  font-size: 13px;
+  font-size: 14.62px;
   font-style: italic;
 }
 
@@ -651,12 +651,12 @@
 .ft-signature-content strong {
   margin-bottom: 8px;
   color: var(--navy-color, #030164);
-  font-size: 13px;
+  font-size: 14.62px;
 }
 
 .ft-signature-content small {
   color: var(--text-secondary, #555B75);
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 /* ==========================================
@@ -696,7 +696,7 @@
 .ft-final-cta p {
   margin: 0 0 19px;
   color: #e6e8ff;
-  font-size: 14px;
+  font-size: 15.75px;
 }
 
 .ft-final-cta a {
@@ -708,7 +708,7 @@
   color: #ffffff;
   background: var(--primary-color, #F4732A);
   border-radius: 7px;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   text-decoration: none;
   transition: background 0.2s ease, transform 0.2s ease;
@@ -764,16 +764,16 @@
   }
 
   .ft-hero-label {
-    font-size: 11px;
+    font-size: 12.38px;
     letter-spacing: 1.3px;
   }
 
   .ft-hero h1 {
-    font-size: 32px;
+    font-size: 36px;
   }
 
   .ft-hero-content > p {
-    font-size: 15px;
+    font-size: 16.88px;
   }
 }
 
@@ -816,11 +816,11 @@
   }
 
   .ft-hero h1 {
-    font-size: 29px;
+    font-size: 32.62px;
   }
 
   .ft-hero-content > p {
-    font-size: 14px;
+    font-size: 15.75px;
   }
 
   .ft-intro-card {
@@ -842,7 +842,7 @@
   }
 
   .ft-intro-content h2 {
-    font-size: 20px;
+    font-size: 22.5px;
   }
 
   .ft-story::before {
@@ -872,7 +872,7 @@
   }
 
   .ft-story-content > p {
-    font-size: 13px;
+    font-size: 14.62px;
     line-height: 1.85;
   }
 
@@ -881,7 +881,7 @@
   }
 
   .ft-scripture-card blockquote {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .ft-reflection-card {
@@ -902,17 +902,17 @@
   }
 
   .ft-signature-card h2 {
-    font-size: 20px;
+    font-size: 22.5px;
   }
 }
 
 @media (max-width: 480px) {
   .ft-hero h1 {
-    font-size: 27px;
+    font-size: 30.38px;
   }
 
   .ft-hero-quote {
-    font-size: 10px;
+    font-size: 11.25px;
     letter-spacing: 1px;
   }
 }
@@ -1015,3 +1015,4 @@
     height: 280px;
   }
 }
+

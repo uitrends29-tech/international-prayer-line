@@ -1,0 +1,512 @@
+
+/* ==========================================
+   VIDEO FEATURE SECTION
+========================================== */
+
+.video-feature-section {
+  position: relative;
+  padding: var(--section-padding);
+  overflow: hidden;
+  background: var(--background-color);
+}
+
+.video-feature-container {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 42px;
+  align-items: center;
+}
+
+/* ==========================================
+   LEFT VIDEO GALLERY PANEL
+========================================== */
+
+.video-gallery-panel {
+  padding: 24px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+  box-shadow: var(--shadow);
+}
+
+.video-gallery-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 19px;
+}
+
+.video-gallery-eyebrow {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--navy-color);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.video-gallery-header h2 {
+  color: var(--heading-color);
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.video-gallery-header-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  color: var(--primary-color);
+  background: var(--primary-light);
+  border-radius: 10px;
+}
+
+/* VIDEO GRID */
+
+.home-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.home-video-card {
+  min-width: 0;
+  overflow: hidden;
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 11px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.home-video-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+}
+
+.home-video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--dark-navy);
+}
+
+.home-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  color: var(--white);
+  background: var(--dark-navy);
+}
+
+/* VIDEO CAPTION */
+
+.home-video-caption {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 8px 11px;
+}
+
+.video-caption-play {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 23px;
+  height: 23px;
+  flex-shrink: 0;
+  color: var(--primary-color);
+  background: var(--primary-light);
+  border-radius: 50%;
+}
+
+.home-video-caption h3 {
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* VIDEO PANEL FOOTER */
+
+.video-gallery-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 16px;
+  padding-top: 13px;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ==========================================
+   RIGHT ABOUT SECTION
+========================================== */
+
+.video-about-side {
+  min-width: 0;
+  padding: 5px 0;
+}
+
+.video-about-heading {
+  margin-bottom: 21px;
+}
+
+.video-about-eyebrow {
+  display: block;
+  margin-bottom: 13px;
+  color: var(--navy-color);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.video-about-heading h2 {
+  padding-left: 17px;
+  border-left: 5px solid var(--primary-color);
+  color: var(--heading-color);
+  font-size: clamp(29px, 3vw, 43px);
+  font-weight: 850;
+  line-height: 1.28;
+  letter-spacing: -0.8px;
+}
+
+.video-about-heading h2 span {
+  color: var(--primary-color);
+}
+
+/* ==========================================
+   INTRODUCTORY CONTENT
+========================================== */
+
+.video-about-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 19px;
+}
+
+.video-about-intro p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.video-about-intro .video-about-lead {
+  color: var(--dark-navy);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   DECORATIVE HIGHLIGHTS
+   Small horizontal elements - no large cards
+========================================== */
+
+.video-about-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin: 20px 0 8px;
+}
+
+.video-about-highlight {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  transition: 0.25s ease;
+}
+
+.video-about-highlight:hover {
+  transform: translateX(3px);
+}
+
+.video-about-highlight-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 45px;
+  height: 45px;
+  color: var(--primary-color);
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 11px;
+  transition: 0.25s ease;
+}
+
+.video-about-highlight:hover .video-about-highlight-icon {
+  color: var(--white);
+  background: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.video-about-highlight h3 {
+  margin-bottom: 3px;
+  color: var(--heading-color);
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.video-about-highlight p {
+  color: var(--text-secondary);
+  font-size: 11.5px;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   FULL-WIDTH ORIGINAL DOCUMENT CONTENT
+========================================== */
+
+.video-about-full-content {
+  width: 100%;
+  margin-top: 28px;
+  padding: 23px 26px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.video-about-full-content > p {
+  margin-bottom: 13px;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.video-about-full-content > p:last-of-type {
+  margin-bottom: 0;
+}
+
+/* ==========================================
+   IMPORTANT MESSAGE
+========================================== */
+
+.video-about-message {
+  margin: 17px 0;
+  padding: 16px 17px;
+  background: var(--primary-light);
+  border-left: 4px solid var(--primary-color);
+  border-radius: 7px;
+}
+
+.video-about-message span {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.video-about-message h3 {
+  color: var(--navy-color);
+  font-size: 13px;
+  font-weight: 850;
+  line-height: 1.65;
+}
+
+/* ==========================================
+   ABOUT BUTTON
+========================================== */
+
+.video-about-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 19px;
+  padding: 13px 19px;
+  color: var(--white);
+  background: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 800;
+  transition: 0.25s ease;
+}
+
+.video-about-button:hover {
+  color: var(--white);
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1050px) {
+  .video-feature-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+  }
+
+  .video-gallery-panel {
+    padding: 18px;
+  }
+
+  .video-about-heading h2 {
+    font-size: 32px;
+  }
+
+  .video-about-highlight-icon {
+    width: 42px;
+    height: 42px;
+  }
+}
+
+/* ==========================================
+   SMALL TABLET
+========================================== */
+
+@media (max-width: 800px) {
+  .video-feature-container {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .video-gallery-panel,
+  .video-about-side {
+    width: 100%;
+  }
+
+  .video-about-heading h2 {
+    font-size: 36px;
+  }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 540px) {
+  .video-feature-section {
+    padding: 35px 0;
+  }
+
+  .video-gallery-panel {
+    padding: 14px;
+    border-radius: 11px;
+  }
+
+  .video-gallery-eyebrow {
+    font-size: 12px;
+  }
+
+  .video-gallery-header h2 {
+    font-size: 21px;
+  }
+
+  .video-gallery-header-icon {
+    width: 37px;
+    height: 37px;
+  }
+
+  .home-video-grid {
+    gap: 9px;
+  }
+
+  .home-video-caption {
+    min-height: 40px;
+    gap: 6px;
+    padding: 7px;
+  }
+
+  .video-caption-play {
+    width: 20px;
+    height: 20px;
+  }
+
+  .home-video-caption h3 {
+    font-size: 10px;
+  }
+
+  .video-gallery-footer {
+    font-size: 10px;
+  }
+
+  .video-about-eyebrow {
+    font-size: 12px;
+  }
+
+  .video-about-heading h2 {
+    padding-left: 12px;
+    font-size: 29px;
+  }
+
+  .video-about-intro p {
+    font-size: 12px;
+  }
+
+  .video-about-highlights {
+    gap: 13px;
+    margin-top: 17px;
+  }
+
+  .video-about-highlight {
+    gap: 11px;
+  }
+
+  .video-about-highlight-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .video-about-highlight h3 {
+    font-size: 12px;
+  }
+
+  .video-about-highlight p {
+    font-size: 11px;
+  }
+
+  .video-about-full-content {
+    margin-top: 19px;
+    padding: 16px;
+  }
+
+  .video-about-full-content > p {
+    font-size: 12px;
+    line-height: 1.7;
+    text-align: left;
+  }
+
+  .video-about-message {
+    padding: 13px;
+  }
+
+  .video-about-message h3 {
+    font-size: 12px;
+  }
+
+  .video-about-button {
+    padding: 11px 14px;
+    font-size: 12px;
+  }
+}

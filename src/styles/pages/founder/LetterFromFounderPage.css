@@ -1,4 +1,4 @@
-
+﻿
 /* ==========================================
    LETTER FROM THE FOUNDER
 ========================================== */
@@ -62,7 +62,7 @@
   border: 1px solid rgba(255, 255, 255, 0.24);
   border-radius: 30px;
   color: #ffe0ca;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   letter-spacing: 1.1px;
 }
@@ -87,7 +87,7 @@
   max-width: 680px;
   margin: 0 auto 25px;
   color: #f1efff;
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 600;
   line-height: 1.7;
   letter-spacing: 0.4px;
@@ -102,7 +102,7 @@
   border-radius: 7px;
   background: var(--primary-color, #f4732a);
   color: #ffffff;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   text-decoration: none;
   transition: 0.25s ease;
@@ -131,7 +131,7 @@
   display: inline-block;
   margin-bottom: 9px;
   color: var(--primary-dark, #d95b19);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.6px;
 }
@@ -147,7 +147,7 @@
 .lff-section-heading > p {
   margin: 0;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.8;
 }
 
@@ -199,7 +199,7 @@
 
 .lff-blessing-number {
   color: #d7d9e8;
-  font-size: 25px;
+  font-size: 28.12px;
   font-weight: 800;
 }
 
@@ -216,7 +216,7 @@
 .lff-blessing-card h3 {
   margin: 0 0 12px;
   color: var(--navy-color, #030164);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
 }
 
@@ -232,7 +232,7 @@
   position: relative;
   padding-left: 15px;
   color: var(--text-secondary, #555b75);
-  font-size: 12.5px;
+  font-size: 14.06px;
   line-height: 1.55;
 }
 
@@ -272,7 +272,7 @@
   padding-bottom: 17px;
   border-bottom: 1px solid var(--border-color, #e5e7ef);
   color: var(--navy-color, #030164);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -291,14 +291,14 @@
 .lff-letter-paper > h3 {
   margin: 0 0 15px;
   color: var(--navy-color, #030164);
-  font-size: 19px;
+  font-size: 21.38px;
   font-weight: 800;
 }
 
 .lff-letter-paper > p {
   margin: 0 0 17px;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -342,7 +342,7 @@
 .lff-ministry-item p {
   margin: 1px 0 0;
   color: var(--text-secondary, #555b75);
-  font-size: 12.5px;
+  font-size: 14.06px;
   line-height: 1.7;
 }
 
@@ -379,7 +379,7 @@
 .lff-letter-subheading h3 {
   margin: 0;
   color: var(--navy-color, #030164);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
 }
 
@@ -403,7 +403,7 @@
 .lff-motto p {
   margin: 3px 0 0;
   color: #ffffff;
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
   line-height: 1.8;
 }
@@ -441,20 +441,20 @@
 .lff-founder-signature h3 {
   margin: 0 0 4px;
   color: var(--navy-color, #030164);
-  font-size: 19px;
+  font-size: 21.38px;
   font-weight: 800;
 }
 
 .lff-founder-signature p {
   margin: 0 0 5px;
   color: var(--text-secondary, #555b75);
-  font-size: 13px;
+  font-size: 14.62px;
 }
 
 .lff-founder-signature strong,
 .lff-founder-signature span {
   display: block;
-  font-size: 12px;
+  font-size: 13.5px;
   line-height: 1.7;
 }
 
@@ -497,14 +497,14 @@
 .lff-contact-banner h2 {
   margin: 0 0 5px;
   color: #ffffff;
-  font-size: 20px;
+  font-size: 22.5px;
   font-weight: 800;
 }
 
 .lff-contact-banner p {
   margin: 0;
   color: #ffe0ca;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 700;
 }
 
@@ -545,14 +545,14 @@
 .lff-contact-heading h3 {
   margin: 0;
   color: var(--navy-color, #030164);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
 }
 
 .lff-whatsapp-label {
   margin: 13px 0 8px;
   color: var(--text-secondary, #555b75);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
 }
 
@@ -579,7 +579,7 @@
   gap: 6px;
   min-width: 0;
   color: var(--navy-color, #030164);
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 700;
   text-decoration: none;
 }
@@ -644,14 +644,14 @@
 
 .lff-verse-number {
   color: #d9dbea;
-  font-size: 23px;
+  font-size: 25.88px;
   font-weight: 800;
 }
 
 .lff-verse-card h3 {
   margin: 0 0 11px;
   color: var(--navy-color, #030164);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
   line-height: 1.5;
 }
@@ -663,7 +663,7 @@
   border-radius: 5px;
   background: var(--orange-background, #fff5ef);
   color: var(--text-secondary, #555b75);
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.8;
   white-space: pre-line;
 }
@@ -722,7 +722,7 @@
   max-width: 850px;
   margin: 0 auto 20px;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.9;
 }
 
@@ -745,19 +745,19 @@
   display: block;
   margin-bottom: 4px;
   color: var(--text-secondary, #555b75);
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .lff-final-signature strong {
   display: block;
   color: var(--navy-color, #030164);
-  font-size: 19px;
+  font-size: 21.38px;
 }
 
 .lff-final-signature p {
   margin: 6px 0 0;
   color: var(--primary-dark, #d95b19);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 0.4px;
 }
@@ -782,7 +782,7 @@
   }
 
   .lff-hero h1 {
-    font-size: 30px;
+    font-size: 33.75px;
   }
 
   .lff-section {
@@ -790,7 +790,7 @@
   }
 
   .lff-section-heading h2 {
-    font-size: 23px;
+    font-size: 25.88px;
   }
 
   .lff-blessing-grid {
@@ -806,7 +806,7 @@
   }
 
   .lff-letter-paper > p {
-    font-size: 13px;
+    font-size: 14.62px;
     text-align: left;
   }
 
@@ -825,7 +825,7 @@
   }
 
   .lff-contact-banner h2 {
-    font-size: 17px;
+    font-size: 19.12px;
   }
 
   .lff-final-word {
@@ -839,11 +839,11 @@
   }
 
   .lff-eyebrow {
-    font-size: 10px;
+    font-size: 11.25px;
   }
 
   .lff-hero h1 {
-    font-size: 26px;
+    font-size: 29.25px;
   }
 
   .lff-blessing-grid {
@@ -860,7 +860,7 @@
 
   .lff-letter-top {
     align-items: flex-start;
-    font-size: 9px;
+    font-size: 10.12px;
   }
 
   .lff-founder-signature {
@@ -869,7 +869,7 @@
   }
 
   .lff-founder-signature strong {
-    font-size: 10px;
+    font-size: 11.25px;
   }
 
   .lff-motto {
@@ -877,6 +877,7 @@
   }
 
   .lff-motto p {
-    font-size: 14px;
+    font-size: 15.75px;
   }
 }
+

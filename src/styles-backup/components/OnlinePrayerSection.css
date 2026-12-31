@@ -1,0 +1,411 @@
+
+/* ==========================================
+   ONLINE PRAYER SECTION
+========================================== */
+
+.online-prayer-section {
+  padding: 58px 0;
+  background: var(--white);
+  color: var(--text-color);
+}
+
+.online-prayer-container {
+  width: min(var(--container-width), 92%);
+  margin: 0 auto;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.online-prayer-heading {
+  max-width: 760px;
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.online-prayer-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  color: var(--primary-dark);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.online-prayer-heading h2 {
+  margin: 0 0 12px;
+  color: var(--heading-color);
+  font-size: clamp(28px, 3.5vw, 39px);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.online-prayer-heading h2 span {
+  color: var(--primary-color);
+}
+
+.online-prayer-heading > p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   MAIN CONTENT
+========================================== */
+
+.online-prayer-content {
+  display: grid;
+  grid-template-columns: 0.78fr 1.5fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* ==========================================
+   PRAYER PLATFORM CARD
+========================================== */
+
+.online-prayer-platform-card {
+  position: relative;
+  overflow: hidden;
+  padding: 25px;
+  color: var(--white);
+  background: var(--navy-color);
+  border-radius: 14px;
+}
+
+.online-prayer-platform-card::after {
+  position: absolute;
+  right: -65px;
+  bottom: -85px;
+  width: 210px;
+  height: 210px;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 50%;
+  content: "";
+}
+
+.online-prayer-platform-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 22px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 13px;
+}
+
+.online-prayer-platform-label {
+  color: #FFD1B5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.online-prayer-platform-card h3 {
+  margin: 11px 0;
+  color: var(--white);
+  font-size: 25px;
+  line-height: 1.35;
+}
+
+.online-prayer-platform-card > p {
+  margin: 0;
+  color: #E4E8F5;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.online-prayer-platforms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.online-prayer-platforms span {
+  padding: 8px 11px;
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.online-prayer-platform-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  padding-top: 16px;
+  color: #E4E8F5;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   PRAYER PURPOSE GRID
+========================================== */
+
+.online-prayer-purposes {
+  padding: 21px;
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+}
+
+.online-prayer-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.online-prayer-list-heading h3 {
+  margin: 0;
+  color: var(--heading-color);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.online-prayer-list-heading > span {
+  color: var(--primary-dark);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+}
+
+.online-prayer-purpose-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.online-prayer-purpose {
+  display: grid;
+  grid-template-columns: 36px 20px 1fr;
+  align-items: center;
+  gap: 8px;
+  min-height: 61px;
+  padding: 9px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  transition: 0.2s ease;
+}
+
+.online-prayer-purpose:hover {
+  border-color: var(--primary-color);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.online-prayer-purpose-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 8px;
+}
+
+.online-prayer-purpose-number {
+  color: var(--primary-dark);
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.online-prayer-purpose p {
+  margin: 0;
+  color: var(--text-color);
+  font-size: 11px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   EMERGENCY CONTACT
+========================================== */
+
+.online-prayer-emergency {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 20px;
+  align-items: center;
+  margin-top: 22px;
+  padding: 20px;
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+}
+
+.online-prayer-emergency-intro {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.online-prayer-emergency-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 47px;
+  height: 47px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 11px;
+}
+
+.online-prayer-emergency-intro span:not(.online-prayer-emergency-icon) {
+  color: var(--primary-dark);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+.online-prayer-emergency-intro h3 {
+  margin: 4px 0;
+  color: var(--heading-color);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.online-prayer-emergency-intro p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.online-prayer-emergency-numbers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.online-prayer-emergency-number {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  padding: 10px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 7px;
+}
+
+.online-prayer-emergency-number strong {
+  color: var(--text-color);
+  font-size: 11px;
+  letter-spacing: 0.1px;
+}
+
+.online-prayer-emergency-number > div {
+  display: flex;
+  gap: 5px;
+}
+
+.online-prayer-emergency-number a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 29px;
+  height: 29px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.online-prayer-emergency-number a:hover {
+  background: var(--primary-dark);
+}
+
+.online-prayer-bottom-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 20px 0 0;
+  color: var(--navy-color);
+  font-size: 12px;
+  font-weight: 650;
+  text-align: center;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 900px) {
+  .online-prayer-content {
+    grid-template-columns: 1fr;
+  }
+
+  .online-prayer-platform-card {
+    padding: 22px;
+  }
+
+  .online-prayer-emergency {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .online-prayer-section {
+    padding: 42px 0;
+  }
+
+  .online-prayer-container {
+    width: 92%;
+  }
+
+  .online-prayer-heading h2 {
+    font-size: 27px;
+  }
+
+  .online-prayer-heading > p {
+    font-size: 12px;
+  }
+
+  .online-prayer-purposes {
+    padding: 14px;
+  }
+
+  .online-prayer-list-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .online-prayer-purpose-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .online-prayer-emergency {
+    padding: 14px;
+  }
+
+  .online-prayer-emergency-numbers {
+    grid-template-columns: 1fr;
+  }
+
+  .online-prayer-bottom-note {
+    align-items: flex-start;
+    font-size: 11px;
+    line-height: 1.6;
+  }
+}

@@ -1,0 +1,1308 @@
+
+/* =========================================
+   OUR GOAL PAGE
+========================================= */
+
+.og-page {
+  overflow: hidden;
+  color: var(--text-color);
+  background: var(--background-color);
+}
+
+.og-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+/* HERO */
+
+.og-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 76px 20px 70px;
+  color: var(--white);
+  text-align: center;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(244, 115, 42, 0.2), transparent 30%),
+    radial-gradient(circle at 85% 80%, rgba(244, 115, 42, 0.15), transparent 28%),
+    linear-gradient(125deg, var(--dark-navy), var(--navy-color));
+}
+
+.og-hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.og-hero-decoration {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.og-hero-decoration::before,
+.og-hero-decoration::after {
+  position: absolute;
+  content: "";
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 50%;
+  inset: 18px;
+}
+
+.og-hero-decoration::after {
+  inset: 38px;
+}
+
+.og-hero-decoration-one {
+  top: -125px;
+  left: -80px;
+}
+
+.og-hero-decoration-two {
+  right: -100px;
+  bottom: -155px;
+}
+
+.og-hero-icon {
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  margin: 0 auto 19px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(244, 115, 42, 0.25);
+}
+
+.og-hero-label {
+  display: inline-block;
+  margin-bottom: 13px;
+  color: #ffd2b7;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.og-hero h1 {
+  margin: 0;
+  color: var(--white);
+  font-size: clamp(30px, 4.5vw, 49px);
+  line-height: 1.2;
+  font-weight: 750;
+}
+
+.og-hero-content > p {
+  max-width: 780px;
+  margin: 17px auto 0;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.og-hero-bottom {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 27px;
+}
+
+.og-hero-bottom span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 30px;
+}
+
+.og-hero-bottom svg {
+  color: #ffad7d;
+}
+
+/* COMMON HEADING */
+
+.og-section-heading {
+  margin-bottom: 27px;
+  text-align: center;
+}
+
+.og-eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: var(--primary-dark);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.6px;
+}
+
+.og-section-heading h2,
+.og-intro-content h2,
+.og-compassion-intro h2,
+.og-long-term-heading h2,
+.og-feature-content h2,
+.og-invitation-content h2 {
+  margin: 0;
+  color: var(--heading-color);
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.35;
+  font-weight: 750;
+}
+
+.og-section-heading > p {
+  margin: 8px 0 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.og-heading-line {
+  display: block;
+  width: 55px;
+  height: 3px;
+  margin: 14px auto 0;
+  background: var(--primary-color);
+  border-radius: 5px;
+}
+
+/* INTRODUCTION */
+
+.og-intro-section {
+  display: grid;
+  grid-template-columns: 0.72fr 1.55fr;
+  gap: 36px;
+  align-items: stretch;
+  padding: 62px 0 48px;
+}
+
+.og-intro-side {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 300px;
+  padding: 34px;
+  overflow: hidden;
+  color: var(--white);
+  background:
+    radial-gradient(circle at 100% 0%, rgba(244, 115, 42, 0.22), transparent 45%),
+    linear-gradient(145deg, var(--dark-navy), var(--navy-color));
+  border-radius: 16px;
+}
+
+.og-intro-side::after {
+  position: absolute;
+  right: -70px;
+  bottom: -95px;
+  width: 220px;
+  height: 220px;
+  content: "";
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 20px rgba(255, 255, 255, 0.025),
+    0 0 0 40px rgba(255, 255, 255, 0.025);
+}
+
+.og-intro-symbol {
+  display: grid;
+  place-items: center;
+  width: 65px;
+  height: 65px;
+  margin-bottom: 24px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 17px;
+}
+
+.og-intro-side > span {
+  color: #ffc29f;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.og-intro-side h3 {
+  max-width: 230px;
+  margin: 13px 0 0;
+  color: var(--white);
+  font-size: 25px;
+  line-height: 1.45;
+}
+
+.og-intro-decoration {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 28px;
+  color: #ffad7d;
+}
+
+.og-intro-decoration span {
+  width: 55px;
+  height: 2px;
+  background: var(--primary-color);
+}
+
+.og-intro-content {
+  align-self: center;
+}
+
+.og-intro-content h2 {
+  margin-bottom: 18px;
+  font-size: 25px;
+}
+
+.og-intro-content p,
+.og-feature-content > p,
+.og-compassion-description,
+.og-long-term-section > p,
+.og-invitation-content > p {
+  margin: 0 0 13px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.og-intro-content p:last-child,
+.og-feature-content > p:last-child {
+  margin-bottom: 0;
+}
+
+.og-intro-content strong {
+  color: var(--heading-color);
+}
+
+/* SPIRITUAL GOALS */
+
+.og-spiritual-section {
+  padding: 35px 0 55px;
+}
+
+.og-spiritual-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.og-spiritual-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 220px;
+  padding: 20px;
+  overflow: hidden;
+  background: var(--orange-background);
+  border: 1px solid rgba(244, 115, 42, 0.17);
+  border-radius: 12px;
+  transition: 0.25s ease;
+}
+
+.og-spiritual-card:hover {
+  border-color: var(--primary-color);
+  box-shadow: var(--shadow);
+  transform: translateY(-4px);
+}
+
+.og-card-number {
+  position: absolute;
+  top: 10px;
+  right: 13px;
+  color: rgba(3, 1, 100, 0.12);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.og-spiritual-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 13px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 12px;
+}
+
+.og-spiritual-card h3 {
+  margin: 0 0 8px;
+  color: var(--heading-color);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.og-spiritual-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.og-card-line {
+  width: 35px;
+  height: 3px;
+  margin-top: auto;
+  background: var(--primary-color);
+  border-radius: 4px;
+}
+
+/* LOVE AND COMPASSION */
+
+.og-compassion-section {
+  padding: 30px;
+  margin: 20px 0 45px;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(244, 115, 42, 0.13), transparent 35%),
+    var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.og-compassion-intro {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.og-compassion-symbol {
+  display: grid;
+  flex: 0 0 57px;
+  place-items: center;
+  width: 57px;
+  height: 57px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 15px;
+}
+
+.og-compassion-intro .og-eyebrow {
+  margin-bottom: 5px;
+}
+
+.og-compassion-intro h2 {
+  font-size: 25px;
+}
+
+.og-compassion-description {
+  max-width: 950px;
+  margin: 20px 0 23px;
+}
+
+.og-compassion-subheading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.og-compassion-subheading > span {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 9px;
+}
+
+.og-compassion-subheading h3 {
+  margin: 0;
+  color: var(--heading-color);
+  font-size: 15px;
+}
+
+.og-compassion-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.og-compassion-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 95px;
+  padding: 16px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 11px;
+  transition: 0.25s ease;
+}
+
+.og-compassion-card:hover {
+  border-color: rgba(244, 115, 42, 0.55);
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+
+.og-compassion-number {
+  position: absolute;
+  top: 7px;
+  right: 10px;
+  color: rgba(3, 1, 100, 0.13);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.og-compassion-card-icon {
+  display: grid;
+  flex: 0 0 42px;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 11px;
+}
+
+.og-compassion-card p {
+  margin: 0;
+  padding-right: 8px;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+/* LONG-TERM DESIRE */
+
+.og-long-term-section {
+  padding: 30px;
+  margin: 35px 0 45px;
+  background: var(--orange-background);
+  border: 1px solid rgba(244, 115, 42, 0.2);
+  border-radius: 15px;
+}
+
+.og-long-term-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 19px;
+}
+
+.og-long-term-icon {
+  display: grid;
+  flex: 0 0 54px;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 14px;
+}
+
+.og-long-term-heading .og-eyebrow {
+  margin-bottom: 4px;
+}
+
+.og-long-term-heading h2 {
+  font-size: 25px;
+}
+
+.og-long-term-section > p {
+  margin-bottom: 13px;
+}
+
+.og-long-term-section > p:last-of-type {
+  margin-bottom: 0;
+}
+
+.og-long-term-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(244, 115, 42, 0.2);
+}
+
+.og-long-term-points span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px;
+  color: var(--heading-color);
+  font-size: 11px;
+  font-weight: 650;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 25px;
+}
+
+.og-long-term-points svg {
+  color: var(--primary-dark);
+}
+
+/* VIDEO ROWS */
+
+.og-feature-row {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 30px;
+  align-items: center;
+  padding: 28px 0;
+  margin-bottom: 25px;
+}
+
+.og-feature-row-reverse {
+  grid-template-columns: 0.92fr 1.08fr;
+}
+
+.og-feature-row-reverse .og-feature-video {
+  order: 2;
+}
+
+.og-feature-row-reverse .og-feature-content {
+  order: 1;
+}
+
+.og-feature-video {
+  min-width: 0;
+}
+
+.og-video-panel {
+  padding: 20px;
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.og-video-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 20px;
+}
+
+.og-video-icon {
+  display: grid;
+  flex: 0 0 46px;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: var(--white);
+  background: var(--navy-color);
+  border-radius: 13px;
+}
+
+.og-video-heading h3 {
+  margin: 0;
+  color: var(--heading-color);
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+.og-video-heading p {
+  margin: 5px 0 0;
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.og-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.og-video-card {
+  min-width: 0;
+  padding: 6px;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  transition: 0.25s ease;
+}
+
+.og-video-card:hover {
+  border-color: var(--primary-color);
+  box-shadow: var(--shadow);
+}
+
+.og-video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--dark-navy);
+  border-radius: 7px;
+}
+
+.og-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.og-feature-content {
+  min-width: 0;
+  padding: 28px;
+  background: var(--orange-background);
+  border: 1px solid rgba(244, 115, 42, 0.18);
+  border-radius: 15px;
+}
+
+.og-feature-icon {
+  display: grid;
+  place-items: center;
+  width: 55px;
+  height: 55px;
+  margin-bottom: 19px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 14px;
+}
+
+.og-feature-content h2 {
+  margin-bottom: 17px;
+  font-size: 25px;
+}
+
+.og-feature-highlight {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 20px;
+  padding: 16px;
+  color: var(--heading-color);
+  background: var(--white);
+  border-left: 3px solid var(--primary-color);
+  border-radius: 9px;
+}
+
+.og-feature-highlight svg {
+  flex-shrink: 0;
+  color: var(--primary-dark);
+}
+
+.og-feature-highlight strong {
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.og-service-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 20px;
+}
+
+.og-service-tags span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  color: var(--heading-color);
+  font-size: 11px;
+  font-weight: 650;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 25px;
+}
+
+.og-service-tags svg {
+  color: var(--primary-dark);
+}
+
+/* INVITATION */
+
+.og-invitation-section {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 21px;
+  align-items: start;
+  padding: 28px 30px;
+  margin: 35px 0 45px;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(244, 115, 42, 0.12), transparent 35%),
+    var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 15px;
+}
+
+.og-invitation-icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 15px;
+}
+
+.og-invitation-content h2 {
+  margin-bottom: 12px;
+  font-size: 24px;
+}
+
+.og-invitation-content > p {
+  margin-bottom: 12px;
+}
+
+.og-invitation-content .og-invitation-closing {
+  margin-bottom: 0;
+  color: var(--heading-color);
+}
+
+.og-invitation-closing strong {
+  color: var(--primary-dark);
+}
+
+/* PRAYER CONTACTS */
+
+.og-prayer-contact-section {
+  padding: 35px 0 48px;
+}
+
+.og-prayer-contact-heading {
+  margin-bottom: 27px;
+  text-align: center;
+}
+
+.og-prayer-contact-heading h2 {
+  margin: 0;
+  color: var(--heading-color);
+  font-size: clamp(23px, 3vw, 30px);
+  line-height: 1.35;
+}
+
+.og-prayer-contact-heading p {
+  max-width: 650px;
+  margin: 10px auto 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.og-contact-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.og-contact-card {
+  min-width: 0;
+  padding: 24px;
+  background: var(--orange-background);
+  border: 1px solid rgba(244, 115, 42, 0.18);
+  border-radius: 14px;
+}
+
+.og-contact-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.og-contact-icon {
+  display: grid;
+  flex: 0 0 42px;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 12px;
+}
+
+.og-contact-heading h3 {
+  margin: 0;
+  color: var(--heading-color);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.og-contact-label {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--text-secondary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+}
+
+.og-number-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.og-number-card {
+  min-width: 0;
+  padding: 13px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  transition: 0.25s ease;
+}
+
+.og-number-card:hover {
+  border-color: var(--primary-color);
+  box-shadow: var(--shadow);
+  transform: translateY(-2px);
+}
+
+.og-number-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--text-secondary);
+  font-size: 9px;
+  font-weight: 750;
+  letter-spacing: 0.7px;
+}
+
+.og-number-card h4 {
+  margin: 0;
+  color: var(--heading-color);
+  font-size: 13px;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.og-number-actions {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 7px;
+  margin-top: 12px;
+}
+
+.og-number-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 0;
+  padding: 9px 6px;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 7px;
+  transition: 0.25s ease;
+}
+
+.og-call-button {
+  color: var(--navy-color);
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+}
+
+.og-call-button:hover {
+  color: var(--white);
+  background: var(--navy-color);
+  border-color: var(--navy-color);
+}
+
+.og-whatsapp-button {
+  color: var(--white);
+  background: #218838;
+  border: 1px solid #218838;
+}
+
+.og-whatsapp-button:hover {
+  background: #176b2b;
+  border-color: #176b2b;
+}
+
+.og-contact-note {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 17px;
+  padding-top: 14px;
+  color: var(--text-secondary);
+  border-top: 1px solid rgba(244, 115, 42, 0.16);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.og-contact-note svg {
+  flex-shrink: 0;
+  color: var(--primary-dark);
+}
+
+/* BIBLE VERSES */
+
+.og-bible-section {
+  padding: 45px 30px;
+  margin: 40px 0 50px;
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+}
+
+.og-bible-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 27px 0;
+}
+
+.og-bible-tabs button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-width: 190px;
+  padding: 13px 22px;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.og-bible-tabs button span {
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.og-bible-tabs button.active {
+  color: var(--white);
+  background: var(--navy-color);
+  border-color: var(--navy-color);
+  box-shadow: 0 5px 14px rgba(3, 1, 100, 0.13);
+}
+
+.og-bible-tabs button.active span {
+  color: #ffd0b5;
+}
+
+.og-verses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.og-verse-card {
+  display: grid;
+  grid-template-columns: 35px 1fr;
+  gap: 12px;
+  align-items: start;
+  padding: 17px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  transition: 0.2s ease;
+}
+
+.og-verse-card:hover {
+  border-color: rgba(244, 115, 42, 0.55);
+  box-shadow: var(--shadow);
+}
+
+.og-verse-number {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  color: var(--primary-dark);
+  font-size: 12px;
+  font-weight: 800;
+  background: var(--primary-light);
+  border-radius: 9px;
+}
+
+.og-verse-card h3 {
+  margin: 2px 0 7px;
+  color: var(--heading-color);
+  font-size: 14px;
+}
+
+.og-verse-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  line-height: 1.75;
+}
+
+/* FINAL CONTACT */
+
+.og-final-contact {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 24px 27px;
+  margin: 25px 0 60px;
+  color: var(--white);
+  background: linear-gradient(110deg, var(--dark-navy), var(--navy-color));
+  border-radius: 14px;
+}
+
+.og-final-contact-icon {
+  display: grid;
+  flex: 0 0 50px;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 13px;
+}
+
+.og-final-contact-text {
+  flex: 1;
+}
+
+.og-final-contact h2 {
+  margin: 0 0 5px;
+  color: var(--white);
+  font-size: 17px;
+}
+
+.og-final-contact p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.og-final-contact > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  background: var(--primary-color);
+  border-radius: 8px;
+  transition: 0.25s ease;
+}
+
+.og-final-contact > a:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1050px) {
+  .og-spiritual-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .og-number-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 850px) {
+  .og-intro-section {
+    grid-template-columns: 0.65fr 1.35fr;
+    gap: 25px;
+  }
+
+  .og-intro-side {
+    padding: 25px;
+  }
+
+  .og-feature-row,
+  .og-feature-row-reverse {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .og-feature-row-reverse .og-feature-video,
+  .og-feature-row-reverse .og-feature-content {
+    order: initial;
+  }
+
+  .og-compassion-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .og-container {
+    width: min(100% - 30px, 1180px);
+  }
+
+  .og-hero {
+    padding: 58px 15px 52px;
+  }
+
+  .og-hero h1 {
+    font-size: 32px;
+  }
+
+  .og-hero-content > p {
+    font-size: 14px;
+  }
+
+  .og-hero-label {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .og-intro-section {
+    grid-template-columns: 1fr;
+    gap: 22px;
+    padding: 40px 0 30px;
+  }
+
+  .og-intro-side {
+    min-height: 225px;
+    padding: 25px;
+  }
+
+  .og-intro-symbol {
+    width: 52px;
+    height: 52px;
+    margin-bottom: 16px;
+  }
+
+  .og-intro-side h3 {
+    max-width: 100%;
+    font-size: 21px;
+  }
+
+  .og-intro-decoration {
+    margin-top: 17px;
+  }
+
+  .og-intro-content h2 {
+    font-size: 22px;
+  }
+
+  .og-spiritual-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .og-spiritual-card {
+    min-height: 215px;
+    padding: 15px;
+  }
+
+  .og-compassion-section {
+    padding: 22px;
+  }
+
+  .og-compassion-intro h2 {
+    font-size: 22px;
+  }
+
+  .og-long-term-section {
+    padding: 23px;
+  }
+
+  .og-long-term-heading h2 {
+    font-size: 22px;
+  }
+
+  .og-feature-content {
+    padding: 22px;
+  }
+
+  .og-feature-content h2 {
+    font-size: 22px;
+  }
+
+  .og-video-panel {
+    padding: 16px;
+  }
+
+  .og-contact-groups {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .og-contact-card {
+    padding: 19px;
+  }
+
+  .og-number-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .og-invitation-section {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 23px;
+  }
+
+  .og-invitation-content h2 {
+    font-size: 22px;
+  }
+
+  .og-bible-section {
+    padding: 32px 16px;
+    margin: 35px 0;
+  }
+
+  .og-bible-tabs button {
+    min-width: 0;
+    flex: 1;
+    padding: 12px 8px;
+    font-size: 12px;
+  }
+
+  .og-verses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .og-final-contact {
+    flex-wrap: wrap;
+    padding: 20px;
+    margin: 30px 0 45px;
+  }
+
+  .og-final-contact > a {
+    margin-left: 67px;
+  }
+}
+
+@media (max-width: 430px) {
+  .og-spiritual-grid,
+  .og-compassion-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .og-spiritual-card {
+    min-height: auto;
+  }
+
+  .og-number-list {
+    grid-template-columns: 1fr;
+  }
+
+  .og-video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .og-video-panel {
+    padding: 13px;
+  }
+
+  .og-hero-bottom {
+    gap: 8px;
+  }
+
+  .og-hero-bottom span {
+    font-size: 10px;
+  }
+
+  .og-final-contact > a {
+    margin-left: 0;
+  }
+}

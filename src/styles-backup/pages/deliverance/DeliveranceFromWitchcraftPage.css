@@ -1,0 +1,796 @@
+
+.witch-page {
+  color: var(--text-color);
+  background: var(--background-color);
+  overflow: hidden;
+}
+
+.witch-container {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.witch-section {
+  padding: 58px 0;
+}
+
+.witch-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 76px 0 82px;
+  color: var(--white);
+  text-align: center;
+  background: linear-gradient(125deg, #030164 0%, #10105c 58%, #242078 100%);
+}
+
+.witch-hero::before,
+.witch-hero::after {
+  position: absolute;
+  z-index: -1;
+  content: "";
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+}
+
+.witch-hero::before {
+  width: 360px;
+  height: 360px;
+  top: -190px;
+  left: -100px;
+}
+
+.witch-hero::after {
+  width: 430px;
+  height: 430px;
+  right: -150px;
+  bottom: -280px;
+}
+
+.witch-hero-decoration {
+  position: absolute;
+  z-index: -1;
+  width: 150px;
+  height: 150px;
+  border: 1px solid rgba(244, 115, 42, 0.35);
+  transform: rotate(45deg);
+}
+
+.witch-decoration-one {
+  top: 25px;
+  right: 12%;
+}
+
+.witch-decoration-two {
+  bottom: 10px;
+  left: 12%;
+  width: 90px;
+  height: 90px;
+}
+
+.witch-hero-content {
+  position: relative;
+  max-width: 1000px;
+}
+
+.witch-eyebrow {
+  display: inline-block;
+  margin-bottom: 17px;
+  color: #ffc19c;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.witch-hero h1 {
+  max-width: 900px;
+  margin: 0 auto 20px;
+  color: var(--white);
+  font-size: clamp(30px, 4.3vw, 48px);
+  line-height: 1.2;
+  font-weight: 800;
+}
+
+.witch-hero h2 {
+  max-width: 850px;
+  margin: 0 auto;
+  color: #fff0e7;
+  font-size: clamp(17px, 2vw, 23px);
+  line-height: 1.55;
+  font-weight: 700;
+}
+
+.witch-hero-icon {
+  display: grid;
+  width: 76px;
+  height: 76px;
+  margin: 30px auto 0;
+  place-items: center;
+  color: var(--white);
+  background: rgba(244, 115, 42, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14);
+}
+
+.witch-intro {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.witch-section-heading {
+  margin: 0 auto 30px;
+  text-align: center;
+}
+
+.witch-section-heading > span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 9px;
+  color: var(--primary-dark);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.witch-section-heading h2 {
+  margin: 0;
+  color: var(--dark-navy);
+  font-size: clamp(24px, 3vw, 34px);
+  line-height: 1.3;
+  font-weight: 800;
+}
+
+.witch-heading-line {
+  width: 76px;
+  height: 4px;
+  margin: 15px auto 0;
+  background: var(--primary-color);
+  border-radius: 10px;
+}
+
+.witch-intro > p,
+.witch-video-text p {
+  margin: 0 0 19px;
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.witch-intro > p:last-child,
+.witch-video-text p:last-child {
+  margin-bottom: 0;
+}
+
+.witch-intro strong,
+.witch-video-text strong {
+  color: var(--dark-navy);
+}
+
+.witch-support-section {
+  background:
+    radial-gradient(circle at 8% 15%, rgba(244, 115, 42, 0.07), transparent 24%),
+    var(--light-background);
+}
+
+.witch-subheading {
+  margin: 0 0 22px;
+  color: var(--dark-navy);
+  font-size: 19px;
+}
+
+.witch-support-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.witch-support-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  min-height: 112px;
+  padding: 22px 23px;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 13px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.witch-support-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.witch-card-icon {
+  display: grid;
+  flex: 0 0 43px;
+  width: 43px;
+  height: 43px;
+  place-items: center;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 12px;
+}
+
+.witch-support-card p {
+  position: relative;
+  z-index: 1;
+  margin: 2px 20px 0 0;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.witch-card-index {
+  position: absolute;
+  right: 13px;
+  bottom: 4px;
+  color: rgba(3, 1, 100, 0.07);
+  font-size: 35px;
+  font-weight: 900;
+}
+
+.witch-steps-section {
+  background: var(--white);
+}
+
+.witch-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.witch-step-card {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 23px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--primary-color);
+  border-radius: 13px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.witch-step-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.witch-step-number {
+  display: grid;
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  color: var(--white);
+  background: var(--navy-color);
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.witch-step-content {
+  flex: 1;
+  padding-right: 12px;
+}
+
+.witch-step-content h3 {
+  margin: 1px 0 8px;
+  color: var(--dark-navy);
+  font-size: 18px;
+}
+
+.witch-step-content p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.witch-step-check {
+  flex: 0 0 auto;
+  color: var(--primary-color);
+}
+
+.witch-encouragement-section {
+  padding-top: 12px;
+  background: var(--white);
+}
+
+.witch-encouragement {
+  position: relative;
+  padding: 30px 34px;
+  background: var(--orange-background);
+  border: 1px solid rgba(244, 115, 42, 0.22);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.witch-encouragement-icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 17px;
+  place-items: center;
+  color: var(--primary-dark);
+  background: var(--white);
+  border-radius: 15px;
+}
+
+.witch-encouragement p {
+  margin: 0 0 18px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.witch-encouragement strong {
+  display: block;
+  color: var(--dark-navy);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.witch-contact-section {
+  padding: 48px 0;
+  background: linear-gradient(120deg, #030164, #15115d);
+}
+
+.witch-contact-panel {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 32px;
+  color: var(--white);
+  text-align: center;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 18px;
+}
+
+.witch-contact-icon {
+  display: grid;
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 16px;
+  place-items: center;
+  color: var(--white);
+  background: rgba(244, 115, 42, 0.22);
+  border-radius: 18px;
+}
+
+.witch-contact-heading h2,
+.witch-contact-secondary h2 {
+  margin: 0 0 7px;
+  color: var(--white);
+  font-size: 22px;
+}
+
+.witch-contact-heading > span,
+.witch-contact-secondary > span {
+  color: #ffd2b8;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.witch-contact-numbers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 23px 0;
+}
+
+.witch-contact-number {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 15px;
+  color: var(--dark-navy);
+  background: var(--white);
+  border-radius: 10px;
+}
+
+.witch-contact-number > span {
+  font-size: 15px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.witch-contact-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.witch-contact-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px 10px;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.witch-contact-actions a:hover {
+  background: var(--primary-dark);
+}
+
+.witch-contact-actions a:last-child {
+  background: #218838;
+}
+
+.witch-contact-actions a:last-child:hover {
+  background: #176c2b;
+}
+
+.witch-contact-secondary {
+  padding-top: 21px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.witch-video-section {
+  background: var(--light-background);
+}
+
+.witch-video-layout {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 38px;
+  padding: 34px 0;
+}
+
+.witch-video-layout + .witch-video-layout {
+  margin-top: 28px;
+  padding-top: 48px;
+  border-top: 1px solid var(--border-color);
+}
+
+.witch-video-side {
+  min-width: 0;
+}
+
+.witch-left-heading {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.witch-left-heading > span {
+  justify-content: flex-start;
+}
+
+.witch-left-heading .witch-heading-line {
+  margin-left: 0;
+}
+
+.witch-video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.witch-video-card {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: var(--dark-navy);
+  border: 3px solid var(--white);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.witch-video-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.witch-video-card:hover img {
+  transform: scale(1.06);
+}
+
+.witch-video-play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--white);
+  background: rgba(3, 1, 100, 0.13);
+  transition: background 0.25s ease;
+}
+
+.witch-video-card:hover .witch-video-play {
+  background: rgba(3, 1, 100, 0.35);
+}
+
+.witch-video-play svg {
+  filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.35));
+}
+
+.witch-video-text {
+  padding: 25px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+.witch-video-text p {
+  font-size: 15px;
+  text-align: left;
+}
+
+.witch-bible-section {
+  background: var(--white);
+}
+
+.witch-testament-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 0 0 27px;
+}
+
+.witch-testament-tabs button {
+  padding: 13px 22px;
+  color: var(--navy-color);
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 9px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.witch-testament-tabs button:hover,
+.witch-testament-tabs button.active {
+  color: var(--white);
+  background: var(--navy-color);
+  border-color: var(--navy-color);
+}
+
+.witch-verses-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.witch-verse-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 19px;
+  background: var(--light-background);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.witch-verse-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--primary-color);
+}
+
+.witch-verse-number {
+  display: grid;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  color: var(--white);
+  background: var(--primary-color);
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.witch-verse-card h4 {
+  margin: 2px 0 8px;
+  color: var(--dark-navy);
+  font-size: 16px;
+}
+
+.witch-verse-card p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.witch-prayer-section {
+  padding-top: 25px;
+  background:
+    radial-gradient(circle at 90% 10%, rgba(244, 115, 42, 0.08), transparent 25%),
+    var(--light-background);
+}
+
+.witch-prayer-card {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 35px 40px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 17px;
+  box-shadow: var(--shadow);
+}
+
+.witch-prayer-icon {
+  display: grid;
+  width: 62px;
+  height: 62px;
+  margin: 0 auto 18px;
+  place-items: center;
+  color: var(--primary-dark);
+  background: var(--primary-light);
+  border-radius: 17px;
+}
+
+.witch-prayer-content p {
+  margin: 0 0 15px;
+  color: var(--text-secondary);
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.witch-prayer-content p:last-child {
+  margin-bottom: 0;
+  color: var(--dark-navy);
+  font-weight: 700;
+}
+
+.witch-final-contact {
+  padding: 42px 0;
+  color: var(--white);
+  background: var(--navy-color);
+}
+
+.witch-final-contact-content {
+  text-align: center;
+}
+
+.witch-final-contact h2 {
+  margin: 0 0 7px;
+  color: var(--white);
+  font-size: 22px;
+}
+
+.witch-final-contact-content > span {
+  color: #ffd2b8;
+  font-weight: 700;
+}
+
+.witch-final-contact-content > p {
+  margin: 12px 0 0;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+@media (max-width: 900px) {
+  .witch-video-layout {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+
+  .witch-video-layout-reverse .witch-video-text {
+    order: 2;
+  }
+
+  .witch-video-layout-reverse .witch-video-side {
+    order: 1;
+  }
+
+  .witch-contact-number {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 650px) {
+  .witch-container {
+    width: min(100% - 28px, 1180px);
+  }
+
+  .witch-section {
+    padding: 42px 0;
+  }
+
+  .witch-hero {
+    padding: 58px 0 62px;
+  }
+
+  .witch-hero h1 {
+    font-size: 29px;
+  }
+
+  .witch-hero h2 {
+    font-size: 16px;
+  }
+
+  .witch-support-grid,
+  .witch-steps-grid,
+  .witch-verses-list,
+  .witch-contact-numbers {
+    grid-template-columns: 1fr;
+  }
+
+  .witch-support-card {
+    min-height: auto;
+    padding: 18px;
+  }
+
+  .witch-step-card {
+    padding: 18px;
+  }
+
+  .witch-encouragement {
+    padding: 23px;
+  }
+
+  .witch-contact-panel {
+    padding: 24px 16px;
+  }
+
+  .witch-contact-number {
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .witch-contact-actions {
+    flex-wrap: wrap;
+  }
+
+  .witch-testament-tabs {
+    flex-direction: column;
+  }
+
+  .witch-testament-tabs button {
+    width: 100%;
+  }
+
+  .witch-video-grid {
+    gap: 9px;
+  }
+
+  .witch-video-text {
+    padding: 20px;
+  }
+
+  .witch-prayer-card {
+    padding: 26px 20px;
+  }
+
+  .witch-prayer-content p {
+    text-align: left;
+  }
+}
+
+@media (max-width: 390px) {
+  .witch-contact-number {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .witch-contact-actions a {
+    padding: 8px;
+  }
+}

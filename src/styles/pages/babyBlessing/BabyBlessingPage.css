@@ -1,7 +1,7 @@
-
+﻿
 /* =========================================
    BABY BLESSING MAIN PAGE
-   Premium Orange • Navy • White Design
+   Premium Orange â€¢ Navy â€¢ White Design
 ========================================= */
 
 .bb-page {
@@ -78,7 +78,7 @@
   color: var(--navy-color, #030164);
   border: 1px solid rgba(244, 115, 42, 0.22);
   border-radius: 30px;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.65px;
   box-shadow: 0 5px 18px rgba(3, 1, 100, 0.04);
@@ -120,7 +120,7 @@
 .bb-overline {
   margin: 0 0 11px;
   color: var(--primary-dark, #d95b19);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -211,14 +211,14 @@
 .bb-desire p {
   margin: 0 0 15px;
   color: #555b75;
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
   text-align: justify;
 }
 
 .bb-opening-copy p:first-child {
   color: var(--dark-navy, #010736);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 500;
 }
 
@@ -342,7 +342,7 @@
   background: #fff0e7;
   border: 1px solid rgba(244, 115, 42, 0.16);
   border-radius: 30px;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.1px;
 }
@@ -393,7 +393,7 @@
   background: #fff0e7;
   border: 1px solid rgba(244, 115, 42, 0.14);
   border-radius: 30px;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -474,7 +474,7 @@
   color: var(--primary-dark, #d95b19);
   background: linear-gradient(145deg, #fff0e7, #ffe2d0);
   border: 1px solid rgba(244, 115, 42, 0.15);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
 }
 
@@ -483,7 +483,7 @@
   z-index: 1;
   margin: 4px 0 0;
   color: #424967;
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.7;
 }
 
@@ -534,7 +534,7 @@
 .bb-desire h2 {
   margin: 0 0 9px;
   color: var(--navy-color, #030164);
-  font-size: 19px;
+  font-size: 21.38px;
   font-weight: 800;
 }
 
@@ -575,7 +575,7 @@
   background: linear-gradient(135deg, #fff5ef, #ffffff);
   border: 1px solid #f2e1d5;
   box-shadow: 0 5px 15px rgba(3, 1, 100, 0.035);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.6;
   font-weight: 800;
 }
@@ -594,7 +594,7 @@
   display: block;
   margin-top: 5px;
   color: #737891;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 600;
 }
 
@@ -629,7 +629,7 @@
   align-items: center;
   gap: 9px;
   color: var(--navy-color, #030164);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
 }
 
@@ -652,7 +652,7 @@
   color: #ffffff;
   background: var(--navy-color, #030164);
   text-decoration: none;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 750;
   transition: transform 0.2s ease, background 0.2s ease;
 }
@@ -692,7 +692,7 @@
   background: #ffffff;
   cursor: pointer;
   font: inherit;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 750;
   transition: 0.25s ease;
 }
@@ -744,10 +744,10 @@
   position: absolute;
   right: 8px;
   bottom: -28px;
-  content: "”";
+  content: "â€";
   color: rgba(244, 115, 42, 0.09);
   font-family: Georgia, serif;
-  font-size: 100px;
+  font-size: 112.5px;
   line-height: 1;
   pointer-events: none;
 }
@@ -771,7 +771,7 @@
     var(--primary-color, #f4732a),
     var(--primary-dark, #d95b19)
   );
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   box-shadow: 0 4px 10px rgba(244, 115, 42, 0.18);
 }
@@ -781,7 +781,7 @@
   z-index: 1;
   margin: 2px 0 8px;
   color: var(--navy-color, #030164);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
 }
 
@@ -790,7 +790,7 @@
   z-index: 1;
   margin: 0;
   color: #555b75;
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.85;
 }
 
@@ -901,12 +901,12 @@
 
 @media (max-width: 480px) {
   .bb-kicker {
-    font-size: 10px;
+    font-size: 11.25px;
     letter-spacing: 0.8px;
   }
 
   .bb-hero h1 {
-    font-size: 27px;
+    font-size: 30.38px;
   }
 
   .bb-video-grid {
@@ -993,7 +993,7 @@
   display: block;
   margin-bottom: 16px;
   color: #ffd1b5;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -1004,7 +1004,7 @@
   gap: 8px;
   margin-bottom: 14px;
   color: #ffb17f;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   letter-spacing: 1.5px;
   text-transform: uppercase;
@@ -1035,7 +1035,7 @@
   max-width: 680px;
   margin: 0 0 25px;
   color: rgba(255, 255, 255, 0.85);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.8;
 }
 
@@ -1050,7 +1050,7 @@
   border-radius: 5px;
   background: #f4732a;
   color: #ffffff;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   text-decoration: none;
   transition: background 0.25s ease, border-color 0.25s ease,
@@ -1165,7 +1165,7 @@
   }
 
   .bb-hero-content p {
-    font-size: 14px;
+    font-size: 15.75px;
     line-height: 1.7;
   }
 
@@ -1183,26 +1183,26 @@
   }
 
   .bb-kicker {
-    font-size: 10px;
+    font-size: 11.25px;
     letter-spacing: 1.3px;
   }
 
   .bb-hero-label {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .bb-hero-content h1 {
-    font-size: 29px;
+    font-size: 32.62px;
   }
 
   .bb-hero-content p {
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .bb-hero-button {
     min-height: 42px;
     padding: 10px 16px;
-    font-size: 13px;
+    font-size: 14.62px;
   }
 
   .bb-hero-arrow {
@@ -1219,3 +1219,4 @@
     width: 19px;
   }
 }
+

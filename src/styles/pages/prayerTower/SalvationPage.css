@@ -1,4 +1,4 @@
-.sal-page {
+﻿.sal-page {
   color: var(--text-color);
   background: var(--background-color);
   overflow: hidden;
@@ -67,7 +67,7 @@
 .sal-eyebrow {
   display: inline-block;
   color: var(--primary-color);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -104,7 +104,7 @@
   max-width: 760px;
   margin: 0 auto;
   color: rgba(255, 255, 255, 0.85);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 700;
   line-height: 1.8;
   letter-spacing: 0.5px;
@@ -113,7 +113,7 @@
 .sal-hero-subtitle {
   margin: 23px 0 0;
   color: #fff;
-  font-size: 19px;
+  font-size: 21.38px;
   font-weight: 600;
 }
 
@@ -169,14 +169,14 @@
 .sal-intro-copy h2 {
   margin: 8px 0 17px;
   color: var(--heading-color);
-  font-size: 27px;
+  font-size: 30.38px;
 }
 
 .sal-intro-copy p,
 .sal-invitation-copy p {
   margin: 0 0 15px;
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -218,7 +218,7 @@
   top: 12px;
   right: 17px;
   color: rgba(244, 115, 42, 0.15);
-  font-size: 35px;
+  font-size: 39.38px;
   font-weight: 800;
 }
 
@@ -231,13 +231,13 @@
 .sal-area-card h3 {
   margin: 0 0 11px;
   color: var(--heading-color);
-  font-size: 19px;
+  font-size: 21.38px;
 }
 
 .sal-area-card p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.8;
 }
 
@@ -267,7 +267,7 @@
 .sal-invitation-heading h2 {
   margin: 5px 0 0;
   color: var(--heading-color);
-  font-size: 25px;
+  font-size: 28.12px;
 }
 
 .sal-invitation-copy p:last-child {
@@ -352,7 +352,7 @@
 .sal-video-label {
   display: block;
   padding: 10px;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 700;
   text-align: center;
 }
@@ -364,14 +364,14 @@
 .sal-video-content h2 {
   margin: 9px 0 13px;
   color: var(--heading-color);
-  font-size: 27px;
+  font-size: 30.38px;
   line-height: 1.35;
 }
 
 .sal-video-content p {
   margin: 0 0 18px;
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.85;
 }
 
@@ -384,7 +384,7 @@
   color: var(--dark-navy);
   border-radius: 9px;
   background: var(--primary-light);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
 }
 
@@ -399,7 +399,7 @@
   gap: 8px;
   margin-top: 19px;
   color: var(--primary-dark);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
   text-decoration: none;
 }
@@ -439,13 +439,13 @@
 .sal-contact-panel h3 {
   margin: 0 0 7px;
   color: var(--heading-color);
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .sal-contact-panel p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 600;
 }
 
@@ -472,7 +472,7 @@
   align-items: center;
   gap: 9px;
   color: var(--heading-color);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
 }
 
@@ -493,7 +493,7 @@
   color: #fff;
   border-radius: 7px;
   background: var(--navy-color);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   text-decoration: none;
   transition: background 0.2s ease;
@@ -529,7 +529,7 @@
   border-radius: 8px;
   background: #fff;
   font: inherit;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -568,20 +568,20 @@
   color: #fff;
   border-radius: 9px;
   background: var(--primary-color);
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 800;
 }
 
 .sal-verse-card h3 {
   margin: 2px 0 8px;
   color: var(--heading-color);
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .sal-verse-card p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.8;
   white-space: pre-line;
 }
@@ -605,7 +605,7 @@
 .sal-final-note h2 {
   margin: 0 0 10px;
   color: var(--heading-color);
-  font-size: 24px;
+  font-size: 27px;
 }
 
 .sal-final-note p {
@@ -617,7 +617,7 @@
 
 .sal-final-note span {
   color: var(--primary-dark);
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   letter-spacing: 0.5px;
 }
@@ -660,7 +660,7 @@
   }
 
   .sal-intro-copy h2 {
-    font-size: 23px;
+    font-size: 25.88px;
   }
 
   .sal-areas-grid {
@@ -680,7 +680,7 @@
   }
 
   .sal-invitation-heading h2 {
-    font-size: 21px;
+    font-size: 23.62px;
   }
 
   .sal-video-row,
@@ -702,7 +702,7 @@
   }
 
   .sal-video-content h2 {
-    font-size: 23px;
+    font-size: 25.88px;
   }
 
   .sal-contact-panels,
@@ -731,7 +731,7 @@
 
 @media (max-width: 420px) {
   .sal-hero-motto {
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .sal-video-grid {
@@ -740,7 +740,7 @@
 
   .sal-video-label {
     padding: 8px 5px;
-    font-size: 11px;
+    font-size: 12.38px;
   }
 
   .sal-contact-item {

@@ -1,4 +1,4 @@
-
+﻿
 .fos-page {
   color: var(--text-color);
   background: var(--background-color);
@@ -79,7 +79,7 @@
   align-items: center;
   gap: 8px;
   color: var(--primary-color);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.3px;
 }
@@ -100,7 +100,7 @@
   max-width: 680px;
   margin: 0 auto;
   color: rgba(255, 255, 255, 0.85);
-  font-size: 17px;
+  font-size: 19.12px;
   line-height: 1.7;
 }
 
@@ -145,7 +145,7 @@
 .fos-welcome p,
 .fos-content-column p {
   color: var(--text-secondary);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.85;
   margin: 0 0 14px;
 }
@@ -199,7 +199,7 @@
   top: 18px;
   right: 19px;
   color: rgba(244, 115, 42, 0.28);
-  font-size: 25px;
+  font-size: 28.12px;
   font-weight: 800;
 }
 
@@ -212,14 +212,14 @@
 .fos-step-card h3 {
   margin: 0 0 10px;
   color: var(--dark-navy);
-  font-size: 17px;
+  font-size: 19.12px;
   line-height: 1.4;
 }
 
 .fos-step-card p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.75;
 }
 
@@ -302,7 +302,7 @@
   background: var(--orange-background);
   border-left: 3px solid var(--primary-color);
   border-radius: 8px;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 600;
   line-height: 1.6;
 }
@@ -329,7 +329,7 @@
   color: #fff;
   background: var(--primary-color);
   border-radius: 7px;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   text-decoration: none;
   transition: background 0.2s ease;
@@ -377,7 +377,7 @@
 }
 
 .fos-contact-topic h3 {
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.5;
   margin: 0;
 }
@@ -408,13 +408,13 @@
 .fos-contact-card strong {
   display: block;
   color: var(--dark-navy);
-  font-size: 14px;
+  font-size: 15.75px;
   margin-bottom: 7px;
 }
 
 .fos-contact-card > span {
   color: var(--text-secondary);
-  font-size: 12px;
+  font-size: 13.5px;
 }
 
 .fos-contact-actions {
@@ -433,7 +433,7 @@
   color: var(--dark-navy);
   background: var(--primary-light);
   border-radius: 6px;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 700;
   text-decoration: none;
 }
@@ -468,7 +468,7 @@
   border: 1px solid var(--border-color);
   border-radius: 8px;
   font: inherit;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -483,7 +483,7 @@
   color: var(--text-secondary);
   background: var(--light-background);
   border-radius: 5px;
-  font-size: 11px;
+  font-size: 12.38px;
 }
 
 .fos-testament-tabs button.active {
@@ -528,20 +528,20 @@
   color: #fff;
   background: var(--primary-color);
   border-radius: 9px;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
 .fos-verse-card h3 {
   margin: 2px 0 8px;
   color: var(--dark-navy);
-  font-size: 15px;
+  font-size: 16.88px;
 }
 
 .fos-verse-card p {
   margin: 0;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.75;
   white-space: pre-line;
 }
@@ -597,7 +597,7 @@
 
 .fos-prayer-text p {
   color: rgba(255, 255, 255, 0.88);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.85;
   margin: 0 0 15px;
 }
@@ -629,7 +629,7 @@
   }
 
   .fos-hero p {
-    font-size: 15px;
+    font-size: 16.88px;
   }
 
   .fos-welcome {
@@ -677,7 +677,7 @@
   }
 
   .fos-contact-card strong {
-    font-size: 12px;
+    font-size: 13.5px;
   }
 
   .fos-contact-actions {
@@ -701,7 +701,7 @@
   }
 
   .fos-prayer-text p {
-    font-size: 14px;
+    font-size: 15.75px;
   }
 }
 
@@ -710,3 +710,4 @@
     grid-template-columns: 1fr;
   }
 }
+

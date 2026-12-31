@@ -1,7 +1,7 @@
-
+﻿
 /* =========================================
    CHILDREN BLESSING PAGE
-   Orange • Navy • White
+   Orange â€¢ Navy â€¢ White
 ========================================= */
 
 .cb-page {
@@ -73,7 +73,7 @@
   background: rgba(255, 255, 255, 0.85);
   border: 1px solid rgba(244, 115, 42, 0.25);
   border-radius: 30px;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.4px;
   box-shadow: 0 5px 18px rgba(3, 1, 100, 0.04);
@@ -146,14 +146,14 @@
 .cb-intro-section p {
   margin: 0 0 18px;
   color: var(--text-secondary, #555b75);
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.9;
   text-align: justify;
 }
 
 .cb-intro-section p:first-child {
   color: var(--dark-navy, #010736);
-  font-size: 17px;
+  font-size: 19.12px;
   font-weight: 500;
 }
 
@@ -174,7 +174,7 @@
   color: var(--primary-dark, #d95b19);
   background: var(--primary-light, #fff0e7);
   border-radius: 30px;
-  font-size: 11px;
+  font-size: 12.38px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -315,7 +315,7 @@
   display: block;
   margin-bottom: 5px;
   color: var(--primary-dark, #d95b19);
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -323,7 +323,7 @@
 .cb-prayer-content h3 {
   margin: 0 0 9px;
   color: var(--navy-color, #030164);
-  font-size: 17px;
+  font-size: 19.12px;
   line-height: 1.4;
   font-weight: 800;
 }
@@ -331,7 +331,7 @@
 .cb-prayer-content p {
   margin: 0;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.8;
 }
 
@@ -412,7 +412,7 @@
 .cb-video-copy p {
   margin: 0 0 17px;
   color: var(--text-secondary, #555b75);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -468,7 +468,7 @@
 .cb-contact-headings h3 {
   margin: 0 0 9px;
   color: var(--navy-color, #030164);
-  font-size: 18px;
+  font-size: 20.25px;
   line-height: 1.5;
   font-weight: 800;
 }
@@ -481,7 +481,7 @@
   background: #fff;
   border: 1px solid rgba(244, 115, 42, 0.22);
   border-radius: 30px;
-  font-size: 14px;
+  font-size: 15.75px;
 }
 
 .cb-contact-list {
@@ -510,7 +510,7 @@
 
 .cb-contact-item > span {
   color: var(--dark-navy, #010736);
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
   letter-spacing: 0.2px;
 }
@@ -530,7 +530,7 @@
   background: #f8f9fc;
   border: 1px solid var(--border-color, #e5e7ef);
   border-radius: 8px;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 750;
   text-decoration: none;
   transition: 0.25s ease;
@@ -569,7 +569,7 @@
   border: 1px solid var(--border-color, #e5e7ef);
   border-radius: 9px;
   font: inherit;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 750;
   cursor: pointer;
   transition: 0.25s ease;
@@ -617,10 +617,10 @@
   position: absolute;
   right: 12px;
   bottom: -20px;
-  content: "”";
+  content: "â€";
   color: rgba(244, 115, 42, 0.1);
   font-family: Georgia, serif;
-  font-size: 100px;
+  font-size: 112.5px;
   line-height: 1;
   pointer-events: none;
 }
@@ -646,7 +646,7 @@
     var(--primary-dark, #d95b19)
   );
   border-radius: 11px;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
   box-shadow: 0 4px 10px rgba(244, 115, 42, 0.2);
 }
@@ -656,7 +656,7 @@
   z-index: 1;
   margin: 0 0 8px;
   color: var(--navy-color, #030164);
-  font-size: 16px;
+  font-size: 18px;
   font-weight: 800;
 }
 
@@ -665,7 +665,7 @@
   z-index: 1;
   margin: 0;
   color: var(--text-secondary, #555b75);
-  font-size: 14px;
+  font-size: 15.75px;
   line-height: 1.8;
 }
 
@@ -695,9 +695,9 @@
   position: absolute;
   right: 22px;
   bottom: -30px;
-  content: "✝";
+  content: "âœ";
   color: rgba(3, 1, 100, 0.045);
-  font-size: 145px;
+  font-size: 163.12px;
   font-weight: 800;
   line-height: 1;
   pointer-events: none;
@@ -708,7 +708,7 @@
   z-index: 1;
   margin: 0 0 17px;
   color: var(--text-secondary, #555b75);
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -755,7 +755,7 @@
   }
 
   .cb-hero h1 {
-    font-size: 30px;
+    font-size: 33.75px;
   }
 
   .cb-intro-section {
@@ -824,11 +824,11 @@
 
 @media (max-width: 440px) {
   .cb-hero h1 {
-    font-size: 26px;
+    font-size: 29.25px;
   }
 
   .cb-hero-label {
-    font-size: 10px;
+    font-size: 11.25px;
     letter-spacing: 0.8px;
   }
 
@@ -865,3 +865,4 @@
     padding: 16px;
   }
 }
+

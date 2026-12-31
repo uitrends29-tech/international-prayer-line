@@ -1,4 +1,4 @@
-
+﻿
 /* =========================================
    FOUNDER'S NEW LIFE PAGE
 ========================================= */
@@ -44,7 +44,7 @@
   background: #ffffff;
   border: 1px solid #f4732a40;
   border-radius: 30px;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.2px;
 }
@@ -83,14 +83,14 @@
 .fnl-hero-name {
   margin: 0 0 5px;
   color: #030164;
-  font-size: 18px;
+  font-size: 20.25px;
   font-weight: 750;
 }
 
 .fnl-hero-role {
   margin: 0;
   color: #555b75;
-  font-size: 14px;
+  font-size: 15.75px;
 }
 
 .fnl-hero-decoration {
@@ -143,13 +143,13 @@
 .fnl-intro-card h2 {
   margin: 0 0 13px;
   color: #030164;
-  font-size: 21px;
+  font-size: 23.62px;
 }
 
 .fnl-intro-card p {
   margin: 0;
   color: #414760;
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -169,7 +169,7 @@
 
 .fnl-section-heading > span {
   color: #d95b19;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -183,7 +183,7 @@
 .fnl-section-heading p {
   margin: 0;
   color: #555b75;
-  font-size: 14px;
+  font-size: 15.75px;
 }
 
 /* =========================================
@@ -222,7 +222,7 @@
   color: #ffffff;
   background: #f4732a;
   border-radius: 12px;
-  font-size: 15px;
+  font-size: 16.88px;
   font-weight: 800;
 }
 
@@ -230,7 +230,7 @@
   margin: 4px 0 18px;
   padding-bottom: 13px;
   color: #030164;
-  font-size: 21px;
+  font-size: 23.62px;
   line-height: 1.4;
   border-bottom: 2px solid #fff0e7;
 }
@@ -238,7 +238,7 @@
 .fnl-story-content > p {
   margin: 0 0 15px;
   color: #414760;
-  font-size: 14.5px;
+  font-size: 16.31px;
   line-height: 1.9;
   text-align: justify;
 }
@@ -275,13 +275,13 @@
 .fnl-scripture-card h3 {
   margin: 0 0 10px;
   color: #030164;
-  font-size: 16px;
+  font-size: 18px;
 }
 
 .fnl-scripture-card p {
   margin: 0;
   color: #414760;
-  font-size: 14px;
+  font-size: 15.75px;
   font-style: italic;
   line-height: 1.85;
 }
@@ -337,7 +337,7 @@
 
 .fnl-motto-card > span {
   color: #ffb48a;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 1.5px;
 }
@@ -353,7 +353,7 @@
 .fnl-motto-card p {
   margin: 0;
   color: #e6e7ff;
-  font-size: 15px;
+  font-size: 16.88px;
 }
 
 /* =========================================
@@ -431,7 +431,7 @@
 .fnl-contact-heading h3 {
   margin: 0;
   color: #030164;
-  font-size: 15px;
+  font-size: 16.88px;
   line-height: 1.5;
 }
 
@@ -454,7 +454,7 @@
 
 .fnl-contact-number > span {
   color: #010736;
-  font-size: 14px;
+  font-size: 15.75px;
   font-weight: 700;
 }
 
@@ -472,7 +472,7 @@
   color: #ffffff;
   background: #030164;
   border-radius: 6px;
-  font-size: 12px;
+  font-size: 13.5px;
   font-weight: 650;
   text-decoration: none;
   transition: background 0.2s ease;
@@ -547,28 +547,28 @@
 .fnl-signature-content p {
   margin: 0;
   color: #555b75;
-  font-size: 14px;
+  font-size: 15.75px;
 }
 
 .fnl-signature-content h2 {
   margin: 0;
   color: #030164;
-  font-size: 25px;
+  font-size: 28.12px;
 }
 
 .fnl-signature-content span {
   color: #555b75;
-  font-size: 14px;
+  font-size: 15.75px;
 }
 
 .fnl-signature-content strong {
   color: #030164;
-  font-size: 15px;
+  font-size: 16.88px;
 }
 
 .fnl-signature-content small {
   color: #555b75;
-  font-size: 13px;
+  font-size: 14.62px;
   line-height: 1.7;
 }
 
@@ -585,7 +585,7 @@
   align-items: center;
   gap: 9px;
   color: #d95b19;
-  font-size: 13px;
+  font-size: 14.62px;
   font-weight: 800;
 }
 
@@ -638,7 +638,7 @@
   }
 
   .fnl-story-content h2 {
-    font-size: 19px;
+    font-size: 21.38px;
   }
 
   .fnl-scripture-card {
@@ -686,3 +686,4 @@
     flex-wrap: wrap;
   }
 }
+
