@@ -367,40 +367,7 @@ export default function MembershipApplicationForm() {
                 </div>
               </section>
 
-              <section className="ip-membership-form-section">
-                <div className="ip-membership-section-heading">
-                  <FileText size={19} />
-                  <h3>{t.optionsHeading} *</h3>
-                </div>
-                <p className="ip-membership-section-description">
-                  {t.optionsDescription}
-                </p>
-                <div className="ip-membership-options-heading">
-                  <span className="ip-membership-selected-count">
-                    {selectedOptions.length} {t.selected}
-                  </span>
-                </div>
-                <div className="ip-membership-options-grid">
-                  {options.map((option) => (
-                    <label
-                      className={`ip-membership-option ${
-                        selectedOptions.includes(option) ? "selected" : ""
-                      }`}
-                      key={option}
-                    >
-                      <input
-                        type="checkbox"
-                        checked={selectedOptions.includes(option)}
-                        onChange={() => handleOptionChange(option)}
-                      />
-                      <span>{language === "hi" ? hindiOptions[option] || option : option}</span>
-                      {selectedOptions.includes(option) && (
-                        <CheckCircle2 size={17} />
-                      )}
-                    </label>
-                  ))}
-                </div>
-              </section>
+              
 
               <section className="ip-membership-form-section">
                 <div className="ip-membership-section-heading">
@@ -535,6 +502,40 @@ export default function MembershipApplicationForm() {
                       rows="4"
                     />
                   </div>
+                </div>
+              </section>
+              <section className="ip-membership-form-section">
+                <div className="ip-membership-section-heading">
+                  <FileText size={19} />
+                  <h3>{t.optionsHeading} *</h3>
+                </div>
+                <p className="ip-membership-section-description">
+                  {t.optionsDescription}
+                </p>
+                <div className="ip-membership-options-heading">
+                  <span className="ip-membership-selected-count">
+                    {selectedOptions.length} {t.selected}
+                  </span>
+                </div>
+                <div className="ip-membership-options-grid">
+                  {options.map((option) => (
+                    <label
+                      className={`ip-membership-option ${
+                        selectedOptions.includes(option) ? "selected" : ""
+                      }`}
+                      key={option}
+                    >
+                      <input
+                        type="checkbox"
+                        checked={selectedOptions.includes(option)}
+                        onChange={() => handleOptionChange(option)}
+                      />
+                      <span>{language === "hi" ? hindiOptions[option] || option : option}</span>
+                      {selectedOptions.includes(option) && (
+                        <CheckCircle2 size={17} />
+                      )}
+                    </label>
+                  ))}
                 </div>
               </section>
 

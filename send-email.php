@@ -552,7 +552,11 @@ try {
     $mail = new PHPMailer(true);
 
     $mail->isSMTP();
+    $mail->SMTPDebug = 2;
 
+$mail->Debugoutput = function ($message, $level) {
+    error_log("SMTP DEBUG [$level]: $message");
+};
     $mail->Host = $config['smtp_host'];
     $mail->SMTPAuth = true;
 
@@ -614,11 +618,14 @@ try {
         'message' => 'Your form has been submitted successfully. Thank you for contacting International Prayer Line.'
     ]);
 
+
 } catch (Exception $e) {
 
-    // Keep SMTP details out of the public response.
     error_log(
-        'International Prayer Line email error: ' . $mail->ErrorInfo
+        'INTERNATIONAL PRAYER LINE SMTP ERROR: ' .
+        $e->getMessage() .
+        ' | PHPMailer: ' .
+        ($mail->ErrorInfo ?? 'No additional information')
     );
 
     jsonResponse(500, [
@@ -629,7 +636,8 @@ try {
 } catch (Throwable $e) {
 
     error_log(
-        'International Prayer Line server error: ' . $e->getMessage()
+        'INTERNATIONAL PRAYER LINE SERVER ERROR: ' .
+        $e->getMessage()
     );
 
     jsonResponse(500, [
