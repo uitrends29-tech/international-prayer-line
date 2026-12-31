@@ -1,4 +1,3 @@
-
 <?php
 declare(strict_types=1);
 
@@ -14,11 +13,12 @@ declare(strict_types=1);
 |--------------------------------------------------------------------------
 */
 
+use PHPMailer\PHPMailer\PHPMailer;
+use PHPMailer\PHPMailer\Exception;
+
 header('Content-Type: application/json; charset=UTF-8');
 header('X-Content-Type-Options: nosniff');
 
-use PHPMailer\PHPMailer\PHPMailer;
-use PHPMailer\PHPMailer\Exception;
 
 /*
 |--------------------------------------------------------------------------
@@ -559,7 +559,7 @@ try {
     $mail->Username = $config['smtp_username'];
     $mail->Password = $config['smtp_password'];
 
-    $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
+    $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
     $mail->Port = (int)$config['smtp_port'];
 
     $mail->CharSet = 'UTF-8';
