@@ -26,3 +26,6 @@
     # React / Vite routing - fixes refresh 404 errors
     RewriteRule ^ index.html [L]
 </IfModule>
+<FilesMatch "^(email-config\.php|composer\.(json|lock))$">
+    Require all denied
+</FilesMatch>

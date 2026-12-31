@@ -257,7 +257,7 @@ export default function MembershipApplicationForm() {
     setLoading(true);
 
     try {
-      const response = await fetch("/api/send-email.php", {
+      const response = await fetch("/send-email.php", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
