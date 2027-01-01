@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import {
   HeartHandshake,
@@ -15,6 +14,7 @@ import {
 
 // import SEO from "../../components/common/SEO";
 import "./PrayerRequest.css";
+import SEO from "../../components/common/SEO";
 
 const initialForm = {
   fullName: "",
@@ -115,8 +115,7 @@ const translations = {
     supportText:
       "We humbly request your generous prayers and financial support for INTERNATIONAL PRAYER LINE – GOD'S FAMILY. Your cheerful donations help us spread the Gospel of Jesus Christ, win souls, support poor and needy families, care for orphans, widows, blind, disabled and destitute people, and extend God's love and compassion to the suffering. Every contribution, however small, makes a meaningful difference. Become a blessing to someone in need. May God abundantly bless you and your family.",
 
-    supportThankYou:
-      "Thank you for your love, prayers and generous support!",
+    supportThankYou: "Thank you for your love, prayers and generous support!",
 
     bankTitle: "Bank Direct Transaction Details",
     westernTitle: "Western Union / MoneyGram Details",
@@ -338,10 +337,7 @@ export default function PrayerRequest() {
       newErrors.fatherName = t.invalidName;
     }
 
-    if (
-      formData.spouseName.trim() &&
-      formData.spouseName.trim().length < 2
-    ) {
+    if (formData.spouseName.trim() && formData.spouseName.trim().length < 2) {
       newErrors.spouseName = t.invalidName;
     }
 
@@ -435,13 +431,13 @@ export default function PrayerRequest() {
         });
 
         throw new Error(
-          "The server returned an HTML or invalid response instead of JSON. Please check the PHP endpoint."
+          "The server returned an HTML or invalid response instead of JSON. Please check the PHP endpoint.",
         );
       }
 
       if (!response.ok || !result.success) {
         throw new Error(
-          result.message || "Unable to submit your prayer request."
+          result.message || "Unable to submit your prayer request.",
         );
       }
 
@@ -466,18 +462,16 @@ export default function PrayerRequest() {
 
   return (
     <>
-      {/* <SEO
-        title="Prayer Request"
-        description="Share your prayer request with INTERNATIONAL PRAYER LINE – GOD'S FAMILY. Our ministry team is here to stand with you in prayer."
+      <SEO
+        title="Submit Prayer Request Online – 24/7 Prayer Support"
+        description="Submit your prayer request to International Prayer Line – God's Family. Call +91 87540 54789, +91 96774 86631, +91 81240 13328 or +91 87546 85724."
         path="/prayer-request"
-        image="/images/logo.jpg"
-      /> */}
+      />
 
       <main className="prayer-request-page">
         {/* PRAYER REQUEST INTRODUCTION AND FORM */}
         <section className="prayer-top-layout">
           <div className="prayer-container prayer-top-grid">
-
             {/* INTRODUCTION */}
             <aside className="prayer-top-intro">
               <span className="prayer-section-eyebrow">
@@ -490,10 +484,10 @@ export default function PrayerRequest() {
                 Kindly fill out this Prayer Request Form to receive our 24/7
                 Online Prayer Support for Divine Healing, Baby Blessing,
                 Deliverance from Witchcraft and Black Magic, Divine Comfort,
-                Spiritual Counselling and Guidance, the Message of Salvation
-                and Eternal Hope during difficult circumstances, the Anointing
-                of the Holy Spirit, Miracles, and All Kinds of Heavenly
-                Blessings from the Almighty GOD.
+                Spiritual Counselling and Guidance, the Message of Salvation and
+                Eternal Hope during difficult circumstances, the Anointing of
+                the Holy Spirit, Miracles, and All Kinds of Heavenly Blessings
+                from the Almighty GOD.
               </p>
 
               <h2>{t.introTitle}</h2>
@@ -521,7 +515,6 @@ export default function PrayerRequest() {
             {/* PRAYER FORM */}
             <section className="prayer-form-section">
               <div className="prayer-form-card">
-
                 <div className="prayer-form-header">
                   <div className="prayer-form-icon">
                     <HeartHandshake size={27} />
@@ -825,150 +818,135 @@ export default function PrayerRequest() {
           </div>
         </section>
 
-       
-{/* ========================================
+        {/* ========================================
     PARTNER WITH OUR MINISTRY
 ======================================== */}
 
-<section className="prayer-support-section">
-  <div className="prayer-container">
-
-    <div className="prayer-support-intro">
-
-      <div className="prayer-support-label">
-        <HandHeart size={19} />
-        <span>PARTNER WITH OUR MINISTRY</span>
-      </div>
-
-      <h2>
-        Support <span>GOD'S FAMILY MINISTRY</span>
-      </h2>
-
-      <div className="prayer-support-description">
-        <p>
-          We humbly request your generous prayers and financial support for
-          INTERNATIONAL PRAYER LINE – GOD'S FAMILY. Your cheerful donations
-          help us spread the Gospel of Jesus Christ, win souls, support poor
-          and needy families, care for orphans, widows, blind, disabled and
-          destitute people, and extend God's love and compassion to the
-          suffering. Every contribution, however small, makes a meaningful
-          difference. Become a blessing to someone in need. May God
-          abundantly bless you and your family.
-        </p>
-      </div>
-
-      <div className="prayer-support-thankyou">
-        <HandHeart size={20} />
-        <strong>
-          Thank you for your love, prayers and generous support!
-        </strong>
-      </div>
-
-    </div>
-
-    {/* BANK DETAILS */}
-    <div className="prayer-bank-section">
-
-      <div className="prayer-bank-section-heading">
-        <Landmark size={22} />
-        <h3>{t.bankTitle}</h3>
-      </div>
-
-      <div className="prayer-bank-grid">
-        {bankAccounts.map((account) => (
-          <article className="prayer-bank-card" key={account.id}>
-
-            <div className="prayer-bank-card-header">
-              <div className="prayer-bank-card-icon">
-                <Landmark size={20} />
+        <section className="prayer-support-section">
+          <div className="prayer-container">
+            <div className="prayer-support-intro">
+              <div className="prayer-support-label">
+                <HandHeart size={19} />
+                <span>PARTNER WITH OUR MINISTRY</span>
               </div>
-              <h4>{account.name}</h4>
+
+              <h2>
+                Support <span>GOD'S FAMILY MINISTRY</span>
+              </h2>
+
+              <div className="prayer-support-description">
+                <p>
+                  We humbly request your generous prayers and financial support
+                  for INTERNATIONAL PRAYER LINE – GOD'S FAMILY. Your cheerful
+                  donations help us spread the Gospel of Jesus Christ, win
+                  souls, support poor and needy families, care for orphans,
+                  widows, blind, disabled and destitute people, and extend God's
+                  love and compassion to the suffering. Every contribution,
+                  however small, makes a meaningful difference. Become a
+                  blessing to someone in need. May God abundantly bless you and
+                  your family.
+                </p>
+              </div>
+
+              <div className="prayer-support-thankyou">
+                <HandHeart size={20} />
+                <strong>
+                  Thank you for your love, prayers and generous support!
+                </strong>
+              </div>
             </div>
 
-            <dl>
-              {[
-                [t.accountNumber, account.account],
-                [t.ifsc, account.ifsc],
-                [t.swift, account.swift],
-                [t.branchCode, account.branchCode],
-                [t.micr, account.micr],
-                [t.cif, account.cif],
-                [t.branch, account.branch],
-              ].map(([label, value]) => (
-                <div key={label}>
-                  <dt>{label}</dt>
-                  <dd>{value}</dd>
-                </div>
-              ))}
-
-              <div>
-                <dt>{t.mobileLabel}</dt>
-                <dd>
-                  <a href={`tel:${account.mobile}`}>
-                    {account.mobile}
-                  </a>
-                </dd>
+            {/* BANK DETAILS */}
+            <div className="prayer-bank-section">
+              <div className="prayer-bank-section-heading">
+                <Landmark size={22} />
+                <h3>{t.bankTitle}</h3>
               </div>
-            </dl>
 
-          </article>
-        ))}
-      </div>
-    </div>
+              <div className="prayer-bank-grid">
+                {bankAccounts.map((account) => (
+                  <article className="prayer-bank-card" key={account.id}>
+                    <div className="prayer-bank-card-header">
+                      <div className="prayer-bank-card-icon">
+                        <Landmark size={20} />
+                      </div>
+                      <h4>{account.name}</h4>
+                    </div>
 
-    {/* WESTERN UNION / MONEYGRAM */}
-    <div className="prayer-bank-section prayer-western-section">
+                    <dl>
+                      {[
+                        [t.accountNumber, account.account],
+                        [t.ifsc, account.ifsc],
+                        [t.swift, account.swift],
+                        [t.branchCode, account.branchCode],
+                        [t.micr, account.micr],
+                        [t.cif, account.cif],
+                        [t.branch, account.branch],
+                      ].map(([label, value]) => (
+                        <div key={label}>
+                          <dt>{label}</dt>
+                          <dd>{value}</dd>
+                        </div>
+                      ))}
 
-      <div className="prayer-bank-section-heading">
-        <Globe2 size={22} />
-        <h3>{t.westernTitle}</h3>
-      </div>
-
-      <div className="prayer-bank-grid">
-        {moneyTransfer.map((person) => (
-          <article className="prayer-bank-card" key={person.id}>
-
-            <div className="prayer-bank-card-header">
-              <div className="prayer-bank-card-icon">
-                <Globe2 size={20} />
-              </div>
-              <h4>{person.name}</h4>
-            </div>
-
-            {person.relation && (
-              <p className="prayer-transfer-relation">
-                {person.relation}
-              </p>
-            )}
-
-            <div className="prayer-transfer-detail">
-              <MapPin size={19} />
-              <div>
-                <strong>{t.addressLabel}</strong>
-                {person.address.map((line) => (
-                  <p key={line}>{line}</p>
+                      <div>
+                        <dt>{t.mobileLabel}</dt>
+                        <dd>
+                          <a href={`tel:${account.mobile}`}>{account.mobile}</a>
+                        </dd>
+                      </div>
+                    </dl>
+                  </article>
                 ))}
               </div>
             </div>
 
-            <div className="prayer-transfer-detail">
-              <Phone size={19} />
-              <div>
-                <strong>{t.mobileLabel}</strong>
-                <a href={`tel:${person.mobile}`}>
-                  {person.mobile}
-                </a>
+            {/* WESTERN UNION / MONEYGRAM */}
+            <div className="prayer-bank-section prayer-western-section">
+              <div className="prayer-bank-section-heading">
+                <Globe2 size={22} />
+                <h3>{t.westernTitle}</h3>
+              </div>
+
+              <div className="prayer-bank-grid">
+                {moneyTransfer.map((person) => (
+                  <article className="prayer-bank-card" key={person.id}>
+                    <div className="prayer-bank-card-header">
+                      <div className="prayer-bank-card-icon">
+                        <Globe2 size={20} />
+                      </div>
+                      <h4>{person.name}</h4>
+                    </div>
+
+                    {person.relation && (
+                      <p className="prayer-transfer-relation">
+                        {person.relation}
+                      </p>
+                    )}
+
+                    <div className="prayer-transfer-detail">
+                      <MapPin size={19} />
+                      <div>
+                        <strong>{t.addressLabel}</strong>
+                        {person.address.map((line) => (
+                          <p key={line}>{line}</p>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div className="prayer-transfer-detail">
+                      <Phone size={19} />
+                      <div>
+                        <strong>{t.mobileLabel}</strong>
+                        <a href={`tel:${person.mobile}`}>{person.mobile}</a>
+                      </div>
+                    </div>
+                  </article>
+                ))}
               </div>
             </div>
-
-          </article>
-        ))}
-      </div>
-    </div>
-
-  </div>
-</section>
-
+          </div>
+        </section>
 
         {/* URGENT PRAYER CONTACT */}
         <section className="prayer-contact-section">
@@ -983,10 +961,7 @@ export default function PrayerRequest() {
                 <p>{t.urgentText}</p>
               </div>
 
-              <a
-                href="tel:+918754054789"
-                className="prayer-contact-button"
-              >
+              <a href="tel:+918754054789" className="prayer-contact-button">
                 <Phone size={17} />
                 {t.callUs}
               </a>
