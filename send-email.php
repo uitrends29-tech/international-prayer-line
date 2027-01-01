@@ -552,7 +552,7 @@ try {
     $mail = new PHPMailer(true);
 
     $mail->isSMTP();
-    $mail->SMTPDebug = 2;
+    $mail->SMTPDebug = 0;
 
 $mail->Debugoutput = function ($message, $level) {
     error_log("SMTP DEBUG [$level]: $message");
