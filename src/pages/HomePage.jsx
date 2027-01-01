@@ -1,6 +1,4 @@
-
 import SEO from "../components/common/SEO";
-
 import BiblePromisesSection from "../components/home/BiblePromisesSection";
 import FamilyInvitationSection from "../components/home/FamilyInvitationSection";
 import FinalInvitationSection from "../components/home/FinalInvitationSection";
@@ -15,60 +13,51 @@ import SpecialMinistriesSection from "../components/home/SpecialMinistriesSectio
 import SpecialPrayerSection from "../components/home/SpecialPrayerSection";
 import VideoContentSection from "../components/home/VideoContentSection";
 
-const organizationSchema = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://www.internationalprayerline.org/#organization",
-  "name": "International Prayer Line – God's Family",
-  "url": "https://www.internationalprayerline.org/",
-  "telephone": "+918754054789",
-  "contactPoint": [
-    {
-      "@type": "ContactPoint",
-      "telephone": "+918754054789",
-      "contactType": "prayer support",
-      "areaServed": "IN"
-    },
-    {
-      "@type": "ContactPoint",
-      "telephone": "+919677486631",
-      "contactType": "prayer support",
-      "areaServed": "IN"
-    },
-    {
-      "@type": "ContactPoint",
-      "telephone": "+918124013328",
-      "contactType": "prayer support",
-      "areaServed": "IN"
-    },
-    {
-      "@type": "ContactPoint",
-      "telephone": "+918754685724",
-      "contactType": "prayer support",
-      "areaServed": "IN"
-    }
-  ]
-};
-
 export default function HomePage() {
   return (
     <main className="home-page">
-
-      {/* Homepage SEO */}
       <SEO
         title="International Prayer Line"
-        description="International Prayer Line – God's Family. Sharing God's love, care, compassion and salvation through prayer and service. Contact our prayer support team."
+        description="International Prayer Line – God's Family. Sharing God's love, care, compassion and salvation through prayer and service."
         path="/"
       />
-
-      {/* Organization Structured Data */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(organizationSchema)
-        }}
-      />
-
+      <script type="application/ld+json">
+        {JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "@id": "https://www.internationalprayerline.org/#organization",
+          name: "International Prayer Line – God's Family",
+          url: "https://www.internationalprayerline.org/",
+          telephone: "+918754054789",
+          contactPoint: [
+            {
+              "@type": "ContactPoint",
+              telephone: "+918754054789",
+              contactType: "prayer support",
+              areaServed: "IN",
+              availableLanguage: ["English", "Hindi"],
+            },
+            {
+              "@type": "ContactPoint",
+              telephone: "+919677486631",
+              contactType: "prayer support",
+              areaServed: "IN",
+            },
+            {
+              "@type": "ContactPoint",
+              telephone: "+918124013328",
+              contactType: "prayer support",
+              areaServed: "IN",
+            },
+            {
+              "@type": "ContactPoint",
+              telephone: "+918754685724",
+              contactType: "prayer support",
+              areaServed: "IN",
+            },
+          ],
+        })}
+      </script>
       {/* 1. Homepage introduction */}
       <HeroSlider />
       <HomeIntro />
@@ -86,10 +75,8 @@ export default function HomePage() {
       <SpecialPrayerSection />
       <PrayerContactDetails />
       <FamilyInvitationSection />
-
       {/* 4. Final invitation */}
       <FinalInvitationSection />
-
     </main>
   );
 }
