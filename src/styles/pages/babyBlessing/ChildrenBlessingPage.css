@@ -617,7 +617,7 @@
   position: absolute;
   right: 12px;
   bottom: -20px;
-  content: "â€";
+  content: "";
   color: rgba(244, 115, 42, 0.1);
   font-family: Georgia, serif;
   font-size: 112.5px;

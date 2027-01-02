@@ -96,7 +96,7 @@ export default function SpecialPrayerSection() {
             </p>
           </div>
 
-          <Link to="/contact" className="special-prayer-button">
+          <Link to="/prayer-request" className="special-prayer-button">
             Send Your Prayer Request
             <ArrowRight size={18} />
           </Link>

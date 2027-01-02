@@ -14,10 +14,10 @@ import "../../styles/components/Footer.css";
 
 const quickLinks = [
   { label: "Home", path: "/" },
-  { label: "About Us", path: "/about-us" },
+  { label: "About Us", path: "/about" },
   { label: "Our Founder", path: "/founder" },
-  { label: "Prayer Request", path: "/contact" },
-  { label: "Contact Us", path: "/contact" },
+  { label: "Prayer Request", path: "/prayer-request" },
+  { label: "Contact Us", path: "/about/contact-us" },
 ];
 
 const ministryLinks = [
