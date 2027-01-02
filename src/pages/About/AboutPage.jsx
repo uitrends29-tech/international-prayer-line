@@ -12,7 +12,7 @@ import {
   Quote,
   Mail,
   UserRound,
-   ChevronLeft,
+  ChevronLeft,
   ChevronRight,
   ArrowUpRight,
   Target,
@@ -23,6 +23,7 @@ import pastorPhoto from "../../assets/images/founder/pastor-pr-pani.png";
 import wifePhoto from "../../assets/images/christadasi.jpg";
 
 import "../../styles/pages/about/AboutPage.css";
+import SEO from "../../components/common/SEO";
 
 const firstVideos = [
   "REPflGpTXPM",
@@ -218,7 +219,7 @@ function AboutHero() {
   const previousSlide = () => {
     setActiveSlide(
       (current) =>
-        (current - 1 + aboutHeroSlides.length) % aboutHeroSlides.length
+        (current - 1 + aboutHeroSlides.length) % aboutHeroSlides.length,
     );
   };
 
@@ -286,7 +287,7 @@ function AboutHero() {
       </div>
     </section>
   );
-} 
+}
 function SectionHeading({ eyebrow, title, description }) {
   return (
     <div className="about-section-heading">
@@ -365,8 +366,8 @@ function AboutBibleVerses() {
         <span className="about-eyebrow">GOD'S WORD FOR EVERY HEART</span>
         <h2>20 IMPORTANT BIBLE VERSES – ABOUT US</h2>
         <p>
-          Discover biblical verses that inspire us to share God's love,
-          proclaim the Gospel and serve others.
+          Discover biblical verses that inspire us to share God's love, proclaim
+          the Gospel and serve others.
         </p>
       </div>
 
@@ -391,15 +392,9 @@ function AboutBibleVerses() {
       </div>
 
       {activeTestament === "oldTestament" ? (
-        <VerseGroup
-          title="OLD TESTAMENT"
-          verses={oldTestamentVerses}
-        />
+        <VerseGroup title="OLD TESTAMENT" verses={oldTestamentVerses} />
       ) : (
-        <VerseGroup
-          title="NEW TESTAMENT"
-          verses={newTestamentVerses}
-        />
+        <VerseGroup title="NEW TESTAMENT" verses={newTestamentVerses} />
       )}
     </section>
   );
@@ -481,7 +476,7 @@ function AboutContactSection() {
           {phoneNumbers.map((number, index) => {
             const formattedNumber = number.replace(
               /(\+91)(\d{5})(\d{5})/,
-              "$1 $2 $3"
+              "$1 $2 $3",
             );
 
             return (
@@ -491,18 +486,23 @@ function AboutContactSection() {
                 </div>
 
                 <div className="about-contact-number-info">
-                  <span>PRAYER SUPPORT {String(index + 1).padStart(2, "0")}</span>
+                  <span>
+                    PRAYER SUPPORT {String(index + 1).padStart(2, "0")}
+                  </span>
                   <strong>{formattedNumber}</strong>
                 </div>
 
                 <div className="about-contact-actions">
-                  <a href={`tel:${number}`} aria-label={`Call ${formattedNumber}`}>
+                  <a
+                    href={`tel:${number}`}
+                    aria-label={`Call ${formattedNumber}`}
+                  >
                     <Phone size={16} />
                   </a>
 
                   <a
                     href={`https://wa.me/${number.replace("+", "")}?text=${encodeURIComponent(
-                      "Hello, I would like to request prayer and spiritual support."
+                      "Hello, I would like to request prayer and spiritual support.",
                     )}`}
                     target="_blank"
                     rel="noreferrer"
@@ -518,9 +518,7 @@ function AboutContactSection() {
 
         <div className="about-contact-email">
           <Mail size={18} />
-          <a href="mailto:godsfamily2001@gmail.com">
-            godsfamily2001@gmail.com
-          </a>
+          <a href="mailto:godsfamily2001@gmail.com">godsfamily2001@gmail.com</a>
         </div>
       </div>
 
@@ -534,14 +532,14 @@ function AboutContactSection() {
         <h3>Need Prayer or Spiritual Support?</h3>
 
         <p>
-          Whatever your situation may be, you are welcome to reach out to us.
-          We would be glad to receive your prayer request and stand with you
-          in prayer.
+          Whatever your situation may be, you are welcome to reach out to us. We
+          would be glad to receive your prayer request and stand with you in
+          prayer.
         </p>
 
         <a
           href={`https://wa.me/${phoneNumbers[0].replace("+", "")}?text=${encodeURIComponent(
-            "Hello, I would like to request prayer and spiritual support."
+            "Hello, I would like to request prayer and spiritual support.",
           )}`}
           target="_blank"
           rel="noreferrer"
@@ -565,265 +563,290 @@ function AboutContactSection() {
 
 function AboutPage() {
   return (
-    <main className="about-page">
+    <>
+      <SEO
+        title="International Prayer Tower"
+        description="Connect with International Prayer Line – God's Family through our International Prayer Tower. Share your prayer requests and join us in prayer for healing, peace, protection, family blessings and God's guidance."
+        path="/prayer-tower/online-prayer-tower"
+      />
+      <main className="about-page">
+        {/* HERO */}
+        <AboutHero />
 
-      {/* HERO */}
-      <AboutHero />
-
-      <div className="container about-page-container">
-
-        {/* VIDEO LEFT / ABOUT CONTENT RIGHT */}
-        <section className="about-feature-row">
-          <div className="about-feature-video">
-            <VideoGrid
-              videos={firstVideos}
-              title="Our Ministry – Video Gallery"
-            />
-          </div>
-
-          <div className="about-feature-content">
-            <span className="about-eyebrow">OUR HEART AND PURPOSE</span>
-            <h2>ABOUT US –</h2>
-
-            <p>
-              Welcome to INTERNATIONAL PRAYER LINE – GOD’S FAMILY, a Christian
-              ministry committed to sharing the everlasting love, grace, truth
-              and salvation of our Lord Jesus Christ with people and families
-              throughout the world.
-            </p>
-
-            <p>
-              We believe that every human being is precious in the sight of
-              Almighty God. Whatever a person's nationality, language, culture,
-              social position or circumstances may be, God's love is available
-              to all. Our desire is to reach hearts with the Gospel, encourage
-              people through the Word of God, pray for those who are suffering
-              and guide individuals and families towards a closer relationship
-              with Jesus Christ.
-            </p>
-
-            <p>
-              Our ministry is founded upon the teachings of the Holy Bible and
-              the Great Commission of our Lord Jesus Christ. We believe that
-              the Church is called not only to proclaim the Gospel but also to
-              demonstrate the love of Christ through prayer, compassion,
-              fellowship, encouragement and practical service.
-            </p>
-
-            <p>
-              Through evangelism, soul winning, online prayer support, spiritual
-              counselling, Bible teaching and other ministry activities, we
-              desire to reach people who need hope, comfort, guidance and the
-              message of eternal life.
-            </p>
-
-            <p>
-              We especially remember those who feel lonely, forgotten, rejected,
-              discouraged or burdened by life's difficulties. We desire to
-              encourage them with the truth that God loves them, hears sincere
-              prayers and invites them to come to Him through Jesus Christ.
-            </p>
-
-            <div className="about-feature-highlights">
-              <span><HeartHandshake size={17} /> Prayer and Compassion</span>
-              <span><Cross size={17} /> Gospel and Salvation</span>
-              <span><Globe2 size={17} /> Worldwide Ministry</span>
+        <div className="container about-page-container">
+          {/* VIDEO LEFT / ABOUT CONTENT RIGHT */}
+          <section className="about-feature-row">
+            <div className="about-feature-video">
+              <VideoGrid
+                videos={firstVideos}
+                title="Our Ministry – Video Gallery"
+              />
             </div>
-          </div>
-        </section>
 
-        {/* TESTIMONIALS */}
-        <TestimonialSection />
+            <div className="about-feature-content">
+              <span className="about-eyebrow">OUR HEART AND PURPOSE</span>
+              <h2>ABOUT US –</h2>
 
-        {/* OUR COMMITMENT */}
-        <section className="about-commitment-section">
-          <div className="about-commitment-heading">
-            <div className="about-feature-icon">
-              <HeartHandshake size={29} />
+              <p>
+                Welcome to INTERNATIONAL PRAYER LINE – GOD’S FAMILY, a Christian
+                ministry committed to sharing the everlasting love, grace, truth
+                and salvation of our Lord Jesus Christ with people and families
+                throughout the world.
+              </p>
+
+              <p>
+                We believe that every human being is precious in the sight of
+                Almighty God. Whatever a person's nationality, language,
+                culture, social position or circumstances may be, God's love is
+                available to all. Our desire is to reach hearts with the Gospel,
+                encourage people through the Word of God, pray for those who are
+                suffering and guide individuals and families towards a closer
+                relationship with Jesus Christ.
+              </p>
+
+              <p>
+                Our ministry is founded upon the teachings of the Holy Bible and
+                the Great Commission of our Lord Jesus Christ. We believe that
+                the Church is called not only to proclaim the Gospel but also to
+                demonstrate the love of Christ through prayer, compassion,
+                fellowship, encouragement and practical service.
+              </p>
+
+              <p>
+                Through evangelism, soul winning, online prayer support,
+                spiritual counselling, Bible teaching and other ministry
+                activities, we desire to reach people who need hope, comfort,
+                guidance and the message of eternal life.
+              </p>
+
+              <p>
+                We especially remember those who feel lonely, forgotten,
+                rejected, discouraged or burdened by life's difficulties. We
+                desire to encourage them with the truth that God loves them,
+                hears sincere prayers and invites them to come to Him through
+                Jesus Christ.
+              </p>
+
+              <div className="about-feature-highlights">
+                <span>
+                  <HeartHandshake size={17} /> Prayer and Compassion
+                </span>
+                <span>
+                  <Cross size={17} /> Gospel and Salvation
+                </span>
+                <span>
+                  <Globe2 size={17} /> Worldwide Ministry
+                </span>
+              </div>
+            </div>
+          </section>
+
+          {/* TESTIMONIALS */}
+          <TestimonialSection />
+
+          {/* OUR COMMITMENT */}
+          <section className="about-commitment-section">
+            <div className="about-commitment-heading">
+              <div className="about-feature-icon">
+                <HeartHandshake size={29} />
+              </div>
+
+              <div>
+                <span className="about-eyebrow">WHAT GUIDES OUR SERVICE</span>
+                <h2>OUR COMMITMENT</h2>
+                <p>Our commitment is to:</p>
+              </div>
+            </div>
+
+            <div className="about-commitment-grid">
+              {commitments.map((item, index) => (
+                <div className="about-commitment-item" key={item}>
+                  <span>{String(index + 1).padStart(2, "0")}</span>
+                  <p>{item}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          {/* MINISTRY ACTIVITIES */}
+          <section className="about-activities-section">
+            <div className="about-activity-icon">
+              <Globe2 size={30} />
             </div>
 
             <div>
-              <span className="about-eyebrow">WHAT GUIDES OUR SERVICE</span>
-              <h2>OUR COMMITMENT</h2>
-              <p>Our commitment is to:</p>
-            </div>
-          </div>
+              <span className="about-eyebrow">
+                SERVING PEOPLE THROUGH FAITH
+              </span>
+              <h2>OUR MINISTRY ACTIVITIES</h2>
 
-          <div className="about-commitment-grid">
-            {commitments.map((item, index) => (
-              <div className="about-commitment-item" key={item}>
-                <span>{String(index + 1).padStart(2, "0")}</span>
-                <p>{item}</p>
+              <p>
+                Our ministry activities include evangelism and soul winning,
+                prayer and counselling, online prayer support, Bible teaching,
+                spiritual encouragement and compassionate service. Through these
+                activities, we desire to make the love of Christ known and help
+                people grow in faith.
+              </p>
+
+              <p>
+                We invite churches, pastors, evangelists, prayer partners,
+                Christian families, volunteers and well-wishers to join us in
+                prayer and suitable ministry activities. Every person can
+                contribute through sincere prayer, encouragement, service and
+                the gifts God has entrusted to them.
+              </p>
+            </div>
+          </section>
+
+          {/* SECOND CONTENT LEFT / VIDEOS RIGHT */}
+          <section className="about-feature-row about-feature-row-reverse">
+            <div className="about-feature-content">
+              <span className="about-eyebrow">
+                SERVING GOD BY SERVING HIS PEOPLE
+              </span>
+              <h2>OUR MINISTRY IN ACTION</h2>
+
+              <p>
+                Through our ministry activities, we desire to share God's love,
+                encourage people through prayer and help individuals and
+                families grow in their faith in Jesus Christ.
+              </p>
+
+              <p>
+                We welcome pastors, evangelists, churches, prayer partners and
+                Christian believers to join hands with us in prayer, fellowship
+                and suitable ministry activities.
+              </p>
+
+              <div className="about-feature-highlights">
+                <span>
+                  <Heart size={17} /> Love and Fellowship
+                </span>
+                <span>
+                  <HandHeart size={17} /> Compassionate Service
+                </span>
+                <span>
+                  <BookOpen size={17} /> Biblical Encouragement
+                </span>
               </div>
-            ))}
-          </div>
-        </section>
-
-        {/* MINISTRY ACTIVITIES */}
-        <section className="about-activities-section">
-          <div className="about-activity-icon">
-            <Globe2 size={30} />
-          </div>
-
-          <div>
-            <span className="about-eyebrow">SERVING PEOPLE THROUGH FAITH</span>
-            <h2>OUR MINISTRY ACTIVITIES</h2>
-
-            <p>
-              Our ministry activities include evangelism and soul winning,
-              prayer and counselling, online prayer support, Bible teaching,
-              spiritual encouragement and compassionate service. Through
-              these activities, we desire to make the love of Christ known and
-              help people grow in faith.
-            </p>
-
-            <p>
-              We invite churches, pastors, evangelists, prayer partners,
-              Christian families, volunteers and well-wishers to join us in
-              prayer and suitable ministry activities. Every person can
-              contribute through sincere prayer, encouragement, service and
-              the gifts God has entrusted to them.
-            </p>
-          </div>
-        </section>
-
-        {/* SECOND CONTENT LEFT / VIDEOS RIGHT */}
-        <section className="about-feature-row about-feature-row-reverse">
-          <div className="about-feature-content">
-            <span className="about-eyebrow">SERVING GOD BY SERVING HIS PEOPLE</span>
-            <h2>OUR MINISTRY IN ACTION</h2>
-
-            <p>
-              Through our ministry activities, we desire to share God's love,
-              encourage people through prayer and help individuals and families
-              grow in their faith in Jesus Christ.
-            </p>
-
-            <p>
-              We welcome pastors, evangelists, churches, prayer partners and
-              Christian believers to join hands with us in prayer, fellowship
-              and suitable ministry activities.
-            </p>
-
-            <div className="about-feature-highlights">
-              <span><Heart size={17} /> Love and Fellowship</span>
-              <span><HandHeart size={17} /> Compassionate Service</span>
-              <span><BookOpen size={17} /> Biblical Encouragement</span>
             </div>
-          </div>
 
-          <div className="about-feature-video">
-            <VideoGrid
-              videos={secondVideos}
-              title="More About Our Ministry"
-            />
-          </div>
-        </section>
+            <div className="about-feature-video">
+              <VideoGrid
+                videos={secondVideos}
+                title="More About Our Ministry"
+              />
+            </div>
+          </section>
 
-        {/* MOTTO */}
-        <section className="about-motto-section">
-          <Quote size={31} />
-          <span className="about-eyebrow">OUR MOTTO</span>
+          {/* MOTTO */}
+          <section className="about-motto-section">
+            <Quote size={31} />
+            <span className="about-eyebrow">OUR MOTTO</span>
 
-          <h2>
-            WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE PEOPLE AND FAMILIES
-            OF THE WORLD.
-          </h2>
+            <h2>
+              WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE PEOPLE AND FAMILIES
+              OF THE WORLD.
+            </h2>
 
-          <p>GOD’S FAMILY – SERVING GOD BY SERVING HIS PEOPLE.</p>
-        </section>
+            <p>GOD’S FAMILY – SERVING GOD BY SERVING HIS PEOPLE.</p>
+          </section>
 
-        {/* INVITATION */}
-        <section className="about-invitation-section">
-          <div className="about-invitation-icon">
-            <Heart size={27} />
-          </div>
+          {/* INVITATION */}
+          <section className="about-invitation-section">
+            <div className="about-invitation-icon">
+              <Heart size={27} />
+            </div>
 
-          <div>
-            <span className="about-eyebrow">YOU ARE WELCOME</span>
-            <h2>A HEARTFELT INVITATION</h2>
+            <div>
+              <span className="about-eyebrow">YOU ARE WELCOME</span>
+              <h2>A HEARTFELT INVITATION</h2>
 
-            <p>
-              Dear friend, you are warmly invited to become part of this family
-              of faith. Please explore our ministry pages, read the Word of God,
-              send us your prayer requests and pray for people who are in need.
-            </p>
+              <p>
+                Dear friend, you are warmly invited to become part of this
+                family of faith. Please explore our ministry pages, read the
+                Word of God, send us your prayer requests and pray for people
+                who are in need.
+              </p>
 
-            <p>
-              May the Lord help us become faithful witnesses of His love,
-              bringing hope to the discouraged, comfort to the suffering and
-              the message of salvation to those who have not yet received
-              Jesus Christ.
-            </p>
-          </div>
-        </section>
+              <p>
+                May the Lord help us become faithful witnesses of His love,
+                bringing hope to the discouraged, comfort to the suffering and
+                the message of salvation to those who have not yet received
+                Jesus Christ.
+              </p>
+            </div>
+          </section>
 
-        {/* CONTACT DETAILS */}
-        <AboutContactSection />
+          {/* CONTACT DETAILS */}
+          <AboutContactSection />
 
-        {/* BIBLE VERSES */}
-        <section className="about-bible-section">
-          {/* <SectionHeading
+          {/* BIBLE VERSES */}
+          <section className="about-bible-section">
+            {/* <SectionHeading
             eyebrow="GOD'S WORD IS OUR FOUNDATION"
             title="20 IMPORTANT BIBLE VERSES – ABOUT US"
             description="Old Testament and New Testament promises from the King James Version."
           /> */}
 
-         <AboutBibleVerses />
-        </section>
+            <AboutBibleVerses />
+          </section>
 
-        {/* VISITOR PRAYER */}
-        <section className="about-visitor-prayer">
-          <div className="about-prayer-icon">
-            <HandHeart size={31} />
-          </div>
+          {/* VISITOR PRAYER */}
+          <section className="about-visitor-prayer">
+            <div className="about-prayer-icon">
+              <HandHeart size={31} />
+            </div>
 
-          <span className="about-eyebrow">A PRAYER FOR YOU</span>
-          <h2>A HEART-TOUCHING PRAYER FOR EVERY VISITOR</h2>
+            <span className="about-eyebrow">A PRAYER FOR YOU</span>
+            <h2>A HEART-TOUCHING PRAYER FOR EVERY VISITOR</h2>
 
-          <div className="about-prayer-copy">
-            <p>
-              Heavenly Father, Almighty God, we come before Your holy presence
-              in the precious name of our Lord and Saviour Jesus Christ.
-            </p>
+            <div className="about-prayer-copy">
+              <p>
+                Heavenly Father, Almighty God, we come before Your holy presence
+                in the precious name of our Lord and Saviour Jesus Christ.
+              </p>
 
-            <p>
-              Thank You for Your everlasting love, mercy and grace. Thank You
-              for bringing every visitor to this website. Lord, please touch
-              every heart that reads these words. Let those who are discouraged
-              receive hope, those who are suffering receive comfort, and those
-              who are searching for truth come to know Jesus Christ personally.
-            </p>
+              <p>
+                Thank You for Your everlasting love, mercy and grace. Thank You
+                for bringing every visitor to this website. Lord, please touch
+                every heart that reads these words. Let those who are
+                discouraged receive hope, those who are suffering receive
+                comfort, and those who are searching for truth come to know
+                Jesus Christ personally.
+              </p>
 
-            <p>
-              Bless every individual and family. Strengthen those who are weak,
-              comfort those who are grieving, guide those who are confused and
-              give wisdom to those who are making important decisions. Remember
-              the poor, the needy, the sick, the lonely and all who feel forgotten.
-            </p>
+              <p>
+                Bless every individual and family. Strengthen those who are
+                weak, comfort those who are grieving, guide those who are
+                confused and give wisdom to those who are making important
+                decisions. Remember the poor, the needy, the sick, the lonely
+                and all who feel forgotten.
+              </p>
 
-            <p>
-              Bless this ministry and guide everyone who serves in Your name.
-              Give us humble hearts, sincere faith and genuine love for people.
-              Help us proclaim Your Word faithfully and serve others without
-              pride or selfishness.
-            </p>
+              <p>
+                Bless this ministry and guide everyone who serves in Your name.
+                Give us humble hearts, sincere faith and genuine love for
+                people. Help us proclaim Your Word faithfully and serve others
+                without pride or selfishness.
+              </p>
 
-            <p>
-              May many hearts come to repentance, receive forgiveness through
-              Jesus Christ and walk in the newness of life. Let Your name be
-              glorified through our words, prayers and actions.
-            </p>
+              <p>
+                May many hearts come to repentance, receive forgiveness through
+                Jesus Christ and walk in the newness of life. Let Your name be
+                glorified through our words, prayers and actions.
+              </p>
 
-            <p>
-              We surrender this ministry and every visitor into Your loving
-              hands. In the mighty and precious name of Jesus Christ we pray.
-              <strong> AMEN.</strong>
-            </p>
-          </div>
-        </section>
-      </div>
-    </main>
+              <p>
+                We surrender this ministry and every visitor into Your loving
+                hands. In the mighty and precious name of Jesus Christ we pray.
+                <strong> AMEN.</strong>
+              </p>
+            </div>
+          </section>
+        </div>
+      </main>
+    </>
   );
 }
 

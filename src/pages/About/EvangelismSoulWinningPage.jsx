@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import {
   BookOpen,
@@ -19,6 +18,7 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/about/EvangelismSoulWinningPage.css";
+import SEO from "../../components/common/SEO";
 
 const phoneNumbers = [
   "+918754054789",
@@ -45,8 +45,7 @@ const activities = [
   {
     icon: MapPin,
     title: "Village and Rural Outreach",
-    description:
-      "Sharing the Gospel in villages, rural areas and communities.",
+    description: "Sharing the Gospel in villages, rural areas and communities.",
   },
   {
     icon: HeartHandshake,
@@ -69,14 +68,12 @@ const activities = [
   {
     icon: Globe2,
     title: "Online Evangelism",
-    description:
-      "Reaching people through online meetings and communication.",
+    description: "Reaching people through online meetings and communication.",
   },
   {
     icon: Cross,
     title: "Prayer and Gospel Meetings",
-    description:
-      "Praying with people and proclaiming the Word of God.",
+    description: "Praying with people and proclaiming the Word of God.",
   },
   {
     icon: MessageCircle,
@@ -95,8 +92,7 @@ const activities = [
 const oldTestamentVerses = [
   {
     reference: "Psalm 96:3",
-    verse:
-      "Declare his glory among the heathen, his wonders among all people.",
+    verse: "Declare his glory among the heathen, his wonders among all people.",
   },
   {
     reference: "Psalm 105:1",
@@ -183,8 +179,7 @@ const newTestamentVerses = [
   },
   {
     reference: "Romans 10:13",
-    verse:
-      "For whosoever shall call upon the name of the Lord shall be saved.",
+    verse: "For whosoever shall call upon the name of the Lord shall be saved.",
   },
   {
     reference: "Romans 10:15",
@@ -282,11 +277,7 @@ function VideoContentSection({
       }`}
     >
       <div className="evangelism-feature-video">
-        <VideoGallery
-          videos={videos}
-          title={title}
-          subtitle={subtitle}
-        />
+        <VideoGallery videos={videos} title={title} subtitle={subtitle} />
       </div>
 
       <div className="evangelism-feature-content">
@@ -294,9 +285,7 @@ function VideoContentSection({
           <Icon size={27} />
         </div>
 
-        <span className="evangelism-eyebrow">
-          {contentEyebrow}
-        </span>
+        <span className="evangelism-eyebrow">{contentEyebrow}</span>
 
         <h2>{contentTitle}</h2>
 
@@ -313,7 +302,6 @@ function VideoContentSection({
     </section>
   );
 }
-
 
 function BibleVerseSection() {
   const [activeTestament, setActiveTestament] = useState("oldTestament");
@@ -370,218 +358,234 @@ function BibleVerseSection() {
 
 export default function EvangelismSoulWinningPage() {
   return (
-    <main className="evangelism-page">
-      {/* HERO */}
-      <section className="evangelism-hero">
-        <div className="evangelism-hero-decoration evangelism-hero-decoration-one" />
-        <div className="evangelism-hero-decoration evangelism-hero-decoration-two" />
+    <>
+      <SEO
+        title="International Prayer Tower"
+        description="Connect with International Prayer Line – God's Family through our International Prayer Tower. Share your prayer requests and join us in prayer for healing, peace, protection, family blessings and God's guidance."
+        path="/prayer-tower/online-prayer-tower"
+      />
+      <main className="evangelism-page">
+        {/* HERO */}
+        <section className="evangelism-hero">
+          <div className="evangelism-hero-decoration evangelism-hero-decoration-one" />
+          <div className="evangelism-hero-decoration evangelism-hero-decoration-two" />
 
-        <div className="evangelism-container evangelism-hero-content">
-          <div className="evangelism-hero-icon">
-            <Cross size={29} />
-          </div>
-
-          <span className="evangelism-hero-label">
-            INTERNATIONAL PRAYER LINE – GOD’S FAMILY
-          </span>
-
-          <h1>Evangelism and Soul Winning</h1>
-
-          <p>
-            Proclaiming the Good News of Jesus Christ and Leading People to the
-            Way of Salvation.
-          </p>
-
-          <div className="evangelism-hero-bottom">
-            <span><Globe2 size={16} /> Sharing the Gospel</span>
-            <span><HeartHandshake size={16} /> Reaching Every Soul</span>
-          </div>
-        </div>
-      </section>
-
-      <div className="evangelism-container">
-        {/* INTRODUCTION */}
-        <section className="evangelism-intro-section">
-          <div className="evangelism-intro-side">
-            <div className="evangelism-intro-symbol">
-              <BookOpen size={34} />
+          <div className="evangelism-container evangelism-hero-content">
+            <div className="evangelism-hero-icon">
+              <Cross size={29} />
             </div>
-            <span>THE GREAT COMMISSION</span>
-            <h3>Sharing His Love. Proclaiming His Word.</h3>
-            <div className="evangelism-intro-decoration">
-              <Cross size={24} />
-              <span />
-              <Sparkles size={20} />
+
+            <span className="evangelism-hero-label">
+              INTERNATIONAL PRAYER LINE – GOD’S FAMILY
+            </span>
+
+            <h1>Evangelism and Soul Winning</h1>
+
+            <p>
+              Proclaiming the Good News of Jesus Christ and Leading People to
+              the Way of Salvation.
+            </p>
+
+            <div className="evangelism-hero-bottom">
+              <span>
+                <Globe2 size={16} /> Sharing the Gospel
+              </span>
+              <span>
+                <HeartHandshake size={16} /> Reaching Every Soul
+              </span>
             </div>
           </div>
-
-          <div className="evangelism-intro-content">
-            <span className="evangelism-eyebrow">OUR MINISTRY</span>
-            <h2>OUR HEARTFELT EVANGELISM AND SOUL WINNING MINISTRY</h2>
-
-            <p>
-              Welcome to the Evangelism and Soul Winning Ministry of{" "}
-              <strong>INTERNATIONAL PRAYER LINE – GOD’S FAMILY</strong>.
-            </p>
-
-            <p>
-              The Gospel of Jesus Christ is the greatest message of hope, love,
-              forgiveness and eternal life that the world needs to hear. Every
-              human soul is precious to God, and our Lord Jesus Christ came into
-              the world to seek and save the lost.
-            </p>
-
-            <p>
-              Our heartfelt desire is to share the Good News with people from
-              every nation, community and background. We believe that evangelism
-              is not merely an activity but a divine responsibility entrusted to
-              every believer who has received the grace of Jesus Christ.
-            </p>
-
-            <p>
-              Through village outreach, personal evangelism, Gospel literature
-              distribution, social media, online communication, prayer meetings
-              and Christian gatherings, we desire to make the message of
-              salvation known to as many people as possible.
-            </p>
-
-            <p>
-              We seek to share the Gospel with love, humility, patience and
-              respect. We do not wish to force anyone to believe; rather, we
-              desire to explain the truth of God's Word and invite every person
-              to consider the saving grace of Jesus Christ.
-            </p>
-          </div>
         </section>
 
-        {/* PRAYER CONTACT NUMBERS */}
-        <section className="evangelism-contact-groups">
-          <PrayerContactGroup
-            title="PRAYER LINE PHONE NUMBER -"
-            icon={Phone}
-          />
-          <PrayerContactGroup
-            title="PRAYER LINE WhatsApp NUMBER –"
-            icon={MessageCircle}
-          />
-        </section>
+        <div className="evangelism-container">
+          {/* INTRODUCTION */}
+          <section className="evangelism-intro-section">
+            <div className="evangelism-intro-side">
+              <div className="evangelism-intro-symbol">
+                <BookOpen size={34} />
+              </div>
+              <span>THE GREAT COMMISSION</span>
+              <h3>Sharing His Love. Proclaiming His Word.</h3>
+              <div className="evangelism-intro-decoration">
+                <Cross size={24} />
+                <span />
+                <Sparkles size={20} />
+              </div>
+            </div>
 
-        
-<VideoContentSection
-  videos={firstVideos}
-  title="Evangelism and Soul Winning Videos"
-  subtitle="Watch and share the message of the Gospel."
-  contentEyebrow="THE HEART OF OUR MISSION"
-  contentTitle="WHY IS SOUL WINNING IMPORTANT?"
-  icon={HeartHandshake}
-  paragraphs={[
-    "The Bible teaches that all people need salvation and that Jesus Christ is the way to the Father. Sin separates humanity from God, but through the death and resurrection of Jesus Christ, forgiveness and reconciliation are offered to everyone who believes in Him.",
-    "Our desire is to see people turn away from sin, receive Jesus Christ as their personal Lord and Saviour, and begin a new life through faith in Him.",
-  ]}
-/>
+            <div className="evangelism-intro-content">
+              <span className="evangelism-eyebrow">OUR MINISTRY</span>
+              <h2>OUR HEARTFELT EVANGELISM AND SOUL WINNING MINISTRY</h2>
 
+              <p>
+                Welcome to the Evangelism and Soul Winning Ministry of{" "}
+                <strong>INTERNATIONAL PRAYER LINE – GOD’S FAMILY</strong>.
+              </p>
 
-        {/* EVANGELISM ACTIVITIES */}
-        <section className="evangelism-activities-section">
-          <SectionHeading
-            eyebrow="SERVING WITH LOVE AND PURPOSE"
-            title="OUR EVANGELISM ACTIVITIES"
-          />
+              <p>
+                The Gospel of Jesus Christ is the greatest message of hope,
+                love, forgiveness and eternal life that the world needs to hear.
+                Every human soul is precious to God, and our Lord Jesus Christ
+                came into the world to seek and save the lost.
+              </p>
 
-          <div className="evangelism-activities-grid">
-            {activities.map((activity, index) => {
-              const Icon = activity.icon;
+              <p>
+                Our heartfelt desire is to share the Good News with people from
+                every nation, community and background. We believe that
+                evangelism is not merely an activity but a divine responsibility
+                entrusted to every believer who has received the grace of Jesus
+                Christ.
+              </p>
 
-              return (
-                <article className="evangelism-activity-card" key={activity.title}>
-                  <div className="evangelism-activity-top">
-                    <span className="evangelism-activity-icon">
-                      <Icon size={23} />
-                    </span>
-                    <span className="evangelism-activity-number">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                  </div>
+              <p>
+                Through village outreach, personal evangelism, Gospel literature
+                distribution, social media, online communication, prayer
+                meetings and Christian gatherings, we desire to make the message
+                of salvation known to as many people as possible.
+              </p>
 
-                  <h3>{activity.title}</h3>
-                  <p>{activity.description}</p>
-                </article>
-              );
-            })}
-          </div>
-        </section>
+              <p>
+                We seek to share the Gospel with love, humility, patience and
+                respect. We do not wish to force anyone to believe; rather, we
+                desire to explain the truth of God's Word and invite every
+                person to consider the saving grace of Jesus Christ.
+              </p>
+            </div>
+          </section>
 
-        {/* HELPLINE CONTACTS */}
-        <section className="evangelism-contact-groups evangelism-contact-groups-second">
-          <PrayerContactGroup
-            title="PRAYER HELPLINE CONTACT NUMBER -"
-            icon={Phone}
-          />
-          <PrayerContactGroup
-            title="WHATSAPP NUMBER FOR HEALING -"
+          {/* PRAYER CONTACT NUMBERS */}
+          <section className="evangelism-contact-groups">
+            <PrayerContactGroup
+              title="PRAYER LINE PHONE NUMBER -"
+              icon={Phone}
+            />
+            <PrayerContactGroup
+              title="PRAYER LINE WhatsApp NUMBER –"
+              icon={MessageCircle}
+            />
+          </section>
+
+          <VideoContentSection
+            videos={firstVideos}
+            title="Evangelism and Soul Winning Videos"
+            subtitle="Watch and share the message of the Gospel."
+            contentEyebrow="THE HEART OF OUR MISSION"
+            contentTitle="WHY IS SOUL WINNING IMPORTANT?"
             icon={HeartHandshake}
+            paragraphs={[
+              "The Bible teaches that all people need salvation and that Jesus Christ is the way to the Father. Sin separates humanity from God, but through the death and resurrection of Jesus Christ, forgiveness and reconciliation are offered to everyone who believes in Him.",
+              "Our desire is to see people turn away from sin, receive Jesus Christ as their personal Lord and Saviour, and begin a new life through faith in Him.",
+            ]}
           />
-        </section>
 
-        {/* FIRST VIDEO GALLERY */}
-       
-<VideoContentSection
-  videos={secondVideos}
-  title="More Evangelism and Soul Winning Videos"
-  subtitle="More messages, teachings and Gospel encouragement."
-  contentEyebrow="YOU ARE WELCOME"
-  contentTitle="OUR HEARTFELT INVITATION"
-  icon={Send}
-  reverse
-  paragraphs={[
-    "Dear friend, if you have not yet received Jesus Christ as your Lord and Saviour, we lovingly invite you to seek Him with a sincere heart. You are welcome to contact us for prayer and biblical encouragement.",
-    "We also invite pastors, evangelists, churches, prayer partners and Christian believers to join hands with us in sharing the Gospel. Let us work together so that more people may hear the message of God's love and salvation.",
-  ]}
-/>
+          {/* EVANGELISM ACTIVITIES */}
+          <section className="evangelism-activities-section">
+            <SectionHeading
+              eyebrow="SERVING WITH LOVE AND PURPOSE"
+              title="OUR EVANGELISM ACTIVITIES"
+            />
 
-<div className="evangelism-invitation-highlight">
-  <HeartHandshake size={23} />
-  <strong>
-    Our prayer is that every person may have an opportunity to hear
-    the Gospel, know Jesus Christ and receive the gift of eternal life.
-  </strong>
-</div>
+            <div className="evangelism-activities-grid">
+              {activities.map((activity, index) => {
+                const Icon = activity.icon;
 
+                return (
+                  <article
+                    className="evangelism-activity-card"
+                    key={activity.title}
+                  >
+                    <div className="evangelism-activity-top">
+                      <span className="evangelism-activity-icon">
+                        <Icon size={23} />
+                      </span>
+                      <span className="evangelism-activity-number">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                    </div>
 
-        {/* SECOND VIDEO GALLERY */}
-        {/* <VideoGallery
+                    <h3>{activity.title}</h3>
+                    <p>{activity.description}</p>
+                  </article>
+                );
+              })}
+            </div>
+          </section>
+
+          {/* HELPLINE CONTACTS */}
+          <section className="evangelism-contact-groups evangelism-contact-groups-second">
+            <PrayerContactGroup
+              title="PRAYER HELPLINE CONTACT NUMBER -"
+              icon={Phone}
+            />
+            <PrayerContactGroup
+              title="WHATSAPP NUMBER FOR HEALING -"
+              icon={HeartHandshake}
+            />
+          </section>
+
+          {/* FIRST VIDEO GALLERY */}
+
+          <VideoContentSection
+            videos={secondVideos}
+            title="More Evangelism and Soul Winning Videos"
+            subtitle="More messages, teachings and Gospel encouragement."
+            contentEyebrow="YOU ARE WELCOME"
+            contentTitle="OUR HEARTFELT INVITATION"
+            icon={Send}
+            reverse
+            paragraphs={[
+              "Dear friend, if you have not yet received Jesus Christ as your Lord and Saviour, we lovingly invite you to seek Him with a sincere heart. You are welcome to contact us for prayer and biblical encouragement.",
+              "We also invite pastors, evangelists, churches, prayer partners and Christian believers to join hands with us in sharing the Gospel. Let us work together so that more people may hear the message of God's love and salvation.",
+            ]}
+          />
+
+          <div className="evangelism-invitation-highlight">
+            <HeartHandshake size={23} />
+            <strong>
+              Our prayer is that every person may have an opportunity to hear
+              the Gospel, know Jesus Christ and receive the gift of eternal
+              life.
+            </strong>
+          </div>
+
+          {/* SECOND VIDEO GALLERY */}
+          {/* <VideoGallery
           videos={secondVideos}
           title="More Evangelism and Soul Winning Videos"
           subtitle="More messages, teachings and Gospel encouragement."
         /> */}
 
-        {/* BIBLE VERSES */}
-        <BibleVerseSection />
+          {/* BIBLE VERSES */}
+          <BibleVerseSection />
 
-        {/* FINAL CONTACT STRIP */}
-        <section className="evangelism-final-contact">
-          <div className="evangelism-final-contact-icon">
-            <Users size={27} />
-          </div>
+          {/* FINAL CONTACT STRIP */}
+          <section className="evangelism-final-contact">
+            <div className="evangelism-final-contact-icon">
+              <Users size={27} />
+            </div>
 
-          <div>
-            <h2>Let Us Pray and Share the Good News Together</h2>
-            <p>
-              You are welcome to contact us for prayer and biblical
-              encouragement.
-            </p>
-          </div>
+            <div>
+              <h2>Let Us Pray and Share the Good News Together</h2>
+              <p>
+                You are welcome to contact us for prayer and biblical
+                encouragement.
+              </p>
+            </div>
 
-          <a href="#evangelism-contact" onClick={(event) => {
-            event.preventDefault();
-            document
-              .querySelector(".evangelism-contact-groups")
-              ?.scrollIntoView({ behavior: "smooth", block: "center" });
-          }}>
-            Contact Us <ArrowRight size={17} />
-          </a>
-        </section>
-      </div>
-    </main>
+            <a
+              href="#evangelism-contact"
+              onClick={(event) => {
+                event.preventDefault();
+                document
+                  .querySelector(".evangelism-contact-groups")
+                  ?.scrollIntoView({ behavior: "smooth", block: "center" });
+              }}
+            >
+              Contact Us <ArrowRight size={17} />
+            </a>
+          </section>
+        </div>
+      </main>
+    </>
   );
 }

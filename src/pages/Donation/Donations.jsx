@@ -25,6 +25,7 @@ import {
 } from "lucide-react";
 
 import "../../styles/pages/donations/DonationsPage.css";
+import SEO from "../../components/common/SEO";
 
 const contacts = [
   { display: "+91 87540 54789", number: "918754054789" },
@@ -179,7 +180,7 @@ function DonationHero() {
 
   const previousSlide = () => {
     setActiveSlide(
-      (prev) => (prev - 1 + donationSlides.length) % donationSlides.length
+      (prev) => (prev - 1 + donationSlides.length) % donationSlides.length,
     );
   };
 
@@ -201,9 +202,7 @@ function DonationHero() {
             <SlideIcon size={25} />
           </div>
 
-          <span className="don-hero-label">
-            {currentSlide.label}
-          </span>
+          <span className="don-hero-label">{currentSlide.label}</span>
 
           <h1>{currentSlide.title}</h1>
 
@@ -402,6 +401,11 @@ export default function DonationsPage() {
   return (
     <main className="don-page">
       {/* HERO */}
+      <SEO
+        title="International Prayer Tower"
+        description="Connect with International Prayer Line – God's Family through our International Prayer Tower. Share your prayer requests and join us in prayer for healing, peace, protection, family blessings and God's guidance."
+        path="/prayer-tower/online-prayer-tower"
+      />
 
       <DonationHero />
 

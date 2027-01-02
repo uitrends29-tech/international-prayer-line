@@ -1,4 +1,3 @@
-
 import {
   ArrowRight,
   BookOpen,
@@ -15,7 +14,8 @@ import {
 } from "lucide-react";
 
 import MembershipApplicationForm from "./MembershipApplicationForm";
-import "../../styles/pages/Membership/Membership.css"
+import "../../styles/pages/Membership/Membership.css";
+import SEO from "../../components/common/SEO";
 const contacts = [
   { number: "+91 8754054789", link: "918754054789" },
   { number: "+91 9677486631", link: "919677486631" },
@@ -124,16 +124,15 @@ function MembershipContacts() {
 export default function Membership() {
   return (
     <>
-      {/* <SEO
-        title="Membership | International Prayer Line – GOD’S FAMILY"
-        description="Become a member of International Prayer Line – GOD’S FAMILY and participate in prayer, Christian fellowship and compassionate service."
-        path="/membership"
-        image="/images/logo.jpg"
-      /> */}
+      <SEO
+        title="International Prayer Tower"
+        description="Connect with International Prayer Line – God's Family through our International Prayer Tower. Share your prayer requests and join us in prayer for healing, peace, protection, family blessings and God's guidance."
+        path="/prayer-tower/online-prayer-tower"
+      />
 
       <main className="ipm-page">
         {/* MEMBERSHIP APPLICATION FORM */}
-              <MembershipApplicationForm />
+        <MembershipApplicationForm />
         {/* <section className="ipm-application" id="membership-application">
         
         </section> */}
@@ -301,10 +300,7 @@ export default function Membership() {
                 FAMILY UNITED IN FAITH, LOVE, PRAYER AND SERVICE.
               </div>
 
-              <a
-                href="#membership-application"
-                className="ipm-primary-button"
-              >
+              <a href="#membership-application" className="ipm-primary-button">
                 Join GOD’S FAMILY <ArrowRight size={17} />
               </a>
             </div>
@@ -401,8 +397,8 @@ export default function Membership() {
               </div>
 
               <div className="ipm-contact-motto">
-                “WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF
-                THE WORLD.”
+                “WE LOVE, WE CARE, WE SHARE AND WE PRAY FOR THE FAMILIES OF THE
+                WORLD.”
                 <strong>
                   GOD’S FAMILY – SERVING GOD BY SERVING HIS PEOPLE
                 </strong>
@@ -460,14 +456,38 @@ export default function Membership() {
                 </div>
                 <h4>Pranaya Ranjan Pani P</h4>
                 <dl>
-                  <div><dt>SBI A/C No.</dt><dd>33321029851</dd></div>
-                  <div><dt>IFSC</dt><dd>SBIN0013074</dd></div>
-                  <div><dt>SWIFT Code</dt><dd>SBININBB473</dd></div>
-                  <div><dt>Branch Code</dt><dd>13074</dd></div>
-                  <div><dt>MICR</dt><dd>632002100</dd></div>
-                  <div><dt>CIF No.</dt><dd>86955694425</dd></div>
-                  <div><dt>Branch</dt><dd>Katpadi Branch, Vellore, Tamil Nadu, India</dd></div>
-                  <div><dt>Mobile</dt><dd>+91 8754054789</dd></div>
+                  <div>
+                    <dt>SBI A/C No.</dt>
+                    <dd>33321029851</dd>
+                  </div>
+                  <div>
+                    <dt>IFSC</dt>
+                    <dd>SBIN0013074</dd>
+                  </div>
+                  <div>
+                    <dt>SWIFT Code</dt>
+                    <dd>SBININBB473</dd>
+                  </div>
+                  <div>
+                    <dt>Branch Code</dt>
+                    <dd>13074</dd>
+                  </div>
+                  <div>
+                    <dt>MICR</dt>
+                    <dd>632002100</dd>
+                  </div>
+                  <div>
+                    <dt>CIF No.</dt>
+                    <dd>86955694425</dd>
+                  </div>
+                  <div>
+                    <dt>Branch</dt>
+                    <dd>Katpadi Branch, Vellore, Tamil Nadu, India</dd>
+                  </div>
+                  <div>
+                    <dt>Mobile</dt>
+                    <dd>+91 8754054789</dd>
+                  </div>
                 </dl>
               </article>
 
@@ -478,14 +498,38 @@ export default function Membership() {
                 </div>
                 <h4>CHRISTADASI PANI</h4>
                 <dl>
-                  <div><dt>SBI A/C No.</dt><dd>20270942294</dd></div>
-                  <div><dt>IFSC</dt><dd>SBIN0013074</dd></div>
-                  <div><dt>SWIFT Code</dt><dd>SBININBB473</dd></div>
-                  <div><dt>Branch Code</dt><dd>13074</dd></div>
-                  <div><dt>MICR</dt><dd>632002100</dd></div>
-                  <div><dt>CIF No.</dt><dd>86955694425</dd></div>
-                  <div><dt>Branch</dt><dd>Katpadi Branch, Vellore, Tamil Nadu, India</dd></div>
-                  <div><dt>Mobile</dt><dd>+91 9677486631</dd></div>
+                  <div>
+                    <dt>SBI A/C No.</dt>
+                    <dd>20270942294</dd>
+                  </div>
+                  <div>
+                    <dt>IFSC</dt>
+                    <dd>SBIN0013074</dd>
+                  </div>
+                  <div>
+                    <dt>SWIFT Code</dt>
+                    <dd>SBININBB473</dd>
+                  </div>
+                  <div>
+                    <dt>Branch Code</dt>
+                    <dd>13074</dd>
+                  </div>
+                  <div>
+                    <dt>MICR</dt>
+                    <dd>632002100</dd>
+                  </div>
+                  <div>
+                    <dt>CIF No.</dt>
+                    <dd>86955694425</dd>
+                  </div>
+                  <div>
+                    <dt>Branch</dt>
+                    <dd>Katpadi Branch, Vellore, Tamil Nadu, India</dd>
+                  </div>
+                  <div>
+                    <dt>Mobile</dt>
+                    <dd>+91 9677486631</dd>
+                  </div>
                 </dl>
               </article>
             </div>
